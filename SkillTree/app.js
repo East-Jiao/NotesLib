@@ -115,7 +115,7 @@ function hero(r, cc) {
         <section class="hero">
             <img class="art" alt="" src="./SkillTree/landscape.svg" />
             <h1>${E(r?.name || names[page])}</h1>
-            ${r?.intro ? sourceLink(r.intro, I("book")+"课程导航") : page==="overview" ? sourceLink("首页.md",I("book")+"笔记首页") : ""}
+            ${r?.intro ? sourceLink(r.intro, I("book")+"课程目录") : page==="overview" ? sourceLink("首页.md",I("book")+"笔记首页") : ""}
             ${
               vault
                 ? `

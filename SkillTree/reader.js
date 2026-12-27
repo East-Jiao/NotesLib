@@ -28,7 +28,7 @@ const diagramNames = new Map([
   ["04-events-and-ui-slots.png", "Events_and_slot.jpg"],
 ]);
 function resolvePath(target, from) {
-  if (from.endsWith("/DSH.md")) target = diagramNames.get(target) || target;
+  if (from.endsWith(".DSH.md")) target = diagramNames.get(target) || target;
   if (!target) return from;
   let safe = target
     .trim()
