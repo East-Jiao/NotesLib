@@ -3979,6 +3979,11 @@ const routes = [
         "title": "本章小结",
         "line": 114,
         "id": 7
+       },
+       {
+        "title": "C++17 实验 · 测量两个等价公式的舍入误差",
+        "line": 118,
+        "id": 8
        }
       ],
       "see": [
@@ -4051,6 +4056,11 @@ const routes = [
         "title": "直接法与迭代法的比较",
         "line": 160,
         "id": 11
+       },
+       {
+        "title": "C++17 实验 · 列主元消去与残差",
+        "line": 175,
+        "id": 12
        }
       ]
      },
@@ -4090,6 +4100,11 @@ const routes = [
         "title": "方法比较",
         "line": 95,
         "id": 5
+       },
+       {
+        "title": "C++17 实验 · 用残差判定幂法是否收敛",
+        "line": 113,
+        "id": 6
        }
       ]
      },
@@ -4149,6 +4164,11 @@ const routes = [
         "title": "三次样条插值",
         "line": 147,
         "id": 9
+       },
+       {
+        "title": "C++17 实验 · 从差商到嵌套求值",
+        "line": 181,
+        "id": 10
        }
       ]
      },
@@ -4188,6 +4208,11 @@ const routes = [
         "title": "逼近与插值的比较",
         "line": 89,
         "id": 5
+       },
+       {
+        "title": "C++17 实验 · 从观测点拟合一条直线",
+        "line": 107,
+        "id": 6
        }
       ],
       "see": [
@@ -4230,6 +4255,11 @@ const routes = [
         "title": "数值积分与微分方法比较",
         "line": 76,
         "id": 5
+       },
+       {
+        "title": "C++17 实验 · 用复合 Simpson 求圆周率",
+        "line": 88,
+        "id": 6
        }
       ],
       "see": [
@@ -4272,6 +4302,11 @@ const routes = [
         "title": "数值解法比较",
         "line": 94,
         "id": 5
+       },
+       {
+        "title": "C++17 实验 · 比较欧拉与经典四阶 Runge–Kutta",
+        "line": 113,
+        "id": 6
        }
       ]
      },
@@ -4326,6 +4361,11 @@ const routes = [
         "title": "求根方法比较",
         "line": 128,
         "id": 8
+       },
+       {
+        "title": "C++17 实验 · 保留有根区间的二分法",
+        "line": 147,
+        "id": 9
        }
       ],
       "see": [
@@ -4375,6 +4415,11 @@ const routes = [
         "title": "有限元方法简介",
         "line": 82,
         "id": 6
+       },
+       {
+        "title": "C++17 实验 · 用双缓冲扩散一个热脉冲",
+        "line": 112,
+        "id": 7
        }
       ],
       "see": [
@@ -16163,316 +16208,316 @@ const routes = [
        {
         "title": "bind：把地址绑定到描述符（服务器）",
         "depth": 1,
-        "line": 622,
+        "line": 621,
         "id": 25
        },
        {
         "title": "listen：把主动套接字变为监听套接字",
         "depth": 1,
-        "line": 614,
+        "line": 613,
         "id": 26
        },
        {
         "title": "accept：接受连接（服务器）",
         "depth": 1,
-        "line": 626,
+        "line": 625,
         "id": 27
        },
        {
         "title": "监听描述符与已连接描述符",
         "depth": 1,
-        "line": 678,
+        "line": 677,
         "id": 28
        },
        {
         "title": "套接字地址结构体",
         "depth": 1,
-        "line": 696,
+        "line": 695,
         "id": 29
        },
        {
         "title": "字节序与转换函数",
         "depth": 1,
-        "line": 718,
+        "line": 717,
         "id": 30
        },
        {
         "title": "inet_pton 与 inet_ntop",
         "depth": 1,
-        "line": 731,
+        "line": 730,
         "id": 31
        },
        {
         "title": "getaddrinfo 与 freeaddrinfo",
         "depth": 1,
-        "line": 744,
+        "line": 743,
         "id": 32
        },
        {
         "title": "getnameinfo 与主机信息函数",
         "depth": 1,
-        "line": 814,
+        "line": 813,
         "id": 33
        },
        {
         "title": "open_clientfd 与 open_listenfd",
         "depth": 1,
-        "line": 883,
+        "line": 882,
         "id": 34
        },
        {
         "title": "一个完整的例子：echo 服务器与客户端",
-        "line": 1012,
+        "line": 1011,
         "id": 35
        },
        {
         "title": "echo 客户端",
         "depth": 1,
-        "line": 1003,
+        "line": 1002,
         "id": 36
        },
        {
         "title": "echo 服务器",
         "depth": 1,
-        "line": 1071,
+        "line": 1070,
         "id": 37
        },
        {
         "title": "编译、运行与用 telnet 测试",
         "depth": 1,
-        "line": 1115,
+        "line": 1114,
         "id": 38
        },
        {
         "title": "迭代式服务器的局限",
         "depth": 1,
-        "line": 1156,
+        "line": 1155,
         "id": 39
        },
        {
         "title": "并发服务器的三种方案",
         "depth": 1,
-        "line": 1164,
+        "line": 1163,
         "id": 40
        },
        {
         "title": "fork 之后的描述符共享",
         "depth": 1,
-        "line": 1176,
+        "line": 1175,
         "id": 41
        },
        {
         "title": "Web 服务器",
-        "line": 1176,
+        "line": 1175,
         "id": 42
        },
        {
         "title": "Web 服务与 HTTP",
         "depth": 1,
-        "line": 1178,
+        "line": 1177,
         "id": 43
        },
        {
         "title": "Web 内容与 MIME 类型",
         "depth": 1,
-        "line": 1210,
+        "line": 1209,
         "id": 44
        },
        {
         "title": "静态内容与动态内容",
         "depth": 1,
-        "line": 1224,
+        "line": 1223,
         "id": 45
        },
        {
         "title": "URL：客户端看前缀，服务器看后缀",
         "depth": 1,
-        "line": 1236,
+        "line": 1235,
         "id": 46
        },
        {
         "title": "HTTP 请求",
         "depth": 1,
-        "line": 1260,
+        "line": 1259,
         "id": 47
        },
        {
         "title": "HTTP 响应",
         "depth": 1,
-        "line": 1291,
+        "line": 1290,
         "id": 48
        },
        {
         "title": "一次完整的 HTTP 事务",
         "depth": 1,
-        "line": 1322,
+        "line": 1321,
         "id": 49
        },
        {
         "title": "代理服务器",
         "depth": 1,
-        "line": 1376,
+        "line": 1375,
         "id": 50
        },
        {
         "title": "HTTP 的无状态与连接管理",
         "depth": 1,
-        "line": 1372,
+        "line": 1371,
         "id": 51
        },
        {
         "title": "Tiny 概貌与已知缺陷",
         "depth": 1,
-        "line": 1386,
+        "line": 1385,
         "id": 52
        },
        {
         "title": "Tiny 的处理流程",
         "depth": 1,
-        "line": 1407,
+        "line": 1406,
         "id": 53
        },
        {
         "title": "Tiny 的函数分工",
         "depth": 1,
-        "line": 1472,
+        "line": 1471,
         "id": 54
        },
        {
         "title": "parse_uri：把 URI 变成文件名与 CGI 参数",
         "depth": 1,
-        "line": 1449,
+        "line": 1448,
         "id": 55
        },
        {
         "title": "serve_static 与 get_filetype",
         "depth": 1,
-        "line": 1520,
+        "line": 1519,
         "id": 56
        },
        {
         "title": "clienterror：返回错误响应",
         "depth": 1,
-        "line": 1545,
+        "line": 1544,
         "id": 57
        },
        {
         "title": "CGI：动态内容服务的机制",
         "depth": 1,
-        "line": 1573,
+        "line": 1572,
         "id": 58
        },
        {
         "title": "adder：一个完整的 CGI 例子",
         "depth": 1,
-        "line": 1660,
+        "line": 1659,
         "id": 59
        },
        {
         "title": "CGI 实现中的两个细节与 CGI 的演进",
         "depth": 1,
-        "line": 1737,
+        "line": 1736,
         "id": 60
        },
        {
         "title": "容易混淆之处",
-        "line": 1757,
+        "line": 1756,
         "id": 61
        },
        {
         "title": "accept 返回的是什么",
         "depth": 1,
-        "line": 1759,
+        "line": 1758,
         "id": 62
        },
        {
         "title": "accept 的第三个参数是值-结果参数",
         "depth": 1,
-        "line": 1763,
+        "line": 1762,
         "id": 63
        },
        {
         "title": "为什么 fork 之后父子都要 close",
         "depth": 1,
-        "line": 1767,
+        "line": 1766,
         "id": 64
        },
        {
         "title": "对端关闭后继续 write：SIGPIPE 与 EPIPE",
         "depth": 1,
-        "line": 1771,
+        "line": 1770,
         "id": 65
        },
        {
         "title": "僵尸进程与 SIGCHLD",
         "depth": 1,
-        "line": 1781,
+        "line": 1780,
         "id": 66
        },
        {
         "title": "\"服务器重启就 Address already in use\"",
         "depth": 1,
-        "line": 1812,
+        "line": 1811,
         "id": 67
        },
        {
         "title": "getaddrinfo 的错误码与 errno",
         "depth": 1,
-        "line": 1816,
+        "line": 1815,
         "id": 68
        },
        {
         "title": "一次 write 不等于一次 read",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 69
        },
        {
         "title": "fflush 与 exit：什么时候\"不刷新真的会丢\"",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 70
        },
        {
         "title": "套接字也是文件，但是\"有边界的文件\"",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 71
        },
        {
         "title": "MIME 表与 Tiny 的实际行为",
         "depth": 1,
-        "line": 1816,
+        "line": 1815,
         "id": 72
        },
        {
         "title": "cgi-bin 的两种匹配方式",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 73
        },
        {
         "title": "CGI 响应头为什么分成两组",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 74
        },
        {
         "title": "并发服务器三种方案的取舍",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 75
        },
        {
         "title": "域名到 IP 不是函数",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 76
        },
        {
         "title": "Tiny 的\"顺序执行\"与 239 行",
         "depth": 1,
-        "line": 1820,
+        "line": 1819,
         "id": 77
        },
        {
@@ -18330,6 +18375,11 @@ const routes = [
         "title": "为什么引擎还要看尾延迟",
         "line": 17,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 逐时刻模拟最短剩余时间",
+        "line": 20,
+        "id": 3
        }
       ],
       "summary": "PCB 保存进程标识、状态、地址空间与资源引用",
@@ -18349,6 +18399,11 @@ const routes = [
         "title": "银行家算法手推",
         "line": 15,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 试分配之后还安全吗",
+        "line": 20,
+        "id": 2
        }
       ],
       "summary": "容量 N 的任务环形队列用 empty=N, full=0, mutex=1",
@@ -18368,6 +18423,11 @@ const routes = [
         "title": "三帧追踪",
         "line": 8,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 让 FIFO 和 LRU 共用同一个模拟器",
+        "line": 15,
+        "id": 2
        }
       ],
       "summary": "32 位虚拟地址、4 KiB 页、每项 4 B",
@@ -19435,6 +19495,11 @@ const routes = [
         "title": "包过不去的三个位置",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 最长前缀逐项匹配",
+        "line": 10,
+        "id": 3
        }
       ],
       "summary": "192.0.2.141/26 的掩码末字节为 192，块宽 64",
@@ -20874,6 +20939,11 @@ const routes = [
         "title": "推演一次",
         "line": 12,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 把预测表写成递归下降",
+        "line": 17,
+        "id": 2
        }
       ],
       "summary": "沿用表达式的词法与文法设计中的文法",
@@ -20941,6 +21011,11 @@ const routes = [
         "title": "栈机实验",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 在有回边的控制流图上迭代",
+        "line": 10,
+        "id": 3
        }
       ],
       "summary": "基本块入口包括第一条、跳转目标与跳转后的指令",
@@ -21420,6 +21495,11 @@ const routes = [
         "title": "产品构造",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 直接实现乘积状态",
+        "line": 10,
+        "id": 3
        }
       ],
       "summary": "字母表是有限非空符号集",
@@ -21439,6 +21519,11 @@ const routes = [
         "title": "为什么这四个不能再合并",
         "line": 11,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 让 NFA 同时走多条路",
+        "line": 16,
+        "id": 2
        }
       ],
       "summary": "以 (a|b)abb 为例",
@@ -21458,6 +21543,11 @@ const routes = [
         "title": "多一只栈会改变什么",
         "line": 4,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 用区间 DP 实现 CYK",
+        "line": 9,
+        "id": 2
        }
       ],
       "summary": "假定 L=\\{a^nb^n:n\\ge0\\} 正则，设泵长 p，选 a^pb^p",
@@ -35178,6 +35268,11 @@ const routes = [
         "title": "三种成本",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 测量一条窄线的亮度",
+        "line": 12,
+        "id": 3
        }
       ],
       "summary": "沿水平方向每单位采 1 次，sin(2π·0.75·n) 在整数 n 上等于 sin(2π·(−0.25)·n)",
@@ -35202,6 +35297,11 @@ const routes = [
         "title": "相机基",
         "line": 9,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 用切平面检查非均匀缩放",
+        "line": 12,
+        "id": 3
        }
       ],
       "summary": "本文用列向量、右手坐标，相机沿局部 −Z 看去",
@@ -35226,6 +35326,11 @@ const routes = [
         "title": "为什么先裁剪",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 对近平面裁一次三角形",
+        "line": 12,
+        "id": 3
        }
       ],
       "summary": "设近远平面的正距离为 n、f，相机空间 z<0，垂直视场 θ，宽高比 a",
@@ -35250,6 +35355,11 @@ const routes = [
         "title": "最小回归",
         "line": 9,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 把裂缝变成会失败的测试",
+        "line": 12,
+        "id": 3
        }
       ],
       "summary": "用有向边函数 E(a,b,p)=(bx-ax)(py-ay)-(by-ay)(px-ax)",
@@ -35274,6 +35384,11 @@ const routes = [
         "title": "颜色测试",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 实现边缘钳制的双线性过滤",
+        "line": 10,
+        "id": 3
        }
       ],
       "summary": "纹理坐标 u∈[0,1]，宽 W，按纹素中心约定连续索引 x=uW−0.5",
@@ -35298,6 +35413,11 @@ const routes = [
         "title": "加速结构",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 三轴区间求交",
+        "line": 10,
+        "id": 3
        }
       ],
       "summary": "射线 r(t)=o+td",
@@ -35322,6 +35442,11 @@ const routes = [
         "title": "微表面理解",
         "line": 13,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 点光源的单位与方向",
+        "line": 16,
+        "id": 3
        }
       ],
       "summary": "功率 Φ 的单位 W，辐照度 E 是单位面积入射功率，辐亮度 L 还按投影面积和立体角归一化",
@@ -35346,6 +35471,11 @@ const routes = [
         "title": "路径权重",
         "line": 7,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 对同一半球换两种概率密度",
+        "line": 10,
+        "id": 3
        }
       ],
       "summary": "令 X 服从密度 p，只要被积函数非零处有采样支持，\\frac1N\\sum g(Xi)/p(Xi) 的期望就是目标积分",
@@ -35370,6 +35500,11 @@ const routes = [
         "title": "网格和关节",
         "line": 11,
         "id": 2
+       },
+       {
+        "title": "C++17 实验 · 用弧长查表驱动镜头",
+        "line": 14,
+        "id": 3
        }
       ],
       "summary": "三次 Bézier 由四控制点给出",
@@ -48408,6 +48543,11 @@ const routes = [
         "title": "评估",
         "line": 4,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 训练一条直线",
+        "line": 7,
+        "id": 2
        }
       ],
       "summary": "设用特征 x 预测一帧的 GPU 耗时 y，模型 \\hat y=wx+b",
@@ -48427,6 +48567,11 @@ const routes = [
         "title": "验证梯度",
         "line": 4,
         "id": 1
+       },
+       {
+        "title": "C++17 实验 · 用数值微分检查反向传播",
+        "line": 7,
+        "id": 2
        }
       ],
       "summary": "输入 X 为 N×D，第一层权重 W 为 D×H，偏置按行广播，Z=XW+b，A=\\max(0,Z)",
