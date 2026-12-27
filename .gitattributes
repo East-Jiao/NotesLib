@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.woff2 binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+SkillTree/library/pages.js linguist-generated=true
+SkillTree/catalog.js linguist-generated=true
+SkillTree/vendor/** linguist-vendored=true
+

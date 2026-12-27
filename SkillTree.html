@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>SkillTree · 引擎与图形学 · 我的知识树</title>
+    <link rel="stylesheet" href="./SkillTree/vendor/katex.css" />
+    <link rel="stylesheet" href="./SkillTree/styles.css" />
+    <script defer src="./SkillTree/vendor/markdown-it.js"></script>
+    <script defer src="./SkillTree/vendor/katex.js"></script>
+    <script defer src="./SkillTree/icons.js"></script>
+    <script defer src="./SkillTree/catalog.js"></script>
+    <script defer src="./SkillTree/library/pages.js"></script>
+    <script defer src="./SkillTree/state.js"></script>
+    <script defer src="./SkillTree/reader.js"></script>
+    <script defer src="./SkillTree/app.js"></script>
+    <script defer src="./SkillTree/search.js"></script>
+    <script defer src="./SkillTree/events.js"></script>
+  </head>
+  <body>
+    <aside id="side" aria-label="侧边栏">
+      <button class="brand" data-do="go" data-key="overview">
+        <svg viewBox="0 0 40 40" class="logo">
+          <rect width="40" height="40" rx="12" fill="#157655" />
+          <g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+            <path d="M20 32V12M20 25l-9-8m9 8 9-8" />
+          </g>
+          <g fill="#fff">
+            <circle cx="20" cy="10" r="3.5" />
+            <circle cx="10" cy="16" r="3.4" />
+            <circle cx="30" cy="16" r="3.4" />
+          </g></svg
+        ><span>Skill<b>Tree</b></span>
+      </button>
+      <nav id="primary" aria-label="学习工具"></nav>
+      <nav id="subjects" aria-label="学习路线"></nav>
+      <div id="sideFoot"></div>
+    </aside>
+    <div class="shade" data-do="menu"></div>
+    <main>
+      <header id="head"></header>
+      <div class="inner" id="content">
+        <p>正在载入知识树…</p>
+        <noscript>请启用 JavaScript，并保留同目录下的 SkillTree 文件夹。</noscript>
+      </div>
+    </main>
+    <button class="iconbtn toTop" data-do="top" aria-label="返回顶部" hidden></button>
+    <dialog id="modal" aria-label="知识树详情"></dialog>
+    <dialog id="reader" aria-label="笔记原文">
+      <div class="reader-head" id="readerHead"></div>
+      <div class="reading-area" id="readingArea" tabindex="0">
+        <article class="prose" id="article"></article>
+      </div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </dialog>
+    <input id="upload" type="file" accept="application/json,.json" hidden />
+    <div id="toast" role="status" class="toast"></div>
+  </body>
+</html>
