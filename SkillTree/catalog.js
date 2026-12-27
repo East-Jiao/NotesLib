@@ -16092,13 +16092,13 @@ const routes = [
        {
         "title": "域名：命名的层次结构",
         "depth": 1,
-        "line": 326,
+        "line": 324,
         "id": 13
        },
        {
         "title": "DNS：域名到 IP 的分布式映射",
         "depth": 1,
-        "line": 346,
+        "line": 342,
         "id": 14
        },
        {
@@ -16110,7 +16110,7 @@ const routes = [
        {
         "title": "端口、知名端口与套接字对",
         "depth": 1,
-        "line": 407,
+        "line": 400,
         "id": 16
        },
        {
@@ -16122,42 +16122,42 @@ const routes = [
        {
         "title": "因特网的演化：动态地址与防火墙",
         "depth": 1,
-        "line": 466,
+        "line": 452,
         "id": 18
        },
        {
         "title": "套接字接口",
-        "line": 505,
+        "line": 488,
         "id": 19
        },
        {
         "title": "套接字是什么",
         "depth": 1,
-        "line": 507,
+        "line": 490,
         "id": 20
        },
        {
         "title": "接口总览",
         "depth": 1,
-        "line": 518,
+        "line": 501,
         "id": 21
        },
        {
         "title": "一次会话的五个阶段",
         "depth": 1,
-        "line": 560,
+        "line": 541,
         "id": 22
        },
        {
         "title": "socket：创建套接字",
         "depth": 1,
-        "line": 584,
+        "line": 564,
         "id": 23
        },
        {
         "title": "connect：建立连接（客户端）",
         "depth": 1,
-        "line": 607,
+        "line": 586,
         "id": 24
        },
        {
@@ -16169,72 +16169,72 @@ const routes = [
        {
         "title": "listen：把主动套接字变为监听套接字",
         "depth": 1,
-        "line": 635,
+        "line": 614,
         "id": 26
        },
        {
         "title": "accept：接受连接（服务器）",
         "depth": 1,
-        "line": 647,
+        "line": 626,
         "id": 27
        },
        {
         "title": "监听描述符与已连接描述符",
         "depth": 1,
-        "line": 669,
+        "line": 678,
         "id": 28
        },
        {
         "title": "套接字地址结构体",
         "depth": 1,
-        "line": 699,
+        "line": 696,
         "id": 29
        },
        {
         "title": "字节序与转换函数",
         "depth": 1,
-        "line": 739,
+        "line": 718,
         "id": 30
        },
        {
         "title": "inet_pton 与 inet_ntop",
         "depth": 1,
-        "line": 752,
+        "line": 731,
         "id": 31
        },
        {
         "title": "getaddrinfo 与 freeaddrinfo",
         "depth": 1,
-        "line": 765,
+        "line": 744,
         "id": 32
        },
        {
         "title": "getnameinfo 与主机信息函数",
         "depth": 1,
-        "line": 835,
+        "line": 814,
         "id": 33
        },
        {
         "title": "open_clientfd 与 open_listenfd",
         "depth": 1,
-        "line": 904,
+        "line": 883,
         "id": 34
        },
        {
         "title": "一个完整的例子：echo 服务器与客户端",
-        "line": 1022,
+        "line": 1012,
         "id": 35
        },
        {
         "title": "echo 客户端",
         "depth": 1,
-        "line": 1024,
+        "line": 1003,
         "id": 36
        },
        {
         "title": "echo 服务器",
         "depth": 1,
-        "line": 1059,
+        "line": 1071,
         "id": 37
        },
        {
@@ -16263,49 +16263,49 @@ const routes = [
        },
        {
         "title": "Web 服务器",
-        "line": 1197,
+        "line": 1176,
         "id": 42
        },
        {
         "title": "Web 服务与 HTTP",
         "depth": 1,
-        "line": 1199,
+        "line": 1178,
         "id": 43
        },
        {
         "title": "Web 内容与 MIME 类型",
         "depth": 1,
-        "line": 1231,
+        "line": 1210,
         "id": 44
        },
        {
         "title": "静态内容与动态内容",
         "depth": 1,
-        "line": 1245,
+        "line": 1224,
         "id": 45
        },
        {
         "title": "URL：客户端看前缀，服务器看后缀",
         "depth": 1,
-        "line": 1257,
+        "line": 1236,
         "id": 46
        },
        {
         "title": "HTTP 请求",
         "depth": 1,
-        "line": 1281,
+        "line": 1260,
         "id": 47
        },
        {
         "title": "HTTP 响应",
         "depth": 1,
-        "line": 1312,
+        "line": 1291,
         "id": 48
        },
        {
         "title": "一次完整的 HTTP 事务",
         "depth": 1,
-        "line": 1343,
+        "line": 1322,
         "id": 49
        },
        {
@@ -16317,96 +16317,96 @@ const routes = [
        {
         "title": "HTTP 的无状态与连接管理",
         "depth": 1,
-        "line": 1393,
+        "line": 1372,
         "id": 51
        },
        {
         "title": "Tiny 概貌与已知缺陷",
         "depth": 1,
-        "line": 1407,
+        "line": 1386,
         "id": 52
        },
        {
         "title": "Tiny 的处理流程",
         "depth": 1,
-        "line": 1428,
+        "line": 1407,
         "id": 53
        },
        {
         "title": "Tiny 的函数分工",
         "depth": 1,
-        "line": 1457,
+        "line": 1472,
         "id": 54
        },
        {
         "title": "parse_uri：把 URI 变成文件名与 CGI 参数",
         "depth": 1,
-        "line": 1470,
+        "line": 1449,
         "id": 55
        },
        {
         "title": "serve_static 与 get_filetype",
         "depth": 1,
-        "line": 1505,
+        "line": 1520,
         "id": 56
        },
        {
         "title": "clienterror：返回错误响应",
         "depth": 1,
-        "line": 1566,
+        "line": 1545,
         "id": 57
        },
        {
         "title": "CGI：动态内容服务的机制",
         "depth": 1,
-        "line": 1594,
+        "line": 1573,
         "id": 58
        },
        {
         "title": "adder：一个完整的 CGI 例子",
         "depth": 1,
-        "line": 1681,
+        "line": 1660,
         "id": 59
        },
        {
         "title": "CGI 实现中的两个细节与 CGI 的演进",
         "depth": 1,
-        "line": 1758,
+        "line": 1737,
         "id": 60
        },
        {
         "title": "容易混淆之处",
-        "line": 1778,
+        "line": 1757,
         "id": 61
        },
        {
         "title": "accept 返回的是什么",
         "depth": 1,
-        "line": 1780,
+        "line": 1759,
         "id": 62
        },
        {
         "title": "accept 的第三个参数是值-结果参数",
         "depth": 1,
-        "line": 1784,
+        "line": 1763,
         "id": 63
        },
        {
         "title": "为什么 fork 之后父子都要 close",
         "depth": 1,
-        "line": 1788,
+        "line": 1767,
         "id": 64
        },
        {
         "title": "对端关闭后继续 write：SIGPIPE 与 EPIPE",
         "depth": 1,
-        "line": 1792,
+        "line": 1771,
         "id": 65
        },
        {
         "title": "僵尸进程与 SIGCHLD",
         "depth": 1,
-        "line": 1802,
+        "line": 1781,
         "id": 66
        },
        {
@@ -16430,49 +16430,49 @@ const routes = [
        {
         "title": "fflush 与 exit：什么时候\"不刷新真的会丢\"",
         "depth": 1,
-        "line": 1824,
+        "line": 1820,
         "id": 70
        },
        {
         "title": "套接字也是文件，但是\"有边界的文件\"",
         "depth": 1,
-        "line": 1833,
+        "line": 1820,
         "id": 71
        },
        {
         "title": "MIME 表与 Tiny 的实际行为",
         "depth": 1,
-        "line": 1837,
+        "line": 1816,
         "id": 72
        },
        {
         "title": "cgi-bin 的两种匹配方式",
         "depth": 1,
-        "line": 1841,
+        "line": 1820,
         "id": 73
        },
        {
         "title": "CGI 响应头为什么分成两组",
         "depth": 1,
-        "line": 0,
+        "line": 1820,
         "id": 74
        },
        {
         "title": "并发服务器三种方案的取舍",
         "depth": 1,
-        "line": 0,
+        "line": 1820,
         "id": 75
        },
        {
         "title": "域名到 IP 不是函数",
         "depth": 1,
-        "line": 0,
+        "line": 1820,
         "id": 76
        },
        {
         "title": "Tiny 的\"顺序执行\"与 239 行",
         "depth": 1,
-        "line": 0,
+        "line": 1820,
         "id": 77
        },
        {
