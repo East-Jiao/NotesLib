@@ -6,10 +6,11 @@
 
 | 方向 | 课程 |
 | --- | --- |
+| 数学 | [格论](HydraLib/Documents/Structured%20Notes/01.数学/离散数学/05.格论.md) · [概率论与数理统计](HydraLib/Documents/Structured%20Notes/01.数学/概率论与数理统计) |
 | 计算机基础 | [系统课程](HydraLib/Documents/Structured%20Notes/02.计算机基础) · [动态规划](HydraLib/Documents/Structured%20Notes/02.计算机基础/数据结构与算法/17.动态规划) |
 | 语言与工具 | [C++](HydraLib/Documents/Structured%20Notes/03.编程语言/C%2B%2B) · [C#](HydraLib/Documents/Structured%20Notes/03.编程语言/CSharp) · [软件开发](HydraLib/Documents/Structured%20Notes/04.软件开发) |
-| 计算机图形学 | [3D 数学](HydraLib/Documents/Structured%20Notes/05.计算机图形学/3D%20数学) · [图形学原理](HydraLib/Documents/Structured%20Notes/05.计算机图形学/图形学原理) · [图形 API](HydraLib/Documents/Structured%20Notes/05.计算机图形学/图形%20API) |
-| 游戏开发 | [Unity](HydraLib/Documents/Structured%20Notes/06.游戏开发/Unity) · [引擎架构](HydraLib/Documents/Structured%20Notes/06.游戏开发/游戏引擎架构) · [技术美术](HydraLib/Documents/Structured%20Notes/06.游戏开发/技术美术) |
+| 计算机图形学 | [3D 数学](HydraLib/Documents/Structured%20Notes/05.计算机图形学/3D%20数学) · [图形学原理](HydraLib/Documents/Structured%20Notes/05.计算机图形学/图形学原理) · [高等计算机图形学](HydraLib/Documents/Structured%20Notes/05.计算机图形学/高等计算机图形学) · [图形 API](HydraLib/Documents/Structured%20Notes/05.计算机图形学/图形%20API) |
+| 游戏开发 | [Unity](HydraLib/Documents/Structured%20Notes/06.游戏开发/Unity) · [引擎架构](HydraLib/Documents/Structured%20Notes/06.游戏开发/游戏引擎架构) · [游戏概率](HydraLib/Documents/Structured%20Notes/06.游戏开发/游戏设计与策划/游戏概率) · [技术美术](HydraLib/Documents/Structured%20Notes/06.游戏开发/技术美术) |
 | 人工智能 | [计算机视觉](HydraLib/Documents/Structured%20Notes/07.人工智能/计算机视觉) · [OpenCV 与 C++](HydraLib/Documents/Structured%20Notes/07.人工智能/计算机视觉/OpenCV) |
 
 ## 参考书

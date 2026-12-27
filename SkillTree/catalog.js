@@ -2418,7 +2418,7 @@ const routes = [
   "name": "离散数学",
   "category": "01 · 数学",
   "icon": "chart",
-  "guide": "用逻辑、集合、图与计数描述离散问题。",
+  "guide": "学习数理逻辑、集合论、代数系统、图论和格论。",
   "branches": [
    "Documents/Structured Notes/01.数学/离散数学/"
   ],
@@ -2643,284 +2643,55 @@ const routes = [
        "algo/数据结构与算法/12.图的经典算法",
        "algo/数据结构与算法/13.查找"
       ]
-     }
-    ]
-   },
-   {
-    "name": "专题练习",
-    "chapters": [
+     },
      {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/命题逻辑与等值演算",
-      "title": "命题逻辑与等值演算",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/01.命题逻辑与等值演算.md",
+      "id": "discrete/lattice",
+      "title": "格论",
+      "path": "Documents/Structured Notes/01.数学/离散数学/05.格论.md",
       "items": [
        {
-        "title": "命题逻辑与等值演算",
+        "id": 0,
         "line": 0,
-        "id": 0
+        "title": "格论"
        },
        {
-        "title": "命题与联结词",
+        "id": 1,
         "line": 4,
-        "id": 1
+        "title": "偏序与界"
        },
        {
-        "title": "等值演算基本律",
-        "line": 19,
-        "id": 2
+        "id": 2,
+        "line": 12,
+        "title": "交与并"
        },
        {
-        "title": "范式",
-        "line": 29,
-        "id": 3
-       },
-       {
-        "title": "与电路的映射",
-        "line": 35,
-        "id": 4
-       },
-       {
-        "title": "游戏中的应用",
+        "id": 3,
         "line": 39,
-        "id": 5
+        "title": "代数刻画与对偶"
        },
        {
-        "title": "相关",
-        "line": 44,
-        "id": 6
+        "id": 4,
+        "line": 51,
+        "title": "分配格与模格"
+       },
+       {
+        "id": 5,
+        "line": 59,
+        "title": "补元与布尔代数"
+       },
+       {
+        "id": 6,
+        "line": 65,
+        "title": "完备格与数据流分析"
+       },
+       {
+        "id": 7,
+        "line": 71,
+        "title": "C++17 判格实验"
        }
       ],
-      "summary": "联结词、等值律、范式，条件表达式引擎的数学底座",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/谓词逻辑与量词",
-      "title": "谓词逻辑与量词",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/02.谓词逻辑与量词.md",
-      "items": [
-       {
-        "title": "谓词逻辑与量词",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "个体词、谓词与量词",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "量词否定（面试/考试高频）",
-        "line": 11,
-        "id": 2
-       },
-       {
-        "title": "蕴含推理规则",
-        "line": 20,
-        "id": 3
-       },
-       {
-        "title": "游戏中的应用",
-        "line": 31,
-        "id": 4
-       },
-       {
-        "title": "相关",
-        "line": 36,
-        "id": 5
-       }
-      ],
-      "summary": "∀/∃、量词否定、推理规则，条件系统的升级版",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/集合论与关系",
-      "title": "集合论与关系",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/03.集合论与关系.md",
-      "items": [
-       {
-        "title": "集合论与关系",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "集合运算",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "关系 R ⊆ A×A",
-        "line": 8,
-        "id": 2
-       },
-       {
-        "title": "三类特殊关系",
-        "line": 18,
-        "id": 3
-       },
-       {
-        "title": "闭包",
-        "line": 24,
-        "id": 4
-       },
-       {
-        "title": "相关",
-        "line": 28,
-        "id": 5
-       }
-      ],
-      "summary": "等价/偏序关系与闭包，分组与依赖建模",
-      "goal": "用自己的例子复述集合论与关系，指出它的适用条件。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/图论基础概念",
-      "title": "图论基础概念",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/04.图论基础概念.md",
-      "items": [
-       {
-        "title": "图论基础概念",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "基本定义",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "特殊图",
-        "line": 10,
-        "id": 2
-       },
-       {
-        "title": "与数据结构图的分工",
-        "line": 16,
-        "id": 3
-       },
-       {
-        "title": "游戏中的应用",
-        "line": 20,
-        "id": 4
-       },
-       {
-        "title": "相关",
-        "line": 25,
-        "id": 5
-       }
-      ],
-      "summary": "度/连通/欧拉与哈密顿，建模先行于算法",
-      "goal": "用自己的例子复述图论基础概念，指出它的适用条件。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/树的计数与生成树",
-      "title": "树的计数与生成树",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/05.树的计数与生成树.md",
-      "items": [
-       {
-        "title": "树的计数与生成树",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "无向树的计数",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "有向树的场景",
-        "line": 10,
-        "id": 2
-       },
-       {
-        "title": "游戏相关",
-        "line": 15,
-        "id": 3
-       },
-       {
-        "title": "相关",
-        "line": 20,
-        "id": 4
-       }
-      ],
-      "summary": "Cayley、矩阵树定理、MST 的离散数学视角",
-      "goal": "用自己的例子复述树的计数与生成树，指出它的适用条件。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/代数结构入门",
-      "title": "代数结构入门",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/06.代数结构入门.md",
-      "items": [
-       {
-        "title": "代数结构入门",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "从运算系统到群",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "环与域",
-        "line": 17,
-        "id": 2
-       },
-       {
-        "title": "为什么引擎程序员要懂",
-        "line": 22,
-        "id": 3
-       },
-       {
-        "title": "相关",
-        "line": 28,
-        "id": 4
-       }
-      ],
-      "summary": "群环域，XOR 与四元数的代数保证",
-      "goal": "用自己的例子复述代数结构入门，指出它的适用条件。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/离散数学/专题练习/组合计数基础",
-      "title": "组合计数基础",
-      "path": "Documents/Structured Notes/01.数学/离散数学/专题练习/07.组合计数基础.md",
-      "items": [
-       {
-        "title": "组合计数基础",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "两大法则",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "排列与组合",
-        "line": 9,
-        "id": 2
-       },
-       {
-        "title": "容斥原理",
-        "line": 20,
-        "id": 3
-       },
-       {
-        "title": "鸽巢原理",
-        "line": 24,
-        "id": 4
-       },
-       {
-        "title": "游戏数值场景",
-        "line": 28,
-        "id": 5
-       },
-       {
-        "title": "相关",
-        "line": 34,
-        "id": 6
-       }
-      ],
-      "summary": "排列组合、容斥、鸽巢，数值与抽卡模型的工具箱",
-      "goal": "用自己的例子复述组合计数基础，指出它的适用条件。"
+      "summary": "资源包 A、B 各自依赖若干模块。",
+      "goal": "从偏序判定交与并，检验分配律与补元。"
      }
     ]
    }
@@ -2933,7 +2704,7 @@ const routes = [
   "name": "概率论与数理统计",
   "category": "01 · 数学",
   "icon": "chart",
-  "guide": "从分布与估计到掉落和保底模拟。",
+  "guide": "从随机事件和分布学到参数估计、假设检验与回归分析。",
   "branches": [
    "Documents/Structured Notes/01.数学/概率论与数理统计/"
   ],
@@ -3462,457 +3233,6 @@ const routes = [
        "note/Documents/Structured Notes/System/7.数据表、模拟与平衡验证",
        "note/Documents/Structured Notes/数学/数值分析/5.函数的数值逼近"
       ]
-     }
-    ]
-   },
-   {
-    "name": "游戏概率与复习",
-    "chapters": [
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/概率基础与计数",
-      "title": "概率基础与计数",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/01.概率基础与计数.md",
-      "items": [
-       {
-        "title": "概率基础与计数",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "概率的公理化与三大公式",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "贝叶斯的直觉（高频考点）",
-        "line": 15,
-        "id": 2
-       },
-       {
-        "title": "计数原理（笔试工具箱）",
-        "line": 26,
-        "id": 3
-       },
-       {
-        "title": "事件关系速查（易错点）",
-        "line": 42,
-        "id": 4
-       },
-       {
-        "title": "面试高频",
-        "line": 51,
-        "id": 5
-       },
-       {
-        "title": "延伸",
-        "line": 58,
-        "id": 6
-       }
-      ],
-      "summary": "古典概型、排列组合、条件概率、全概率与贝叶斯",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/随机变量与分布族",
-      "title": "随机变量与分布族",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/02.随机变量与分布族.md",
-      "items": [
-       {
-        "title": "随机变量与分布族",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "随机变量与分布函数",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "离散分布族（游戏主力）",
-        "line": 12,
-        "id": 2
-       },
-       {
-        "title": "连续分布族",
-        "line": 29,
-        "id": 3
-       },
-       {
-        "title": "分布之间的关系图（记忆锚）",
-        "line": 44,
-        "id": 4
-       },
-       {
-        "title": "面试高频",
-        "line": 53,
-        "id": 5
-       },
-       {
-        "title": "延伸",
-        "line": 60,
-        "id": 6
-       }
-      ],
-      "summary": "离散：二项/几何/泊松；连续：均匀/正态/指数",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/期望方差与矩",
-      "title": "期望方差与矩",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/03.期望方差与矩.md",
-      "items": [
-       {
-        "title": "期望方差与矩",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "期望（Expectation）",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "经典期望题套路（笔试必会）",
-        "line": 14,
-        "id": 2
-       },
-       {
-        "title": "方差与标准差",
-        "line": 29,
-        "id": 3
-       },
-       {
-        "title": "方差的游戏语义（数值设计视角）",
-        "line": 38,
-        "id": 4
-       },
-       {
-        "title": "矩与分布形状",
-        "line": 47,
-        "id": 5
-       },
-       {
-        "title": "协方差与相关（数据向）",
-        "line": 56,
-        "id": 6
-       },
-       {
-        "title": "面试高频",
-        "line": 64,
-        "id": 7
-       },
-       {
-        "title": "延伸",
-        "line": 71,
-        "id": 8
-       }
-      ],
-      "summary": "期望线性性、方差可加、经典期望题套路",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/大数定律与中心极限",
-      "title": "大数定律与中心极限",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/04.大数定律与中心极限.md",
-      "items": [
-       {
-        "title": "大数定律与中心极限",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "大数定律（LLN）",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "中心极限定理（CLT）",
-        "line": 16,
-        "id": 2
-       },
-       {
-        "title": "CLT 的工程应用",
-        "line": 25,
-        "id": 3
-       },
-       {
-        "title": "两者合用的游戏案例（数值验算题）",
-        "line": 34,
-        "id": 4
-       },
-       {
-        "title": "相关定理速记",
-        "line": 45,
-        "id": 5
-       },
-       {
-        "title": "面试高频",
-        "line": 54,
-        "id": 6
-       },
-       {
-        "title": "延伸",
-        "line": 61,
-        "id": 7
-       }
-      ],
-      "summary": "频率稳定性、正态的统治力、抽卡体感",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/抽卡与保底模型",
-      "title": "抽卡与保底模型",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/05.抽卡与保底模型.md",
-      "items": [
-       {
-        "title": "抽卡与保底模型",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "基础：单抽模型（几何分布）",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "坑底保底（Hard Pity，确定性兜底）",
-        "line": 13,
-        "id": 2
-       },
-       {
-        "title": "概率递增（Soft Pity，主流原神式）",
-        "line": 23,
-        "id": 3
-       },
-       {
-        "title": "十连保底（至少一紫）模型",
-        "line": 34,
-        "id": 4
-       },
-       {
-        "title": "双概率池 / 大小保底（50/50 机制）",
-        "line": 43,
-        "id": 5
-       },
-       {
-        "title": "实现层注意（程序员视角）",
-        "line": 52,
-        "id": 6
-       },
-       {
-        "title": "面试高频",
-        "line": 62,
-        "id": 7
-       },
-       {
-        "title": "延伸",
-        "line": 69,
-        "id": 8
-       }
-      ],
-      "summary": "几何分布、概率递增、坑底保底、软保底",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/掉落与随机数系统",
-      "title": "掉落与随机数系统",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/06.掉落与随机数系统.md",
-      "items": [
-       {
-        "title": "掉落与随机数系统",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "权重掉落表（Roll 表）",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "掉落的两大范式",
-        "line": 18,
-        "id": 2
-       },
-       {
-        "title": "独立判定（每件独立掷）",
-        "line": 20,
-        "id": 3
-       },
-       {
-        "title": "整表判定（Choose-N / 保底槽）",
-        "line": 28,
-        "id": 4
-       },
-       {
-        "title": "掉落保护（Pity 状态机）",
-        "line": 36,
-        "id": 5
-       },
-       {
-        "title": "掉落组的组合语义（策划语言 → 数学）",
-        "line": 54,
-        "id": 6
-       },
-       {
-        "title": "高频坑（程序员视角）",
-        "line": 64,
-        "id": 7
-       },
-       {
-        "title": "面试高频",
-        "line": 73,
-        "id": 8
-       },
-       {
-        "title": "延伸",
-        "line": 80,
-        "id": 9
-       }
-      ],
-      "summary": "权重表、独立 vs 不独立掉落、保底状态机、伪随机分布 PRD",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/数值模拟与验证",
-      "title": "数值模拟与验证",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/07.数值模拟与验证.md",
-      "items": [
-       {
-        "title": "数值模拟与验证",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "蒙特卡洛验证流程",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "关键统计量的验证清单",
-        "line": 26,
-        "id": 2
-       },
-       {
-        "title": "卡方拟合检验（对公示概率的合规验证）",
-        "line": 36,
-        "id": 3
-       },
-       {
-        "title": "A/B 测试的统计纪律（游戏运营）",
-        "line": 45,
-        "id": 4
-       },
-       {
-        "title": "面试高频",
-        "line": 57,
-        "id": 5
-       },
-       {
-        "title": "延伸",
-        "line": 64,
-        "id": 6
-       }
-      ],
-      "summary": "蒙特卡洛验证数值表、置信区间、A/B 显著性",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/参数估计",
-      "title": "参数估计",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/08.参数估计.md",
-      "items": [
-       {
-        "title": "参数估计",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "抽样与统计量",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "点估计的两大方法",
-        "line": 13,
-        "id": 2
-       },
-       {
-        "title": "估计量的评价标准（面试背诵）",
-        "line": 24,
-        "id": 3
-       },
-       {
-        "title": "置信区间（区间估计）",
-        "line": 35,
-        "id": 4
-       },
-       {
-        "title": "贝叶斯估计（对比视角）",
-        "line": 50,
-        "id": 5
-       },
-       {
-        "title": "面试高频",
-        "line": 60,
-        "id": 6
-       },
-       {
-        "title": "延伸",
-        "line": 67,
-        "id": 7
-       }
-      ],
-      "summary": "点估计、矩估计/极大似然、置信区间",
-      "goal": "完成示例，解释边界条件与失败原因。"
-     },
-     {
-      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/假设检验基础",
-      "title": "假设检验基础",
-      "path": "Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/09.假设检验基础.md",
-      "items": [
-       {
-        "title": "假设检验基础",
-        "line": 0,
-        "id": 0
-       },
-       {
-        "title": "基本框架（五步法）",
-        "line": 4,
-        "id": 1
-       },
-       {
-        "title": "两类错误（必考）",
-        "line": 14,
-        "id": 2
-       },
-       {
-        "title": "常用检验速查",
-        "line": 25,
-        "id": 3
-       },
-       {
-        "title": "游戏 A/B 测试实战（综合题）",
-        "line": 41,
-        "id": 4
-       },
-       {
-        "title": "多重比较与可信度危机",
-        "line": 52,
-        "id": 5
-       },
-       {
-        "title": "面试高频",
-        "line": 57,
-        "id": 6
-       },
-       {
-        "title": "延伸",
-        "line": 64,
-        "id": 7
-       }
-      ],
-      "summary": "p 值、t 检验/卡方、游戏 A/B 测试的坑",
-      "goal": "完成示例，解释边界条件与失败原因。"
      }
     ]
    }
@@ -8864,11 +8184,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/16.数学/8.杨辉三角与组合计数",
-      "title": "杨辉三角与组合计数",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/16.数学/08.杨辉三角与组合计数.md",
+      "title": "杨辉三角",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/16.数学/08.杨辉三角.md",
       "items": [
        {
-        "title": "杨辉三角与组合计数",
+        "title": "杨辉三角",
         "line": 0,
         "id": 0
        }
@@ -8878,11 +8198,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/16.数学/9.矩阵快速幂与线性递推",
-      "title": "矩阵快速幂与线性递推",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/16.数学/09.矩阵快速幂与线性递推.md",
+      "title": "矩阵快速幂",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/16.数学/09.矩阵快速幂.md",
       "items": [
        {
-        "title": "矩阵快速幂与线性递推",
+        "title": "矩阵快速幂",
         "line": 0,
         "id": 0
        }
@@ -9669,11 +8989,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/20.其他/2.双指针与逆序对",
-      "title": "双指针与逆序对",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/20.其他/02.双指针与逆序对.md",
+      "title": "逆序对",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/20.其他/02.逆序对.md",
       "items": [
        {
-        "title": "双指针与逆序对",
+        "title": "逆序对",
         "line": 0,
         "id": 0
        },
@@ -11441,11 +10761,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/12.网格路径、障碍与滚动数组",
-      "title": "网格路径、障碍与滚动数组",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/12.网格路径、障碍与滚动数组.md",
+      "title": "网格 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/12.网格 DP.md",
       "items": [
        {
-        "title": "网格路径、障碍与滚动数组",
+        "title": "网格 DP",
         "line": 0,
         "id": 0
        },
@@ -11460,11 +10780,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/13.编辑距离与路径还原",
-      "title": "编辑距离与路径还原",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/13.编辑距离与路径还原.md",
+      "title": "编辑距离",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/13.编辑距离.md",
       "items": [
        {
-        "title": "编辑距离与路径还原",
+        "title": "编辑距离",
         "line": 0,
         "id": 0
        },
@@ -11479,11 +10799,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/14.状态机 DP 与冷却期",
-      "title": "状态机 DP 与冷却期",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/14.状态机 DP 与冷却期.md",
+      "title": "状态机 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/14.状态机 DP.md",
       "items": [
        {
-        "title": "状态机 DP 与冷却期",
+        "title": "状态机 DP",
         "line": 0,
         "id": 0
        },
@@ -11498,11 +10818,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/15.DAG 上的最优路径与计数",
-      "title": "DAG 上的最优路径与计数",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/15.DAG 上的最优路径与计数.md",
+      "title": "DAG 上的动态规划",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/15.DAG 上的动态规划.md",
       "items": [
        {
-        "title": "DAG 上的最优路径与计数",
+        "title": "DAG 上的动态规划",
         "line": 0,
         "id": 0
        },
@@ -11517,11 +10837,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/16.树形 DP 与最大权独立集",
-      "title": "树形 DP 与最大权独立集",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/16.树形 DP 与最大权独立集.md",
+      "title": "树形 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/16.树形 DP.md",
       "items": [
        {
-        "title": "树形 DP 与最大权独立集",
+        "title": "树形 DP",
         "line": 0,
         "id": 0
        },
@@ -11536,11 +10856,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/17.树上背包与依赖选择",
-      "title": "树上背包与依赖选择",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/17.树上背包与依赖选择.md",
+      "title": "树上背包",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/17.树上背包.md",
       "items": [
        {
-        "title": "树上背包与依赖选择",
+        "title": "树上背包",
         "line": 0,
         "id": 0
        },
@@ -11555,11 +10875,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/18.集合状态压缩与旅行商",
-      "title": "集合状态压缩与旅行商",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/18.集合状态压缩与旅行商.md",
+      "title": "状态压缩 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/18.状态压缩 DP.md",
       "items": [
        {
-        "title": "集合状态压缩与旅行商",
+        "title": "状态压缩 DP",
         "line": 0,
         "id": 0
        },
@@ -11574,11 +10894,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/19.轮廓线与铺砖",
-      "title": "轮廓线与铺砖",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/19.轮廓线与铺砖.md",
+      "title": "轮廓线 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/19.轮廓线 DP.md",
       "items": [
        {
-        "title": "轮廓线与铺砖",
+        "title": "轮廓线 DP",
         "line": 0,
         "id": 0
        },
@@ -11593,11 +10913,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/20.数位 DP 与前导零",
-      "title": "数位 DP 与前导零",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/20.数位 DP 与前导零.md",
+      "title": "数位 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/20.数位 DP.md",
       "items": [
        {
-        "title": "数位 DP 与前导零",
+        "title": "数位 DP",
         "line": 0,
         "id": 0
        },
@@ -11612,11 +10932,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/21.概率与期望 DP",
-      "title": "概率与期望 DP",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/21.概率与期望 DP.md",
+      "title": "期望 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/21.期望 DP.md",
       "items": [
        {
-        "title": "概率与期望 DP",
+        "title": "期望 DP",
         "line": 0,
         "id": 0
        },
@@ -11631,11 +10951,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/22.博弈 DP 与分差",
-      "title": "博弈 DP 与分差",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/22.博弈 DP 与分差.md",
+      "title": "博弈 DP",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/22.博弈 DP.md",
       "items": [
        {
-        "title": "博弈 DP 与分差",
+        "title": "博弈 DP",
         "line": 0,
         "id": 0
        },
@@ -11650,11 +10970,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/23.单调队列优化与滑动窗口",
-      "title": "单调队列优化与滑动窗口",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/23.单调队列优化与滑动窗口.md",
+      "title": "单调队列优化",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/23.单调队列优化.md",
       "items": [
        {
-        "title": "单调队列优化与滑动窗口",
+        "title": "单调队列优化",
         "line": 0,
         "id": 0
        },
@@ -11669,11 +10989,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/24.斜率优化与直线下包络",
-      "title": "斜率优化与直线下包络",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/24.斜率优化与直线下包络.md",
+      "title": "斜率优化",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/17.动态规划/24.斜率优化.md",
       "items": [
        {
-        "title": "斜率优化与直线下包络",
+        "title": "斜率优化",
         "line": 0,
         "id": 0
        },
@@ -16279,245 +15599,245 @@ const routes = [
        {
         "title": "echo 服务器",
         "depth": 1,
-        "line": 1048,
+        "line": 1045,
         "id": 37
        },
        {
         "title": "编译、运行与用 telnet 测试",
         "depth": 1,
-        "line": 1092,
+        "line": 1083,
         "id": 38
        },
        {
         "title": "迭代式服务器的局限",
         "depth": 1,
-        "line": 1133,
+        "line": 1123,
         "id": 39
        },
        {
         "title": "并发服务器的三种方案",
         "depth": 1,
-        "line": 1141,
+        "line": 1130,
         "id": 40
        },
        {
         "title": "fork 之后的描述符共享",
         "depth": 1,
-        "line": 1153,
+        "line": 1142,
         "id": 41
        },
        {
         "title": "Web 服务器",
-        "line": 1153,
+        "line": 1142,
         "id": 42
        },
        {
         "title": "Web 服务与 HTTP",
         "depth": 1,
-        "line": 1155,
+        "line": 1143,
         "id": 43
        },
        {
         "title": "Web 内容与 MIME 类型",
         "depth": 1,
-        "line": 1187,
+        "line": 1175,
         "id": 44
        },
        {
         "title": "静态内容与动态内容",
         "depth": 1,
-        "line": 1201,
+        "line": 1188,
         "id": 45
        },
        {
         "title": "URL：客户端看前缀，服务器看后缀",
         "depth": 1,
-        "line": 1213,
+        "line": 1199,
         "id": 46
        },
        {
         "title": "HTTP 请求",
         "depth": 1,
-        "line": 1237,
+        "line": 1220,
         "id": 47
        },
        {
         "title": "HTTP 响应",
         "depth": 1,
-        "line": 1268,
+        "line": 1249,
         "id": 48
        },
        {
         "title": "一次完整的 HTTP 事务",
         "depth": 1,
-        "line": 1299,
+        "line": 1278,
         "id": 49
        },
        {
         "title": "代理服务器",
         "depth": 1,
-        "line": 1353,
+        "line": 1327,
         "id": 50
        },
        {
         "title": "HTTP 的无状态与连接管理",
         "depth": 1,
-        "line": 1349,
+        "line": 1323,
         "id": 51
        },
        {
         "title": "Tiny 概貌与已知缺陷",
         "depth": 1,
-        "line": 1363,
+        "line": 1336,
         "id": 52
        },
        {
         "title": "Tiny 的处理流程",
         "depth": 1,
-        "line": 1384,
+        "line": 1356,
         "id": 53
        },
        {
         "title": "Tiny 的函数分工",
         "depth": 1,
-        "line": 1449,
+        "line": 1417,
         "id": 54
        },
        {
         "title": "parse_uri：把 URI 变成文件名与 CGI 参数",
         "depth": 1,
-        "line": 1426,
+        "line": 1396,
         "id": 55
        },
        {
         "title": "serve_static 与 get_filetype",
         "depth": 1,
-        "line": 1497,
+        "line": 1464,
         "id": 56
        },
        {
         "title": "clienterror：返回错误响应",
         "depth": 1,
-        "line": 1522,
+        "line": 1487,
         "id": 57
        },
        {
         "title": "CGI：动态内容服务的机制",
         "depth": 1,
-        "line": 1550,
+        "line": 1512,
         "id": 58
        },
        {
         "title": "adder：一个完整的 CGI 例子",
         "depth": 1,
-        "line": 1637,
+        "line": 1594,
         "id": 59
        },
        {
         "title": "CGI 实现中的两个细节与 CGI 的演进",
         "depth": 1,
-        "line": 1714,
+        "line": 1667,
         "id": 60
        },
        {
         "title": "容易混淆之处",
-        "line": 1734,
+        "line": 1686,
         "id": 61
        },
        {
         "title": "accept 返回的是什么",
         "depth": 1,
-        "line": 1736,
+        "line": 1688,
         "id": 62
        },
        {
         "title": "accept 的第三个参数是值-结果参数",
         "depth": 1,
-        "line": 1740,
+        "line": 1692,
         "id": 63
        },
        {
         "title": "为什么 fork 之后父子都要 close",
         "depth": 1,
-        "line": 1744,
+        "line": 1695,
         "id": 64
        },
        {
         "title": "对端关闭后继续 write：SIGPIPE 与 EPIPE",
         "depth": 1,
-        "line": 1748,
+        "line": 1699,
         "id": 65
        },
        {
         "title": "僵尸进程与 SIGCHLD",
         "depth": 1,
-        "line": 1758,
+        "line": 1709,
         "id": 66
        },
        {
         "title": "\"服务器重启就 Address already in use\"",
         "depth": 1,
-        "line": 1789,
+        "line": 1739,
         "id": 67
        },
        {
         "title": "getaddrinfo 的错误码与 errno",
         "depth": 1,
-        "line": 1793,
+        "line": 1743,
         "id": 68
        },
        {
         "title": "一次 write 不等于一次 read",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 69
        },
        {
         "title": "fflush 与 exit：什么时候\"不刷新真的会丢\"",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 70
        },
        {
         "title": "套接字也是文件，但是\"有边界的文件\"",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 71
        },
        {
         "title": "MIME 表与 Tiny 的实际行为",
         "depth": 1,
-        "line": 1793,
+        "line": 1743,
         "id": 72
        },
        {
         "title": "cgi-bin 的两种匹配方式",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 73
        },
        {
         "title": "CGI 响应头为什么分成两组",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 74
        },
        {
         "title": "并发服务器三种方案的取舍",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 75
        },
        {
         "title": "域名到 IP 不是函数",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 76
        },
        {
         "title": "Tiny 的\"顺序执行\"与 239 行",
         "depth": 1,
-        "line": 1797,
+        "line": 1747,
         "id": 77
        },
        {
@@ -16557,422 +15877,422 @@ const routes = [
        {
         "title": "第二个客户端在什么地方被阻塞",
         "depth": 2,
-        "line": 43,
+        "line": 42,
         "id": 3
        },
        {
         "title": "缺陷与解法",
         "depth": 2,
-        "line": 53,
+        "line": 51,
         "id": 4
        },
        {
         "title": "三种基本方法",
         "depth": 1,
-        "line": 57,
+        "line": 54,
         "id": 5
        },
        {
         "title": "基于进程的并发服务",
-        "line": 69,
+        "line": 65,
         "id": 6
        },
        {
         "title": "为每个客户端派生一个进程",
         "depth": 1,
-        "line": 71,
+        "line": 67,
         "id": 7
        },
        {
         "title": "accept 的三步说明",
         "depth": 1,
-        "line": 109,
+        "line": 104,
         "id": 8
        },
        {
         "title": "执行模型：两个 close 分别为什么必要",
         "depth": 1,
-        "line": 127,
+        "line": 122,
         "id": 9
        },
        {
         "title": "实现时需要注意的问题与优缺点",
         "depth": 1,
-        "line": 142,
+        "line": 137,
         "id": 10
        },
        {
         "title": "基于事件的并发服务（I/O 多路复用）",
-        "line": 159,
+        "line": 154,
         "id": 11
        },
        {
         "title": "设计",
         "depth": 1,
-        "line": 161,
+        "line": 156,
         "id": 12
        },
        {
         "title": "select 函数",
         "depth": 1,
-        "line": 171,
+        "line": 166,
         "id": 13
        },
        {
         "title": "pool 结构与客户端池管理",
         "depth": 1,
-        "line": 204,
+        "line": 199,
         "id": 14
        },
        {
         "title": "服务器主循环",
         "depth": 1,
-        "line": 249,
+        "line": 244,
         "id": 15
        },
        {
         "title": "nready：两条路径各消费一次事件",
         "depth": 1,
-        "line": 331,
+        "line": 326,
         "id": 16
        },
        {
         "title": "带缓冲读与 select 之间的\"可见性缺口\"",
         "depth": 1,
-        "line": 340,
+        "line": 335,
         "id": 17
        },
        {
         "title": "【补充·课件之外】状态机、非阻塞 I/O 与 select/poll/epoll",
         "depth": 1,
-        "line": 358,
+        "line": 353,
         "id": 18
        },
        {
         "title": "事件驱动服务器的优缺点",
         "depth": 1,
-        "line": 390,
+        "line": 385,
         "id": 19
        },
        {
         "title": "基于线程的并发服务",
-        "line": 401,
+        "line": 396,
         "id": 20
        },
        {
         "title": "每连接一个线程（thread-per-connection）",
         "depth": 1,
-        "line": 403,
+        "line": 398,
         "id": 21
        },
        {
         "title": "执行模型",
         "depth": 1,
-        "line": 446,
+        "line": 441,
         "id": 22
        },
        {
         "title": "实现时需要注意的问题",
         "depth": 1,
-        "line": 460,
+        "line": 455,
         "id": 23
        },
        {
         "title": "基于线程服务的优缺点",
         "depth": 1,
-        "line": 471,
+        "line": 466,
         "id": 24
        },
        {
         "title": "三种方法的横向对比",
         "depth": 1,
-        "line": 478,
+        "line": 473,
         "id": 25
        },
        {
         "title": "线程与线程内存模型",
-        "line": 494,
+        "line": 489,
         "id": 26
        },
        {
         "title": "从进程视角到线程视角",
         "depth": 1,
-        "line": 496,
+        "line": 491,
         "id": 27
        },
        {
         "title": "线程内存模型",
         "depth": 1,
-        "line": 544,
+        "line": 539,
         "id": 28
        },
        {
         "title": "并发线程与执行",
         "depth": 1,
-        "line": 555,
+        "line": 550,
         "id": 29
        },
        {
         "title": "线程与进程的异同",
         "depth": 1,
-        "line": 561,
+        "line": 556,
         "id": 30
        },
        {
         "title": "Pthreads 接口",
         "depth": 1,
-        "line": 578,
+        "line": 573,
         "id": 31
        },
        {
         "title": "可结合线程与可分离线程",
         "depth": 1,
-        "line": 668,
+        "line": 663,
         "id": 32
        },
        {
         "title": "共享变量的判定",
         "depth": 1,
-        "line": 685,
+        "line": 680,
         "id": 33
        },
        {
         "title": "【补充·课件之外】线程参数的传递：传值还是传地址",
         "depth": 1,
-        "line": 754,
+        "line": 749,
         "id": 34
        },
        {
         "title": "共享变量与同步：竞争、进度图与信号量",
-        "line": 766,
+        "line": 761,
         "id": 35
        },
        {
         "title": "一个不安全的计数器：badcnt",
         "depth": 1,
-        "line": 768,
+        "line": 763,
         "id": 36
        },
        {
         "title": "汇编层面的分解：H / L / U / S / T",
         "depth": 1,
-        "line": 815,
+        "line": 810,
         "id": 37
        },
        {
         "title": "两种交错顺序：可行与出错",
         "depth": 1,
-        "line": 846,
+        "line": 841,
         "id": 38
        },
        {
         "title": "进度图：并发执行的状态空间",
         "depth": 1,
-        "line": 886,
+        "line": 881,
         "id": 39
        },
        {
         "title": "临界区与不安全区",
         "depth": 1,
-        "line": 898,
+        "line": 893,
         "id": 40
        },
        {
         "title": "强制互斥与信号量",
         "depth": 1,
-        "line": 935,
+        "line": 930,
         "id": 41
        },
        {
         "title": "名词：二进制信号量、互斥锁与计数信号量",
         "depth": 1,
-        "line": 985,
+        "line": 980,
         "id": 42
        },
        {
         "title": "用互斥锁修正 badcnt：goodcnt",
         "depth": 1,
-        "line": 1001,
+        "line": 996,
         "id": 43
        },
        {
         "title": "为什么互斥锁可以有效工作：禁止区包围不安全区",
         "depth": 1,
-        "line": 1019,
+        "line": 1014,
         "id": 44
        },
        {
         "title": "用信号量协调线程：经典同步问题",
-        "line": 1055,
+        "line": 1050,
         "id": 45
        },
        {
         "title": "总纲：信号量不只是锁",
         "depth": 1,
-        "line": 1057,
+        "line": 1052,
         "id": 46
        },
        {
         "title": "生产者-消费者问题（有界缓冲区）",
         "depth": 1,
-        "line": 1067,
+        "line": 1062,
         "id": 47
        },
        {
         "title": "读者-写者问题",
         "depth": 1,
-        "line": 1172,
+        "line": 1167,
         "id": 48
        },
        {
         "title": "【补充·课件之外】屏障（barrier / rendezvous）",
         "depth": 1,
-        "line": 1232,
+        "line": 1227,
         "id": 49
        },
        {
         "title": "基于预线程化的并发服务器",
         "depth": 1,
-        "line": 1268,
+        "line": 1263,
         "id": 50
        },
        {
         "title": "为什么 printf 需要额外的锁",
         "depth": 1,
-        "line": 1355,
+        "line": 1350,
         "id": 51
        },
        {
         "title": "线程安全与可重入性",
-        "line": 1368,
+        "line": 1363,
         "id": 52
        },
        {
         "title": "定义",
         "depth": 1,
-        "line": 1370,
+        "line": 1365,
         "id": 53
        },
        {
         "title": "四类线程不安全的函数",
         "depth": 1,
-        "line": 1374,
+        "line": 1369,
         "id": 54
        },
        {
         "title": "可重入函数",
         "depth": 1,
-        "line": 1465,
+        "line": 1460,
         "id": 55
        },
        {
         "title": "标准 C 库、系统调用与异步信号安全",
         "depth": 1,
-        "line": 1498,
+        "line": 1493,
         "id": 56
        },
        {
         "title": "errno 与线程局部存储",
         "depth": 1,
-        "line": 1517,
+        "line": 1512,
         "id": 57
        },
        {
         "title": "竞争与死锁",
-        "line": 1523,
+        "line": 1518,
         "id": 58
        },
        {
         "title": "竞争条件",
         "depth": 1,
-        "line": 1525,
+        "line": 1520,
         "id": 59
        },
        {
         "title": "死锁",
         "depth": 1,
-        "line": 1619,
+        "line": 1614,
         "id": 60
        },
        {
         "title": "【补充·课件之外】死锁的四个必要条件与一般性避免方法",
         "depth": 1,
-        "line": 1702,
+        "line": 1697,
         "id": 61
        },
        {
         "title": "性能：并发、并行与 Amdahl 定律",
-        "line": 1730,
+        "line": 1725,
         "id": 62
        },
        {
         "title": "并发与并行",
         "depth": 1,
-        "line": 1732,
+        "line": 1727,
         "id": 63
        },
        {
         "title": "同步的代价：把并行变成串行",
         "depth": 1,
-        "line": 1741,
+        "line": 1736,
         "id": 64
        },
        {
         "title": "【补充·课件之外】Amdahl 定律",
         "depth": 1,
-        "line": 1751,
+        "line": 1746,
         "id": 65
        },
        {
         "title": "线程数、上下文切换与线程池",
         "depth": 1,
-        "line": 1777,
+        "line": 1772,
         "id": 66
        },
        {
         "title": "三种方法的性能与适用场景",
         "depth": 1,
-        "line": 1788,
+        "line": 1783,
         "id": 67
        },
        {
         "title": "【补充·课件之外】进一步话题",
-        "line": 1801,
+        "line": 1796,
         "id": 68
        },
        {
         "title": "共享内存并发的三个本质困难",
         "depth": 1,
-        "line": 1805,
+        "line": 1800,
         "id": 69
        },
        {
         "title": "volatile 与内存序",
         "depth": 1,
-        "line": 1815,
+        "line": 1810,
         "id": 70
        },
        {
         "title": "信号量 vs 互斥锁 + 条件变量",
         "depth": 1,
-        "line": 1829,
+        "line": 1824,
         "id": 71
        },
        {
         "title": "无锁编程的直觉",
         "depth": 1,
-        "line": 1843,
+        "line": 1838,
         "id": 72
        },
        {
         "title": "从每连接一进程到协程：并发模型的谱系",
         "depth": 1,
-        "line": 1856,
+        "line": 1851,
         "id": 73
        },
        {
         "title": "容易混淆之处及其机理",
-        "line": 1872,
+        "line": 1867,
         "id": 74
        }
       ],
@@ -17003,11 +16323,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/01.一条指令如何经过整台机器",
-      "title": "一条指令如何经过整台机器",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/01.一条指令如何经过整台机器.md",
+      "title": "指令执行",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/01.指令执行.md",
       "items": [
        {
-        "title": "一条指令如何经过整台机器",
+        "title": "指令执行",
         "line": 0,
         "id": 0
        },
@@ -17027,11 +16347,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/02.逻辑门、寄存器与算术单元",
-      "title": "逻辑门、寄存器与算术单元",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/02.逻辑门、寄存器与算术单元.md",
+      "title": "数字逻辑",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/02.数字逻辑.md",
       "items": [
        {
-        "title": "逻辑门、寄存器与算术单元",
+        "title": "数字逻辑",
         "line": 0,
         "id": 0
        },
@@ -17051,11 +16371,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/03.从二进制编码到浮点误差",
-      "title": "从二进制编码到浮点误差",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/03.从二进制编码到浮点误差.md",
+      "title": "机器数",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/03.机器数.md",
       "items": [
        {
-        "title": "从二进制编码到浮点误差",
+        "title": "机器数",
         "line": 0,
         "id": 0
        },
@@ -17075,11 +16395,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/04.指令格式、寻址和数据通路",
-      "title": "指令格式、寻址和数据通路",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/04.指令格式、寻址和数据通路.md",
+      "title": "指令系统",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/04.指令系统.md",
       "items": [
        {
-        "title": "指令格式、寻址和数据通路",
+        "title": "指令系统",
         "line": 0,
         "id": 0
        },
@@ -17094,11 +16414,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/05.流水线冒险与吞吐量",
-      "title": "流水线冒险与吞吐量",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/05.流水线冒险与吞吐量.md",
+      "title": "指令流水线",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/05.指令流水线.md",
       "items": [
        {
-        "title": "流水线冒险与吞吐量",
+        "title": "指令流水线",
         "line": 0,
         "id": 0
        },
@@ -17113,11 +16433,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/06.主存、缓存映射与虚拟地址",
-      "title": "主存、缓存映射与虚拟地址",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/06.主存、缓存映射与虚拟地址.md",
+      "title": "存储层次结构",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/06.存储层次结构.md",
       "items": [
        {
-        "title": "主存、缓存映射与虚拟地址",
+        "title": "存储层次结构",
         "line": 0,
         "id": 0
        },
@@ -17137,11 +16457,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机组成原理/07.总线、中断和 DMA",
-      "title": "总线、中断和 DMA",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/07.总线、中断和 DMA.md",
+      "title": "输入输出系统",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机组成原理/07.输入输出系统.md",
       "items": [
        {
-        "title": "总线、中断和 DMA",
+        "title": "输入输出系统",
         "line": 0,
         "id": 0
        },
@@ -18569,11 +17889,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/操作系统/01.进程状态、调度与周转时间",
-      "title": "进程状态、调度与周转时间",
-      "path": "Documents/Structured Notes/02.计算机基础/操作系统/05.进程状态、调度与周转时间.md",
+      "title": "进程调度",
+      "path": "Documents/Structured Notes/02.计算机基础/操作系统/05.进程调度.md",
       "items": [
        {
-        "title": "进程状态、调度与周转时间",
+        "title": "进程调度",
         "line": 0,
         "id": 0
        },
@@ -18868,11 +18188,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/操作系统/02.信号量、管程与死锁安全序列",
-      "title": "信号量、管程与死锁安全序列",
-      "path": "Documents/Structured Notes/02.计算机基础/操作系统/11.信号量、管程与死锁安全序列.md",
+      "title": "进程同步",
+      "path": "Documents/Structured Notes/02.计算机基础/操作系统/11.进程同步.md",
       "items": [
        {
-        "title": "信号量、管程与死锁安全序列",
+        "title": "进程同步",
         "line": 0,
         "id": 0
        },
@@ -18985,11 +18305,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/操作系统/03.页表、置换与工作集",
-      "title": "页表、置换与工作集",
-      "path": "Documents/Structured Notes/02.计算机基础/操作系统/14.页表、置换与工作集.md",
+      "title": "页面置换",
+      "path": "Documents/Structured Notes/02.计算机基础/操作系统/14.页面置换.md",
       "items": [
        {
-        "title": "页表、置换与工作集",
+        "title": "页面置换",
         "line": 0,
         "id": 0
        },
@@ -19215,11 +18535,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/操作系统/04.文件分配、目录与崩溃恢复",
-      "title": "文件分配、目录与崩溃恢复",
-      "path": "Documents/Structured Notes/02.计算机基础/操作系统/19.文件分配、目录与崩溃恢复.md",
+      "title": "文件系统管理",
+      "path": "Documents/Structured Notes/02.计算机基础/操作系统/19.文件系统管理.md",
       "items": [
        {
-        "title": "文件分配、目录与崩溃恢复",
+        "title": "文件系统管理",
         "line": 0,
         "id": 0
        },
@@ -19481,11 +18801,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机网络/01.分层、链路利用率与差错控制",
-      "title": "分层、链路利用率与差错控制",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机网络/02.分层、链路利用率与差错控制.md",
+      "title": "数据链路层",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机网络/02.数据链路层.md",
       "items": [
        {
-        "title": "分层、链路利用率与差错控制",
+        "title": "数据链路层",
         "line": 0,
         "id": 0
        },
@@ -19653,11 +18973,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机网络/02.CIDR、路由表与转发过程",
-      "title": "CIDR、路由表与转发过程",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机网络/05.CIDR、路由表与转发过程.md",
+      "title": "IP 转发",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机网络/05.IP 转发.md",
       "items": [
        {
-        "title": "CIDR、路由表与转发过程",
+        "title": "IP 转发",
         "line": 0,
         "id": 0
        },
@@ -19756,11 +19076,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算机网络/03.可靠字节流、拥塞与应用边界",
-      "title": "可靠字节流、拥塞与应用边界",
-      "path": "Documents/Structured Notes/02.计算机基础/计算机网络/07.可靠字节流、拥塞与应用边界.md",
+      "title": "TCP 可靠传输",
+      "path": "Documents/Structured Notes/02.计算机基础/计算机网络/07.TCP 可靠传输.md",
       "items": [
        {
-        "title": "可靠字节流、拥塞与应用边界",
+        "title": "TCP 可靠传输",
         "line": 0,
         "id": 0
        },
@@ -20040,11 +19360,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据库系统/01.从存档需求推到关系代数",
-      "title": "从存档需求推到关系代数",
-      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/01.从存档需求推到关系代数.md",
+      "title": "关系代数",
+      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/01.关系代数.md",
       "items": [
        {
-        "title": "从存档需求推到关系代数",
+        "title": "关系代数",
         "line": 0,
         "id": 0
        },
@@ -20064,11 +19384,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据库系统/02.函数依赖、候选键与规范化",
-      "title": "函数依赖、候选键与规范化",
-      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/02.函数依赖、候选键与规范化.md",
+      "title": "关系规范化",
+      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/02.关系规范化.md",
       "items": [
        {
-        "title": "函数依赖、候选键与规范化",
+        "title": "关系规范化",
         "line": 0,
         "id": 0
        },
@@ -20088,11 +19408,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据库系统/03.页、B+树与连接计划",
-      "title": "页、B+树与连接计划",
-      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/03.页、B+树与连接计划.md",
+      "title": "查询优化",
+      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/03.查询优化.md",
       "items": [
        {
-        "title": "页、B+树与连接计划",
+        "title": "查询优化",
         "line": 0,
         "id": 0
        },
@@ -20112,11 +19432,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据库系统/04.事务、可串行化与隔离级别",
-      "title": "事务、可串行化与隔离级别",
-      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/04.事务、可串行化与隔离级别.md",
+      "title": "事务隔离",
+      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/04.事务隔离.md",
       "items": [
        {
-        "title": "事务、可串行化与隔离级别",
+        "title": "事务隔离",
         "line": 0,
         "id": 0
        },
@@ -20136,11 +19456,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/数据库系统/05.WAL、恢复与分布式提交",
-      "title": "WAL、恢复与分布式提交",
-      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/05.WAL、恢复与分布式提交.md",
+      "title": "事务恢复",
+      "path": "Documents/Structured Notes/02.计算机基础/数据库系统/05.事务恢复.md",
       "items": [
        {
-        "title": "WAL、恢复与分布式提交",
+        "title": "事务恢复",
         "line": 0,
         "id": 0
        },
@@ -20996,11 +20316,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/编译原理/01.贯穿案例：表达式的词法与文法设计",
-      "title": "贯穿案例：表达式的词法与文法设计",
-      "path": "Documents/Structured Notes/02.计算机基础/编译原理/03.贯穿案例：表达式的词法与文法设计.md",
+      "title": "表达式文法",
+      "path": "Documents/Structured Notes/02.计算机基础/编译原理/03.表达式文法.md",
       "items": [
        {
-        "title": "贯穿案例：表达式的词法与文法设计",
+        "title": "表达式文法",
         "line": 0,
         "id": 0
        },
@@ -21069,11 +20389,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/编译原理/02.FIRST、FOLLOW 和预测表",
-      "title": "FIRST、FOLLOW 和预测表",
-      "path": "Documents/Structured Notes/02.计算机基础/编译原理/05.FIRST、FOLLOW 和预测表.md",
+      "title": "预测分析",
+      "path": "Documents/Structured Notes/02.计算机基础/编译原理/05.预测分析.md",
       "items": [
        {
-        "title": "FIRST、FOLLOW 和预测表",
+        "title": "预测分析",
         "line": 0,
         "id": 0
        },
@@ -21147,11 +20467,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/编译原理/03.LR 项目集和归约的依据",
-      "title": "LR 项目集和归约的依据",
-      "path": "Documents/Structured Notes/02.计算机基础/编译原理/07.LR 项目集和归约的依据.md",
+      "title": "LR 自动机",
+      "path": "Documents/Structured Notes/02.计算机基础/编译原理/07.LR 自动机.md",
       "items": [
        {
-        "title": "LR 项目集和归约的依据",
+        "title": "LR 自动机",
         "line": 0,
         "id": 0
        },
@@ -21288,11 +20608,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/编译原理/05.控制流、活跃变量与字节码验证",
-      "title": "控制流、活跃变量与字节码验证",
-      "path": "Documents/Structured Notes/02.计算机基础/编译原理/11.控制流、活跃变量与字节码验证.md",
+      "title": "数据流分析",
+      "path": "Documents/Structured Notes/02.计算机基础/编译原理/11.数据流分析.md",
       "items": [
        {
-        "title": "控制流、活跃变量与字节码验证",
+        "title": "数据流分析",
         "line": 0,
         "id": 0
        },
@@ -21478,11 +20798,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算理论/01.语言、闭包与有限状态",
-      "title": "语言、闭包与有限状态",
-      "path": "Documents/Structured Notes/02.计算机基础/计算理论/01.语言、闭包与有限状态.md",
+      "title": "有限自动机",
+      "path": "Documents/Structured Notes/02.计算机基础/计算理论/01.有限自动机.md",
       "items": [
        {
-        "title": "语言、闭包与有限状态",
+        "title": "有限自动机",
         "line": 0,
         "id": 0
        },
@@ -21507,11 +20827,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算理论/02.正则表达式、子集构造与最小化",
-      "title": "正则表达式、子集构造与最小化",
-      "path": "Documents/Structured Notes/02.计算机基础/计算理论/02.正则表达式、子集构造与最小化.md",
+      "title": "正则语言",
+      "path": "Documents/Structured Notes/02.计算机基础/计算理论/02.正则语言.md",
       "items": [
        {
-        "title": "正则表达式、子集构造与最小化",
+        "title": "正则语言",
         "line": 0,
         "id": 0
        },
@@ -21555,11 +20875,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算理论/04.可判定性、识别器与归约方向",
-      "title": "可判定性、识别器与归约方向",
-      "path": "Documents/Structured Notes/02.计算机基础/计算理论/04.可判定性、识别器与归约方向.md",
+      "title": "可判定性",
+      "path": "Documents/Structured Notes/02.计算机基础/计算理论/04.可判定性.md",
       "items": [
        {
-        "title": "可判定性、识别器与归约方向",
+        "title": "可判定性",
         "line": 0,
         "id": 0
        },
@@ -21579,11 +20899,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/计算理论/05.复杂性、证书与问题转换",
-      "title": "复杂性、证书与问题转换",
-      "path": "Documents/Structured Notes/02.计算机基础/计算理论/05.复杂性、证书与问题转换.md",
+      "title": "计算复杂性",
+      "path": "Documents/Structured Notes/02.计算机基础/计算理论/05.计算复杂性.md",
       "items": [
        {
-        "title": "复杂性、证书与问题转换",
+        "title": "计算复杂性",
         "line": 0,
         "id": 0
        },
@@ -22010,9 +21330,9 @@ const routes = [
      },
      {
       "id": "cpp/RAII 与特殊成员",
-      "title": "RAII 与特殊成员",
+      "title": "资源所有权",
       "goal": "手写独占文件句柄和深拷贝缓冲区，覆盖自赋值、移动和构造途中失败，证明没有泄漏与重复释放。",
-      "path": "Documents/Structured Notes/03.编程语言/C++/02.生命周期与所有权/05.移动构造、资源句柄和异常保证.md",
+      "path": "Documents/Structured Notes/03.编程语言/C++/02.生命周期与所有权/05.资源所有权.md",
       "items": [
        {
         "title": "析构与栈展开",
@@ -22113,11 +21433,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/vector、span 与失效边界",
-      "title": "vector、span 与失效边界",
-      "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/02.vector、span 与失效边界.md",
+      "title": "迭代器失效",
+      "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/02.迭代器失效.md",
       "items": [
        {
-        "title": "vector、span 与失效边界",
+        "title": "迭代器失效",
         "line": 0,
         "id": 0
        },
@@ -23104,9 +22424,9 @@ const routes = [
      },
      {
       "id": "cpp/无锁结构与内存回收",
-      "title": "无锁结构与内存回收",
+      "title": "线程间通信",
       "goal": "实现单生产者单消费者环形队列，说明线性化点并用回绕测试验证容量边界。",
-      "path": "Documents/Structured Notes/03.编程语言/C++/05.并发与任务/04.发布、回收与渲染线程交接.md",
+      "path": "Documents/Structured Notes/03.编程语言/C++/05.并发与任务/04.线程间通信.md",
       "items": [
        {
         "title": "阻塞、无锁与无等待",
@@ -23137,9 +22457,9 @@ const routes = [
      },
      {
       "id": "cpp/实战 · 并发资源管线",
-      "title": "实战 · 并发资源管线",
+      "title": "线程间通信",
       "goal": "完成从磁盘加载到渲染线程提交的资源管线，提交可复现实验、正确性论证与性能报告。",
-      "path": "Documents/Structured Notes/03.编程语言/C++/05.并发与任务/04.发布、回收与渲染线程交接.md",
+      "path": "Documents/Structured Notes/03.编程语言/C++/05.并发与任务/04.线程间通信.md",
       "items": [
        {
         "title": "资源依赖与所有权图",
@@ -23406,11 +22726,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/C++/07.标准演进/14.C++14 · 推导、捕获与编译期循环",
-      "title": "C++14 · 推导、捕获与编译期循环",
-      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/02.C++14 · 推导、捕获与编译期循环.md",
+      "title": "C++14",
+      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/02.C++14.md",
       "items": [
        {
-        "title": "C++14 · 推导、捕获与编译期循环",
+        "title": "C++14",
         "line": 0,
         "id": 0
        },
@@ -23430,11 +22750,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/C++/07.标准演进/17.C++17 · 编译期分支和词汇类型",
-      "title": "C++17 · 编译期分支和词汇类型",
-      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/03.C++17 · 编译期分支和词汇类型.md",
+      "title": "C++17",
+      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/03.C++17.md",
       "items": [
        {
-        "title": "C++17 · 编译期分支和词汇类型",
+        "title": "C++17",
         "line": 0,
         "id": 0
        },
@@ -23454,9 +22774,9 @@ const routes = [
      },
      {
       "id": "cpp/模块与新标准迁移",
-      "title": "模块与新标准迁移",
+      "title": "C++20",
       "goal": "把小库从头文件迁到命名模块，记录编译器支持、增量构建和兼容性问题。",
-      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/04.C++20 · 约束、范围与资源生命周期.md",
+      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/04.C++20.md",
       "items": [
        {
         "title": "模块接口与实现单元",
@@ -23532,11 +22852,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/C++/07.标准演进/23.C++23 · 可恢复错误与多维视图",
-      "title": "C++23 · 可恢复错误与多维视图",
-      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/06.C++23 · 可恢复错误与多维视图.md",
+      "title": "C++23",
+      "path": "Documents/Structured Notes/03.编程语言/C++/07.标准演进/06.C++23.md",
       "items": [
        {
-        "title": "C++23 · 可恢复错误与多维视图",
+        "title": "C++23",
         "line": 0,
         "id": 0
        },
@@ -23594,11 +22914,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/03.编程语言/CSharp/01.类型与对象/00.CSharp 对象、值语义与可空性",
-      "title": "CSharp 对象、值语义与可空性",
-      "path": "Documents/Structured Notes/03.编程语言/CSharp/01.类型与对象/00.CSharp 对象、值语义与可空性.md",
+      "title": "类型系统",
+      "path": "Documents/Structured Notes/03.编程语言/CSharp/01.类型与对象/00.类型系统.md",
       "items": [
        {
-        "title": "CSharp 对象、值语义与可空性",
+        "title": "类型系统",
         "line": 0,
         "id": 0
        },
@@ -24163,11 +23483,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/CSharp/02.泛型与集合/03.LINQ、枚举器与帧分配",
-      "title": "LINQ、枚举器与帧分配",
-      "path": "Documents/Structured Notes/03.编程语言/CSharp/02.泛型与集合/03.LINQ、枚举器与帧分配.md",
+      "title": "LINQ",
+      "path": "Documents/Structured Notes/03.编程语言/CSharp/02.泛型与集合/03.LINQ.md",
       "items": [
        {
-        "title": "LINQ、枚举器与帧分配",
+        "title": "LINQ",
         "line": 0,
         "id": 0
        },
@@ -25047,9 +24367,9 @@ const routes = [
      },
      {
       "id": "cs/异步状态机与取消",
-      "title": "异步状态机与取消",
+      "title": "异步状态机",
       "goal": "实现可取消的并发下载，验证失败、超时与用户取消走不同路径。",
-      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/03.异步状态机与取消.md",
+      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/03.异步状态机.md",
       "items": [
        {
         "title": "Task 与 ValueTask",
@@ -25076,9 +24396,9 @@ const routes = [
      },
      {
       "id": "cs/多线程同步与背压",
-      "title": "多线程同步与背压",
+      "title": "线程同步",
       "goal": "实现有界生产者消费者队列，验证慢消费时内存有界且关闭不丢任务。",
-      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/04.多线程同步与背压.md",
+      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/04.线程同步.md",
       "items": [
        {
         "title": "竞态与可见性",
@@ -25105,9 +24425,9 @@ const routes = [
      },
      {
       "id": "cs/TCP 与 UDP 编程",
-      "title": "TCP 与 UDP 编程",
+      "title": "网络通信",
       "goal": "实现带长度前缀的回显协议，测试分段、合包、断开和重连。",
-      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/05.TCP、UDP 与 WebSocket 消息.md",
+      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/05.网络通信.md",
       "items": [
        {
         "title": "Socket 与端点",
@@ -25134,9 +24454,9 @@ const routes = [
      },
      {
       "id": "cs/HTTP 与 WebSocket",
-      "title": "HTTP 与 WebSocket",
+      "title": "网络通信",
       "goal": "实现支持取消和断线恢复的客户端，证明重试不会重复提交操作。",
-      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/05.TCP、UDP 与 WebSocket 消息.md",
+      "path": "Documents/Structured Notes/03.编程语言/CSharp/05.运行时与并发/05.网络通信.md",
       "items": [
        {
         "title": "HttpClient 生命周期",
@@ -25182,11 +24502,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/03.编程语言/Java/01.JVM、对象模型与集合",
-      "title": "JVM、对象模型与集合",
-      "path": "Documents/Structured Notes/03.编程语言/Java/01.JVM、对象模型与集合.md",
+      "title": "Java 运行时",
+      "path": "Documents/Structured Notes/03.编程语言/Java/01.Java 运行时.md",
       "items": [
        {
-        "title": "JVM、对象模型与集合",
+        "title": "Java 运行时",
         "line": 0,
         "id": 0
        },
@@ -25220,11 +24540,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/Java/03.Stream、Optional 与文件边界",
-      "title": "Stream、Optional 与文件边界",
-      "path": "Documents/Structured Notes/03.编程语言/Java/03.Stream、Optional 与文件边界.md",
+      "title": "Stream API",
+      "path": "Documents/Structured Notes/03.编程语言/Java/03.Stream API.md",
       "items": [
        {
-        "title": "Stream、Optional 与文件边界",
+        "title": "Stream API",
         "line": 0,
         "id": 0
        },
@@ -25239,11 +24559,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/03.编程语言/Java/04.线程、可见性与服务端任务",
-      "title": "线程、可见性与服务端任务",
-      "path": "Documents/Structured Notes/03.编程语言/Java/04.线程、可见性与服务端任务.md",
+      "title": "Java 并发编程",
+      "path": "Documents/Structured Notes/03.编程语言/Java/04.Java 并发编程.md",
       "items": [
        {
-        "title": "线程、可见性与服务端任务",
+        "title": "Java 并发编程",
         "line": 0,
         "id": 0
        },
@@ -28190,11 +27510,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/00.从 HTML 到可用的资产浏览器",
-      "title": "从 HTML 到可用的资产浏览器",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/00.从 HTML 到可用的资产浏览器.md",
+      "title": "资产浏览器",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/00.资产浏览器.md",
       "items": [
        {
-        "title": "从 HTML 到可用的资产浏览器",
+        "title": "资产浏览器",
         "line": 0,
         "id": 0
        },
@@ -29291,11 +28611,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/工具链/01.npm、pnpm、Yarn 与 Bun",
-      "title": "npm、pnpm、Yarn 与 Bun",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/工具链/01.npm、pnpm、Yarn 与 Bun.md",
+      "title": "包管理器",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/工具链/01.包管理器.md",
       "items": [
        {
-        "title": "npm、pnpm、Yarn 与 Bun",
+        "title": "包管理器",
         "line": 0,
         "id": 0
        },
@@ -29310,11 +28630,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/工具链/02.Vite、模块边界与产物检查",
-      "title": "Vite、模块边界与产物检查",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/工具链/02.Vite、模块边界与产物检查.md",
+      "title": "Vite",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/工具链/02.Vite.md",
       "items": [
        {
-        "title": "Vite、模块边界与产物检查",
+        "title": "Vite",
         "line": 0,
         "id": 0
        },
@@ -30070,11 +29390,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/Vue3/00.组合式 API 与资产列表",
-      "title": "组合式 API 与资产列表",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/Vue3/15.组合式 API 与资产列表.md",
+      "title": "组合式 API",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/Vue3/15.组合式 API.md",
       "items": [
        {
-        "title": "组合式 API 与资产列表",
+        "title": "组合式 API",
         "line": 0,
         "id": 0
        },
@@ -30491,11 +29811,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/React/01.组件、JSX 与状态归属",
-      "title": "组件、JSX 与状态归属",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/React/01.组件、JSX 与状态归属.md",
+      "title": "React 组件",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/React/01.React 组件.md",
       "items": [
        {
-        "title": "组件、JSX 与状态归属",
+        "title": "React 组件",
         "line": 0,
         "id": 0
        },
@@ -30510,11 +29830,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/React/02.状态快照、不可变更新与 reducer",
-      "title": "状态快照、不可变更新与 reducer",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/React/02.状态快照、不可变更新与 reducer.md",
+      "title": "状态管理",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/React/02.状态管理.md",
       "items": [
        {
-        "title": "状态快照、不可变更新与 reducer",
+        "title": "状态管理",
         "line": 0,
         "id": 0
        },
@@ -30529,11 +29849,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/04.软件开发/前端开发/React/03.Effect、取消和外部渲染器",
-      "title": "Effect、取消和外部渲染器",
-      "path": "Documents/Structured Notes/04.软件开发/前端开发/React/03.Effect、取消和外部渲染器.md",
+      "title": "useEffect",
+      "path": "Documents/Structured Notes/04.软件开发/前端开发/React/03.useEffect.md",
       "items": [
        {
-        "title": "Effect、取消和外部渲染器",
+        "title": "useEffect",
         "line": 0,
         "id": 0
        },
@@ -30567,11 +29887,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/后端开发/00.一个接口的四套实现与契约测试",
-      "title": "一个接口的四套实现与契约测试",
-      "path": "Documents/Structured Notes/04.软件开发/后端开发/00.一个接口的四套实现与契约测试.md",
+      "title": "接口契约测试",
+      "path": "Documents/Structured Notes/04.软件开发/后端开发/00.接口契约测试.md",
       "items": [
        {
-        "title": "一个接口的四套实现与契约测试",
+        "title": "接口契约测试",
         "line": 0,
         "id": 0
        },
@@ -30591,11 +29911,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/后端开发/ASP.NET Core/01.Minimal API 与依赖注入",
-      "title": "Minimal API 与依赖注入",
-      "path": "Documents/Structured Notes/04.软件开发/后端开发/ASP.NET Core/01.Minimal API 与依赖注入.md",
+      "title": "Minimal API",
+      "path": "Documents/Structured Notes/04.软件开发/后端开发/ASP.NET Core/01.Minimal API.md",
       "items": [
        {
-        "title": "Minimal API 与依赖注入",
+        "title": "Minimal API",
         "line": 0,
         "id": 0
        },
@@ -30610,11 +29930,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/04.软件开发/后端开发/ASP.NET Core/02.EF Core、取消与接口测试",
-      "title": "EF Core、取消与接口测试",
-      "path": "Documents/Structured Notes/04.软件开发/后端开发/ASP.NET Core/02.EF Core、取消与接口测试.md",
+      "title": "EF Core",
+      "path": "Documents/Structured Notes/04.软件开发/后端开发/ASP.NET Core/02.EF Core.md",
       "items": [
        {
-        "title": "EF Core、取消与接口测试",
+        "title": "EF Core",
         "line": 0,
         "id": 0
        },
@@ -32395,11 +31715,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/后端开发/Spring Boot/01.控制器、依赖注入与 JSON",
-      "title": "控制器、依赖注入与 JSON",
-      "path": "Documents/Structured Notes/04.软件开发/后端开发/Spring Boot/01.控制器、依赖注入与 JSON.md",
+      "title": "REST 控制器",
+      "path": "Documents/Structured Notes/04.软件开发/后端开发/Spring Boot/01.REST 控制器.md",
       "items": [
        {
-        "title": "控制器、依赖注入与 JSON",
+        "title": "REST 控制器",
         "line": 0,
         "id": 0
        },
@@ -32452,11 +31772,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/04.软件开发/桌面应用/Electron/01.主进程、预加载与界面通信",
-      "title": "主进程、预加载与界面通信",
-      "path": "Documents/Structured Notes/04.软件开发/桌面应用/Electron/01.主进程、预加载与界面通信.md",
+      "title": "进程间通信",
+      "path": "Documents/Structured Notes/04.软件开发/桌面应用/Electron/01.进程间通信.md",
       "items": [
        {
-        "title": "主进程、预加载与界面通信",
+        "title": "进程间通信",
         "line": 0,
         "id": 0
        }
@@ -32495,9 +31815,9 @@ const routes = [
     "chapters": [
      {
       "id": "cs/MAUI 项目与平台",
-      "title": "MAUI 项目与平台",
+      "title": "MAUI 单项目",
       "goal": "独立启动跨平台应用，画出依赖注入和页面构造路径。",
-      "path": "Documents/Structured Notes/04.软件开发/桌面应用/MAUI/01.项目、平台与控件映射.md",
+      "path": "Documents/Structured Notes/04.软件开发/桌面应用/MAUI/01.MAUI 单项目.md",
       "items": [
        {
         "title": "单项目结构与资源",
@@ -32520,9 +31840,9 @@ const routes = [
      },
      {
       "id": "cs/XAML 布局与绑定",
-      "title": "XAML 布局与绑定",
+      "title": "MVVM",
       "goal": "实现自适应主从页面，定位绑定失败并支持浅色与深色主题。",
-      "path": "Documents/Structured Notes/04.软件开发/桌面应用/MAUI/02.XAML 布局、绑定与 MVVM.md",
+      "path": "Documents/Structured Notes/04.软件开发/桌面应用/MAUI/02.MVVM.md",
       "items": [
        {
         "title": "Grid 与 StackLayout",
@@ -35251,11 +34571,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/01.从连续信号到像素",
-      "title": "从连续信号到像素",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/01.从连续信号到像素.md",
+      "title": "采样与重建",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/01.采样与重建.md",
       "items": [
        {
-        "title": "从连续信号到像素",
+        "title": "采样与重建",
         "line": 0,
         "id": 0
        },
@@ -35280,11 +34600,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/02.线性代数、坐标系和法线变换",
-      "title": "线性代数、坐标系和法线变换",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/02.线性代数、坐标系和法线变换.md",
+      "title": "坐标变换",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/02.坐标变换.md",
       "items": [
        {
-        "title": "线性代数、坐标系和法线变换",
+        "title": "坐标变换",
         "line": 0,
         "id": 0
        },
@@ -35309,11 +34629,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/03.透视投影、齐次裁剪与深度精度",
-      "title": "透视投影、齐次裁剪与深度精度",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/03.透视投影、齐次裁剪与深度精度.md",
+      "title": "透视投影",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/03.透视投影.md",
       "items": [
        {
-        "title": "透视投影、齐次裁剪与深度精度",
+        "title": "透视投影",
         "line": 0,
         "id": 0
        },
@@ -35338,11 +34658,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/04.三角形覆盖、插值与深度",
-      "title": "三角形覆盖、插值与深度",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/04.三角形覆盖、插值与深度.md",
+      "title": "三角形光栅化",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/04.三角形光栅化.md",
       "items": [
        {
-        "title": "三角形覆盖、插值与深度",
+        "title": "三角形光栅化",
         "line": 0,
         "id": 0
        },
@@ -35367,11 +34687,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/05.纹理重建、mipmap 与颜色",
-      "title": "纹理重建、mipmap 与颜色",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/05.纹理重建、mipmap 与颜色.md",
+      "title": "纹理过滤",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/05.纹理过滤.md",
       "items": [
        {
-        "title": "纹理重建、mipmap 与颜色",
+        "title": "纹理过滤",
         "line": 0,
         "id": 0
        },
@@ -35396,11 +34716,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/06.射线求交、遮挡与 BVH",
-      "title": "射线求交、遮挡与 BVH",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/06.射线求交、遮挡与 BVH.md",
+      "title": "光线追踪",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/06.光线追踪.md",
       "items": [
        {
-        "title": "射线求交、遮挡与 BVH",
+        "title": "光线追踪",
         "line": 0,
         "id": 0
        },
@@ -35425,11 +34745,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/07.辐射度量、BRDF 与直接光",
-      "title": "辐射度量、BRDF 与直接光",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/07.辐射度量、BRDF 与直接光.md",
+      "title": "直接光照",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/07.直接光照.md",
       "items": [
        {
-        "title": "辐射度量、BRDF 与直接光",
+        "title": "直接光照",
         "line": 0,
         "id": 0
        },
@@ -35454,11 +34774,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形学原理/08.蒙特卡洛积分与路径追踪",
-      "title": "蒙特卡洛积分与路径追踪",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/08.蒙特卡洛积分与路径追踪.md",
+      "title": "路径追踪",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形学原理/08.路径追踪.md",
       "items": [
        {
-        "title": "蒙特卡洛积分与路径追踪",
+        "title": "路径追踪",
         "line": 0,
         "id": 0
        },
@@ -35528,6 +34848,440 @@ const routes = [
    }
   ],
   "intro": "Documents/Structured Notes/05.计算机图形学/图形学原理/_目录.md"
+ },
+ {
+  "id": "advanced-graphics",
+  "title": "高等计算机图形学",
+  "name": "高等计算机图形学",
+  "icon": "cube",
+  "category": "05 · 计算机图形学",
+  "guide": "从光输运到实时渲染，再用网格、物理动画和逆向渲染实验验证结果。",
+  "intro": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/_目录.md",
+  "branches": [
+   "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/"
+  ],
+  "groups": [
+   {
+    "name": "物理渲染",
+    "chapters": [
+     {
+      "id": "advanced/1",
+      "title": "光输运方程",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/01.光输运方程.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "光输运方程"
+       },
+       {
+        "id": 1,
+        "line": 10,
+        "title": "把递归写成路径"
+       },
+       {
+        "id": 2,
+        "line": 27,
+        "title": "面积与立体角"
+       }
+      ],
+      "summary": "把镜头前一个表面的出射辐亮度拆为自发光和反射光。",
+      "goal": "用几何级数估计多次反射的截断偏差。"
+     },
+     {
+      "id": "advanced/2",
+      "title": "微表面模型",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/02.微表面模型.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "微表面模型"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "Cook–Torrance 反射项"
+       },
+       {
+        "id": 2,
+        "line": 14,
+        "title": "菲涅耳检验"
+       },
+       {
+        "id": 3,
+        "line": 32,
+        "title": "白炉实验"
+       }
+      ],
+      "summary": "表面由许多小镜面组成。",
+      "goal": "用白炉实验检查材质的能量预算。"
+     },
+     {
+      "id": "advanced/3",
+      "title": "多重重要性采样",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/03.多重重要性采样.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "多重重要性采样"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "权重怎样进入估计式"
+       },
+       {
+        "id": 2,
+        "line": 28,
+        "title": "在路径追踪器里放在哪里"
+       }
+      ],
+      "summary": "小光源照亮粗糙平面，随机按材质采方向很难碰到灯。",
+      "goal": "把两种策略的密度换算到相同测度。"
+     },
+     {
+      "id": "advanced/4",
+      "title": "路径追踪器",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/04.路径追踪器.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "路径追踪器"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "直接光与间接光"
+       },
+       {
+        "id": 2,
+        "line": 10,
+        "title": "俄罗斯轮盘赌"
+       },
+       {
+        "id": 3,
+        "line": 28,
+        "title": "排查亮点"
+       }
+      ],
+      "summary": "一条相机路径维护三项状态。",
+      "goal": "用吞吐量跟踪单条路径并核对终止概率。"
+     },
+     {
+      "id": "advanced/5",
+      "title": "体积渲染",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/05.体积渲染.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "体积渲染"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "从微分方程得到步进公式"
+       },
+       {
+        "id": 2,
+        "line": 27,
+        "title": "相函数与采样"
+       }
+      ],
+      "summary": "雾、烟和云会在光路中吸收和散射光。",
+      "goal": "用两种步长验证均匀介质的透射率。"
+     }
+    ]
+   },
+   {
+    "name": "实时渲染与加速",
+    "chapters": [
+     {
+      "id": "advanced/6",
+      "title": "层次包围盒",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/06.层次包围盒.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "层次包围盒"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "表面积启发式"
+       },
+       {
+        "id": 2,
+        "line": 25,
+        "title": "分桶构建与遍历"
+       }
+      ],
+      "summary": "BVH 把图元分组，每个内部节点保存覆盖后代的包围盒。",
+      "goal": "比较切分与叶节点的代价。"
+     },
+     {
+      "id": "advanced/7",
+      "title": "软阴影",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/07.软阴影.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "软阴影"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "深度比较过滤"
+       },
+       {
+        "id": 2,
+        "line": 21,
+        "title": "接触硬化"
+       },
+       {
+        "id": 3,
+        "line": 25,
+        "title": "诊断顺序"
+       }
+      ],
+      "summary": "点光源只需判断一条连接线是否被挡住。",
+      "goal": "从遮挡距离推导接触硬化。"
+     },
+     {
+      "id": "advanced/8",
+      "title": "预计算辐射传输",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/08.预计算辐射传输.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "预计算辐射传输"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "球谐投影"
+       },
+       {
+        "id": 2,
+        "line": 23,
+        "title": "坐标系与失效条件"
+       }
+      ],
+      "summary": "固定几何与漫反射材质，在远场光照下把某点的出射辐亮度写成环境光 L 与传输函数 T 的内积。",
+      "goal": "用常量环境验证球谐投影。"
+     },
+     {
+      "id": "advanced/9",
+      "title": "屏幕空间反射",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/09.屏幕空间反射.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "屏幕空间反射"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "重建与步进"
+       },
+       {
+        "id": 2,
+        "line": 21,
+        "title": "加速与补洞"
+       }
+      ],
+      "summary": "SSR 从当前帧已有的深度、法线和场景颜色估计反射。",
+      "goal": "定位视线遮挡和出屏造成的漏光。"
+     },
+     {
+      "id": "advanced/10",
+      "title": "时域重建",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/10.时域重建.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "时域重建"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "运动向量"
+       },
+       {
+        "id": 2,
+        "line": 8,
+        "title": "历史验证与融合"
+       },
+       {
+        "id": 3,
+        "line": 28,
+        "title": "降噪与验收"
+       }
+      ],
+      "summary": "TAA 用子像素抖动获取互补采样，再把前帧结果重投影到当前像素。",
+      "goal": "用运动向量与深度决定历史置信度。"
+     },
+     {
+      "id": "advanced/11",
+      "title": "蓄水池重采样",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/11.蓄水池重采样.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "蓄水池重采样"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "只保存一个候选"
+       },
+       {
+        "id": 2,
+        "line": 27,
+        "title": "从候选恢复估计"
+       },
+       {
+        "id": 3,
+        "line": 31,
+        "title": "空间与时间复用"
+       }
+      ],
+      "summary": "在有大量动态光源的场景中，每个像素为所有灯投射阴影射线代价很高。",
+      "goal": "检查重采样估计的归一化。"
+     }
+    ]
+   },
+   {
+    "name": "几何处理、动画与逆向渲染",
+    "chapters": [
+     {
+      "id": "advanced/12",
+      "title": "网格简化",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/12.网格简化.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "网格简化"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "平面距离的矩阵形式"
+       },
+       {
+        "id": 2,
+        "line": 23,
+        "title": "边折叠"
+       },
+       {
+        "id": 3,
+        "line": 27,
+        "title": "几何误差之外"
+       }
+      ],
+      "summary": "实时场景常为同一模型准备多个细节层级。",
+      "goal": "用平面距离计算边折叠代价。"
+     },
+     {
+      "id": "advanced/13",
+      "title": "细分曲面",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/13.细分曲面.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "细分曲面"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "Loop 细分"
+       },
+       {
+        "id": 2,
+        "line": 20,
+        "title": "实现顺序"
+       },
+       {
+        "id": 3,
+        "line": 24,
+        "title": "计数检验"
+       }
+      ],
+      "summary": "细分曲面通过局部规则不断加密控制网格。",
+      "goal": "用欧拉示性数检查细分拓扑。"
+     },
+     {
+      "id": "advanced/14",
+      "title": "物理动画",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/14.物理动画.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "物理动画"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "时间积分与稳定性"
+       },
+       {
+        "id": 2,
+        "line": 21,
+        "title": "约束投影"
+       },
+       {
+        "id": 3,
+        "line": 25,
+        "title": "实时引擎中的实验"
+       }
+      ],
+      "summary": "把布料视为顶点质量和边弹簧组成的系统。",
+      "goal": "比较积分稳定性与约束残差。"
+     },
+     {
+      "id": "advanced/15",
+      "title": "可微渲染",
+      "path": "Documents/Structured Notes/05.计算机图形学/高等计算机图形学/15.可微渲染.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "可微渲染"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "单像素反照率拟合"
+       },
+       {
+        "id": 2,
+        "line": 24,
+        "title": "几何边界"
+       },
+       {
+        "id": 3,
+        "line": 28,
+        "title": "可辨识性"
+       }
+      ],
+      "summary": "正向渲染把场景参数 θ 映射到图像 $R(\\theta)$。",
+      "goal": "用中心差分核对梯度并识别多解。"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "gl",
@@ -37224,11 +36978,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/图形 API/Vulkan/08.交换链同步与资源再次使用",
-      "title": "交换链同步与资源再次使用",
-      "path": "Documents/Structured Notes/05.计算机图形学/图形 API/Vulkan/08.交换链同步与资源再次使用.md",
+      "title": "交换链同步",
+      "path": "Documents/Structured Notes/05.计算机图形学/图形 API/Vulkan/08.交换链同步.md",
       "items": [
        {
-        "title": "交换链同步与资源再次使用",
+        "title": "交换链同步",
         "line": 0,
         "id": 0
        },
@@ -38053,11 +37807,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/Shader 语言/00.在 GLSL 和 HLSL 间迁移一段变换",
-      "title": "在 GLSL 和 HLSL 间迁移一段变换",
-      "path": "Documents/Structured Notes/05.计算机图形学/Shader 语言/00.在 GLSL 和 HLSL 间迁移一段变换.md",
+      "title": "着色器移植",
+      "path": "Documents/Structured Notes/05.计算机图形学/Shader 语言/00.着色器移植.md",
       "items": [
        {
-        "title": "在 GLSL 和 HLSL 间迁移一段变换",
+        "title": "着色器移植",
         "line": 0,
         "id": 0
        },
@@ -38072,11 +37826,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/05.计算机图形学/Shader 语言/01.GPU 中间表示与三种着色器环境",
-      "title": "GPU 中间表示与三种着色器环境",
-      "path": "Documents/Structured Notes/05.计算机图形学/Shader 语言/01.GPU 中间表示与三种着色器环境.md",
+      "title": "着色器中间表示",
+      "path": "Documents/Structured Notes/05.计算机图形学/Shader 语言/01.着色器中间表示.md",
       "items": [
        {
-        "title": "GPU 中间表示与三种着色器环境",
+        "title": "着色器中间表示",
         "line": 0,
         "id": 0
        },
@@ -39196,7 +38950,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "ConstantBuffer\\<T\\> 与 tbuffer",
+        "title": "ConstantBuffer<T> 与 tbuffer",
         "line": 45,
         "id": 2
        },
@@ -40440,11 +40194,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/Unity/01.引擎使用/00.从空场景到可交付的第一帧",
-      "title": "从空场景到可交付的第一帧",
-      "path": "Documents/Structured Notes/06.游戏开发/Unity/01.引擎使用/00.从空场景到可交付的第一帧.md",
+      "title": "Unity 场景搭建",
+      "path": "Documents/Structured Notes/06.游戏开发/Unity/01.引擎使用/00.Unity 场景搭建.md",
       "items": [
        {
-        "title": "从空场景到可交付的第一帧",
+        "title": "Unity 场景搭建",
         "line": 0,
         "id": 0
        },
@@ -40875,11 +40629,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/Unity/02.U2D/00.二维平台角色与稳定落地",
-      "title": "二维平台角色与稳定落地",
-      "path": "Documents/Structured Notes/06.游戏开发/Unity/02.U2D/00.二维平台角色与稳定落地.md",
+      "title": "二维角色控制器",
+      "path": "Documents/Structured Notes/06.游戏开发/Unity/02.U2D/00.二维角色控制器.md",
       "items": [
        {
-        "title": "二维平台角色与稳定落地",
+        "title": "二维角色控制器",
         "line": 0,
         "id": 0
        },
@@ -41290,11 +41044,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/Unity/03.U3D/09.三维移动、相机与地面约束",
-      "title": "三维移动、相机与地面约束",
-      "path": "Documents/Structured Notes/06.游戏开发/Unity/03.U3D/09.三维移动、相机与地面约束.md",
+      "title": "三维角色控制器",
+      "path": "Documents/Structured Notes/06.游戏开发/Unity/03.U3D/09.三维角色控制器.md",
       "items": [
        {
-        "title": "三维移动、相机与地面约束",
+        "title": "三维角色控制器",
         "line": 0,
         "id": 0
        },
@@ -41314,11 +41068,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/Unity/04.脚本与类库/00.UnityEngine、UGUI 与 CSharp 的职责",
-      "title": "UnityEngine、UGUI 与 CSharp 的职责",
-      "path": "Documents/Structured Notes/06.游戏开发/Unity/04.脚本与类库/00.UnityEngine、UGUI 与 CSharp 的职责.md",
+      "title": "Unity 脚本架构",
+      "path": "Documents/Structured Notes/06.游戏开发/Unity/04.脚本与类库/00.Unity 脚本架构.md",
       "items": [
        {
-        "title": "UnityEngine、UGUI 与 CSharp 的职责",
+        "title": "Unity 脚本架构",
         "line": 0,
         "id": 0
        },
@@ -42015,11 +41769,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/游戏引擎架构/00.最小引擎的模块边界与一帧所有权",
-      "title": "最小引擎的模块边界与一帧所有权",
-      "path": "Documents/Structured Notes/06.游戏开发/游戏引擎架构/03.最小引擎的模块边界与一帧所有权.md",
+      "title": "引擎模块化",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏引擎架构/03.引擎模块化.md",
       "items": [
        {
-        "title": "最小引擎的模块边界与一帧所有权",
+        "title": "引擎模块化",
         "line": 0,
         "id": 0
        },
@@ -42544,11 +42298,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/游戏引擎架构/01.渲染图、瞬态内存与跨队列依赖",
-      "title": "渲染图、瞬态内存与跨队列依赖",
-      "path": "Documents/Structured Notes/06.游戏开发/游戏引擎架构/14.渲染图、瞬态内存与跨队列依赖.md",
+      "title": "渲染图",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏引擎架构/14.渲染图.md",
       "items": [
        {
-        "title": "渲染图、瞬态内存与跨队列依赖",
+        "title": "渲染图",
         "line": 0,
         "id": 0
        },
@@ -43578,7 +43332,7 @@ const routes = [
   "name": "游戏设计与策划",
   "category": "06 · 游戏开发",
   "icon": "map",
-  "guide": "用战斗、关卡与系统数值验证设计假设。",
+  "guide": "把关卡、战斗与数值规则转成原型，用概率模型和对照实验验证。",
   "branches": [
    "Documents/Structured Notes/06.游戏开发/游戏设计与策划/"
   ],
@@ -43588,11 +43342,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/游戏设计与策划/00.规则原型、玩家反馈与验证",
-      "title": "规则原型、玩家反馈与验证",
-      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/00.规则原型、玩家反馈与验证.md",
+      "title": "游戏原型",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/00.游戏原型.md",
       "items": [
        {
-        "title": "规则原型、玩家反馈与验证",
+        "title": "游戏原型",
         "line": 0,
         "id": 0
        },
@@ -45067,6 +44821,226 @@ const routes = [
       ]
      }
     ]
+   },
+   {
+    "name": "游戏概率",
+    "chapters": [
+     {
+      "id": "gameprob/0",
+      "title": "概率模型",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/游戏概率/01.概率模型.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "概率模型"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "选择随机变量"
+       },
+       {
+        "id": 2,
+        "line": 15,
+        "title": "期望相同，手感可以相差很大"
+       },
+       {
+        "id": 3,
+        "line": 19,
+        "title": "多次独立试验"
+       }
+      ],
+      "summary": "一场战斗有 10 次攻击机会，每次命中概率 0.8，命中后有 0.25 的条件概率暴击。",
+      "goal": "从规则区分独立试验与条件事件。"
+     },
+     {
+      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/抽卡与保底模型",
+      "title": "保底机制",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/游戏概率/02.保底机制.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "保底机制"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "几何分布"
+       },
+       {
+        "id": 2,
+        "line": 8,
+        "title": "硬保底"
+       },
+       {
+        "id": 3,
+        "line": 16,
+        "title": "软保底"
+       },
+       {
+        "id": 4,
+        "line": 46,
+        "title": "十连规则"
+       },
+       {
+        "id": 5,
+        "line": 50,
+        "title": "目标物品与二次保底"
+       },
+       {
+        "id": 6,
+        "line": 54,
+        "title": "实现与持久化"
+       },
+       {
+        "id": 7,
+        "line": 58,
+        "title": "边界验收"
+       },
+       {
+        "id": 8,
+        "line": 62,
+        "title": "延伸"
+       }
+      ],
+      "summary": "记 T 为上次重置后首次获得指定稀有度所需的抽数。",
+      "goal": "计算硬保底、软保底与目标物品的期望。"
+     },
+     {
+      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/掉落与随机数系统",
+      "title": "掉落系统",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/游戏概率/03.掉落系统.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "掉落系统"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "权重采样"
+       },
+       {
+        "id": 2,
+        "line": 42,
+        "title": "互斥与独立"
+       },
+       {
+        "id": 3,
+        "line": 46,
+        "title": "连续未中保护"
+       },
+       {
+        "id": 4,
+        "line": 50,
+        "title": "掉落组"
+       },
+       {
+        "id": 5,
+        "line": 54,
+        "title": "工程边界"
+       },
+       {
+        "id": 6,
+        "line": 58,
+        "title": "性能取舍"
+       },
+       {
+        "id": 7,
+        "line": 62,
+        "title": "验收"
+       },
+       {
+        "id": 8,
+        "line": 66,
+        "title": "随机流隔离"
+       },
+       {
+        "id": 9,
+        "line": 70,
+        "title": "相关阅读"
+       }
+      ],
+      "summary": "先区分抽取单位。",
+      "goal": "验证权重区间和重复掉落。"
+     },
+     {
+      "id": "note/Documents/Structured Notes/01.数学/概率论与数理统计/游戏概率与复习/数值模拟与验证",
+      "title": "蒙特卡洛模拟",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/游戏概率/04.蒙特卡洛模拟.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "蒙特卡洛模拟"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "独立重置周期"
+       },
+       {
+        "id": 2,
+        "line": 29,
+        "title": "分位数与尾部"
+       },
+       {
+        "id": 3,
+        "line": 33,
+        "title": "拟合检验"
+       },
+       {
+        "id": 4,
+        "line": 37,
+        "title": "版本对照"
+       },
+       {
+        "id": 5,
+        "line": 41,
+        "title": "失败复盘"
+       },
+       {
+        "id": 6,
+        "line": 45,
+        "title": "相关阅读"
+       }
+      ],
+      "summary": "模拟器回答「如果这套规则重复很多次，会出现什么分布」。",
+      "goal": "对比等待时间的模拟分布与理论值。"
+     },
+     {
+      "id": "gameprob/4",
+      "title": "随机对照实验",
+      "path": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/游戏概率/05.随机对照实验.md",
+      "items": [
+       {
+        "id": 0,
+        "line": 0,
+        "title": "随机对照实验"
+       },
+       {
+        "id": 1,
+        "line": 4,
+        "title": "从差值到区间"
+       },
+       {
+        "id": 2,
+        "line": 14,
+        "title": "避免看错指标"
+       },
+       {
+        "id": 3,
+        "line": 18,
+        "title": "从模拟到真实数据"
+       }
+      ],
+      "summary": "目标是评估修改任务奖励后，玩家第二天返回的比例是否改变。",
+      "goal": "用实验设计区分观察相关与因果效应。"
+     }
+    ]
    }
   ],
   "intro": "Documents/Structured Notes/06.游戏开发/游戏设计与策划/_目录.md"
@@ -45088,11 +45062,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/06.游戏开发/技术美术/00.用同一条攻击动作联调动画和渲染",
-      "title": "用同一条攻击动作联调动画和渲染",
-      "path": "Documents/Structured Notes/06.游戏开发/技术美术/00.用同一条攻击动作联调动画和渲染.md",
+      "title": "战斗表现同步",
+      "path": "Documents/Structured Notes/06.游戏开发/技术美术/00.战斗表现同步.md",
       "items": [
        {
-        "title": "用同一条攻击动作联调动画和渲染",
+        "title": "战斗表现同步",
         "line": 0,
         "id": 0
        },
@@ -48531,11 +48505,11 @@ const routes = [
     "chapters": [
      {
       "id": "note/Documents/Structured Notes/07.人工智能/01.机器学习与深度学习基础/01.从最小二乘到训练集划分",
-      "title": "从最小二乘到训练集划分",
-      "path": "Documents/Structured Notes/07.人工智能/01.机器学习与深度学习基础/01.从最小二乘到训练集划分.md",
+      "title": "线性回归",
+      "path": "Documents/Structured Notes/07.人工智能/01.机器学习与深度学习基础/01.线性回归.md",
       "items": [
        {
-        "title": "从最小二乘到训练集划分",
+        "title": "线性回归",
         "line": 0,
         "id": 0
        },
@@ -48555,11 +48529,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/07.人工智能/01.机器学习与深度学习基础/02.反向传播与张量形状",
-      "title": "反向传播与张量形状",
-      "path": "Documents/Structured Notes/07.人工智能/01.机器学习与深度学习基础/02.反向传播与张量形状.md",
+      "title": "反向传播",
+      "path": "Documents/Structured Notes/07.人工智能/01.机器学习与深度学习基础/02.反向传播.md",
       "items": [
        {
-        "title": "反向传播与张量形状",
+        "title": "反向传播",
         "line": 0,
         "id": 0
        },
@@ -49785,8 +49759,8 @@ const routes = [
     "chapters": [
      {
       "id": "opencv/lesson01",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/01.第一个图像程序与 CMake.md",
-      "title": "第一个图像程序与 CMake",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/01.图像读写.md",
+      "title": "图像读写",
       "items": [
        {
         "title": "从文件到像素",
@@ -49809,8 +49783,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson02",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/02.Mat、像素寻址与内存所有权.md",
-      "title": "Mat、像素寻址与内存所有权",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/02.图像矩阵.md",
+      "title": "图像矩阵",
       "items": [
        {
         "title": "地址与坐标",
@@ -49828,8 +49802,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson03",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/03.通道、位深和颜色空间.md",
-      "title": "通道、位深和颜色空间",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/03.颜色空间.md",
+      "title": "颜色空间",
       "items": [
        {
         "title": "颜色分割",
@@ -49852,8 +49826,8 @@ const routes = [
     "chapters": [
      {
       "id": "opencv/lesson04",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/04.卷积核、降噪与梯度.md",
-      "title": "卷积核、降噪与梯度",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/04.图像滤波.md",
+      "title": "图像滤波",
       "items": [
        {
         "title": "手算一个边缘",
@@ -49876,8 +49850,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson05",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/05.阈值、形态学与连通域.md",
-      "title": "阈值、形态学与连通域",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/05.二值图像处理.md",
+      "title": "二值图像处理",
       "items": [
        {
         "title": "三种门限",
@@ -49895,8 +49869,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson06",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/06.轮廓、层级与几何拟合.md",
-      "title": "轮廓、层级与几何拟合",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/06.轮廓分析.md",
+      "title": "轮廓分析",
       "items": [
        {
         "title": "选择一个矩形候选",
@@ -49919,8 +49893,8 @@ const routes = [
     "chapters": [
      {
       "id": "opencv/lesson07",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/07.缩放、仿射与透视变换.md",
-      "title": "缩放、仿射与透视变换",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/07.几何变换.md",
+      "title": "几何变换",
       "items": [
        {
         "title": "给平面图像正视化",
@@ -49943,8 +49917,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson08",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/08.ORB 特征、匹配与单应估计.md",
-      "title": "ORB 特征、匹配与单应估计",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/08.特征匹配.md",
+      "title": "特征匹配",
       "items": [
        {
         "title": "从两近邻筛选对应点",
@@ -49962,8 +49936,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson09",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/09.相机标定、去畸变与位姿.md",
-      "title": "相机标定、去畸变与位姿",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/09.相机标定.md",
+      "title": "相机标定",
       "items": [
        {
         "title": "标定数据怎么采",
@@ -49986,8 +49960,8 @@ const routes = [
     "chapters": [
      {
       "id": "opencv/lesson10",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/10.视频帧、稀疏光流与跟踪丢失.md",
-      "title": "视频帧、稀疏光流与跟踪丢失",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/10.稀疏光流.md",
+      "title": "稀疏光流",
       "items": [
        {
         "title": "避免把前一帧覆盖掉",
@@ -50005,8 +49979,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson11",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/11.把相机图像交给渲染器.md",
-      "title": "把相机图像交给渲染器",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/11.纹理上传.md",
+      "title": "纹理上传",
       "items": [
        {
         "title": "可复现的上传基线",
@@ -50029,8 +50003,8 @@ const routes = [
      },
      {
       "id": "opencv/lesson12",
-      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/12.实战：文档边框检测与透视矫正.md",
-      "title": "实战 · 文档边框检测与透视矫正",
+      "path": "Documents/Structured Notes/07.人工智能/计算机视觉/OpenCV/12.文档矫正.md",
+      "title": "文档矫正",
       "items": [
        {
         "title": "从连续轮廓得到有序点",
@@ -58404,11 +58378,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Project Notes/TinyRenderer/02.从帧缓冲到可验证的三角形",
-      "title": "从帧缓冲到可验证的三角形",
-      "path": "Documents/Project Notes/TinyRenderer/02.从帧缓冲到可验证的三角形.md",
+      "title": "三角形光栅化",
+      "path": "Documents/Project Notes/TinyRenderer/02.三角形光栅化.md",
       "items": [
        {
-        "title": "从帧缓冲到可验证的三角形",
+        "title": "三角形光栅化",
         "line": 0,
         "id": 0
        },
@@ -58433,9 +58407,9 @@ const routes = [
     "chapters": [
      {
       "id": "cpp/实战 · 小型标准库",
-      "title": "实战 · 小型标准库",
+      "title": "容器异常安全",
       "goal": "交付支持移动专属元素的动态数组与智能句柄，和标准库随机差分测试，注入第 N 次分配失败验证回滚。",
-      "path": "Documents/Project Notes/小型标准库/01.用异常注入检查容器.md",
+      "path": "Documents/Project Notes/小型标准库/01.容器异常安全.md",
       "items": [
        {
         "title": "接口契约与复杂度表",
@@ -62795,11 +62769,11 @@ const routes = [
      },
      {
       "id": "note/Documents/Incremental Notes/工程摘记/资产加载回归记录法",
-      "title": "资产加载回归记录法",
-      "path": "Documents/Incremental Notes/Engineering/04.资产加载回归记录法.md",
+      "title": "资产加载回归测试",
+      "path": "Documents/Incremental Notes/Engineering/04.资产加载回归测试.md",
       "items": [
        {
-        "title": "资产加载回归记录法",
+        "title": "资产加载回归测试",
         "line": 0,
         "id": 0
        },
