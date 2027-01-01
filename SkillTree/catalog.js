@@ -2801,44 +2801,50 @@ const routes = [
        },
        {
         "title": "二维离散型随机变量及分布",
-        "line": 22,
+        "line": 21,
         "id": 1
        },
        {
         "title": "二维连续型随机变量及分布",
-        "line": 38,
+        "line": 36,
         "id": 2
        },
        {
         "title": "常用二维连续型随机变量的分布",
         "depth": 1,
-        "line": 59,
+        "line": 56,
         "id": 3
        },
        {
+        "title": "条件概率密度函数",
+        "line": 73,
+        "id": 8,
+        "depth": 1
+       },
+       {
         "title": "二维随机变量函数的分布",
-        "line": 88,
+        "line": 104,
         "id": 4
        },
        {
         "title": "离散型",
         "depth": 1,
-        "line": 89,
+        "line": 105,
         "id": 5
        },
        {
         "title": "连续型",
         "depth": 1,
-        "line": 94,
+        "line": 110,
         "id": 6
        },
        {
         "title": "n维随机变量",
-        "line": 122,
+        "line": 136,
         "id": 7
        }
       ],
-      "summary": "联合分布保留变量之间的依赖。把另一个变量求和或积分掉可得边缘分布，固定条件后再按条件概率归一化，可得条件分布。"
+      "summary": "联合密度沿一个坐标积分得到边缘密度。固定条件变量后，按其边缘密度归一化截面，就得到另一变量的条件密度。"
      },
      {
       "id": "prob/概率论与数理统计/4.随机变量的数字特征",
@@ -3772,159 +3778,162 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/01.绪论与复杂度.md",
       "items": [
        {
-        "title": "基本概念",
-        "line": 13,
+        "title": "数据结构的组成",
+        "line": 2,
         "id": 0
        },
        {
         "title": "数据、数据元素、数据项",
         "depth": 1,
-        "line": 15,
+        "line": 4,
         "id": 1
        },
        {
         "title": "数据结构的定义",
         "depth": 1,
-        "line": 34,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "逻辑结构的四种基本类型",
+        "title": "逻辑关系",
         "depth": 1,
-        "line": 48,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "存储结构的四种方式",
+        "title": "存储组织",
         "depth": 1,
-        "line": 68,
+        "line": 15,
         "id": 4
        },
        {
-        "title": "抽象数据类型（ADT）",
+        "title": "抽象数据类型",
         "depth": 1,
-        "line": 91,
+        "line": 17,
         "id": 5
        },
        {
-        "title": "算法",
-        "line": 127,
+        "title": "算法与正确性",
+        "line": 19,
         "id": 6
        },
        {
         "title": "算法的定义",
         "depth": 1,
-        "line": 129,
+        "line": 21,
         "id": 7
        },
        {
-        "title": "好算法的目标",
+        "title": "正确性论证",
         "depth": 1,
-        "line": 149,
+        "line": 23,
         "id": 8
        },
        {
-        "title": "算法与数据结构的关系",
+        "title": "算法依赖的操作",
         "depth": 1,
-        "line": 160,
+        "line": 25,
         "id": 9
        },
        {
         "title": "时间复杂度",
-        "line": 170,
+        "line": 44,
         "id": 10
        },
        {
-        "title": "为什么需要渐进分析",
+        "title": "规模和基本操作",
         "depth": 1,
-        "line": 172,
+        "line": 46,
         "id": 11
        },
        {
-        "title": "大 $O$、$\\Omega$、$\\Theta$ 记号",
+        "title": "渐进记号",
         "depth": 1,
-        "line": 184,
+        "line": 48,
         "id": 12
        },
        {
-        "title": "分析规则",
+        "title": "顺序、分支与循环",
         "depth": 1,
-        "line": 219,
+        "line": 58,
         "id": 13
        },
        {
-        "title": "常见复杂度阶",
+        "title": "常见增长阶",
         "depth": 1,
-        "line": 248,
+        "line": 60,
         "id": 14
        },
        {
-        "title": "循环分析实例",
+        "title": "三个循环求和",
         "depth": 1,
-        "line": 271,
+        "line": 66,
         "id": 15
        },
        {
-        "title": "递归算法的复杂度",
+        "title": "递归树与主定理",
         "depth": 1,
-        "line": 333,
+        "line": 70,
         "id": 16
        },
        {
-        "title": "最好、最坏与平均情况",
+        "title": "最好、平均与最坏",
         "depth": 1,
-        "line": 369,
+        "line": 80,
         "id": 17
        },
        {
-        "title": "均摊分析",
+        "title": "均摊成本",
         "depth": 1,
-        "line": 397,
+        "line": 82,
         "id": 18
        },
        {
         "title": "空间复杂度",
-        "line": 413,
+        "line": 86,
         "id": 19
        },
        {
-        "title": "定义",
+        "title": "输入、输出与辅助空间",
         "depth": 1,
-        "line": 415,
+        "line": 88,
         "id": 20
        },
        {
         "title": "原地工作",
         "depth": 1,
-        "line": 421,
+        "line": 90,
         "id": 21
        },
        {
-        "title": "递归栈空间",
+        "title": "递归栈",
         "depth": 1,
-        "line": 442,
+        "line": 92,
         "id": 22
        },
        {
-        "title": "空间换时间",
+        "title": "以空间换时间",
         "depth": 1,
-        "line": 457,
+        "line": 94,
         "id": 23
        },
        {
-        "title": "常见复杂度对照",
-        "line": 473,
-        "id": 24
+        "title": "常用结构的成本",
+        "line": 96,
+        "id": 24,
+        "depth": 1
        },
        {
-        "title": "常见误解",
-        "line": 505,
-        "id": 25
+        "title": "隐含的操作成本",
+        "line": 104,
+        "id": 25,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 517,
-        "id": 26
+        "title": "输入规模的度量",
+        "line": 106,
+        "id": 26,
+        "depth": 1
        }
       ],
       "summary": "先确定输入规模和基本操作，再比较增长速度。两段循环依次执行时成本相加，嵌套执行时要按外层的每一个取值累计内层成本。"
@@ -3936,199 +3945,203 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/02.顺序表.md",
       "items": [
        {
-        "title": "线性表的定义与 ADT",
-        "line": 15,
+        "title": "线性表与 ADT",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "定义",
+        "title": "线性表",
         "depth": 1,
-        "line": 17,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "线性表的 ADT",
+        "title": "操作与边界",
         "depth": 1,
-        "line": 35,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "顺序存储与地址计算",
-        "line": 58,
-        "id": 3
+        "title": "顺序存储",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "顺序存储的定义",
+        "title": "地址公式",
         "depth": 1,
-        "line": 60,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "静态分配",
+        "title": "固定容量",
         "depth": 1,
-        "line": 82,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "动态分配",
+        "title": "动态容量",
         "depth": 1,
-        "line": 98,
+        "line": 14,
         "id": 6
        },
        {
-        "title": "顺序表的结构属性",
+        "title": "存储不变量",
         "depth": 1,
-        "line": 139,
+        "line": 16,
         "id": 7
        },
        {
-        "title": "基本操作的实现",
-        "line": 151,
+        "title": "固定容量实现",
+        "line": 18,
         "id": 8
        },
        {
-        "title": "初始化与判空",
+        "title": "插入的覆盖顺序",
         "depth": 1,
-        "line": 155,
+        "line": 20,
+        "id": 12
+       },
+       {
+        "title": "删除的覆盖顺序",
+        "depth": 1,
+        "line": 22,
+        "id": 13
+       },
+       {
+        "title": "初始化、判空与完整实现",
+        "depth": 1,
+        "line": 24,
         "id": 9
        },
        {
-        "title": "按位查找",
+        "title": "按下标读取",
         "depth": 1,
-        "line": 173,
+        "line": 67,
         "id": 10
        },
        {
         "title": "按值查找",
         "depth": 1,
-        "line": 186,
+        "line": 69,
         "id": 11
-       },
-       {
-        "title": "插入",
-        "depth": 1,
-        "line": 200,
-        "id": 12
-       },
-       {
-        "title": "删除",
-        "depth": 1,
-        "line": 238,
-        "id": 13
        },
        {
         "title": "清空与销毁",
         "depth": 1,
-        "line": 269,
+        "line": 71,
         "id": 14
        },
        {
         "title": "整体建表",
         "depth": 1,
-        "line": 285,
+        "line": 73,
         "id": 15
        },
        {
-        "title": "性能分析",
-        "line": 302,
+        "title": "代价分析",
+        "line": 75,
         "id": 16
        },
        {
-        "title": "各操作的时间复杂度",
+        "title": "操作复杂度",
         "depth": 1,
-        "line": 304,
+        "line": 77,
         "id": 17
        },
        {
-        "title": "顺序表的优缺点",
+        "title": "均匀位置的平均移动量",
         "depth": 1,
-        "line": 315,
+        "line": 85,
         "id": 18
        },
        {
-        "title": "为什么 CPU 缓存偏爱顺序表",
+        "title": "缓存利用",
         "depth": 1,
-        "line": 328,
+        "line": 87,
         "id": 19
        },
        {
-        "title": "有序表及其归并",
-        "line": 339,
+        "title": "有序顺序表",
+        "line": 89,
         "id": 20
        },
        {
-        "title": "有序表",
+        "title": "有序条件",
         "depth": 1,
-        "line": 341,
+        "line": 91,
         "id": 21
        },
        {
-        "title": "合并两个有序顺序表",
+        "title": "归并两个有序表",
         "depth": 1,
-        "line": 347,
+        "line": 93,
         "id": 22
        },
        {
-        "title": "有序表的插入",
+        "title": "有序插入",
         "depth": 1,
-        "line": 368,
+        "line": 110,
         "id": 23
        },
        {
-        "title": "std::vector 的工程实现",
-        "line": 390,
+        "title": "vector 的存储语义",
+        "line": 112,
         "id": 24
        },
        {
-        "title": "基本用法",
+        "title": "常用接口",
         "depth": 1,
-        "line": 392,
+        "line": 114,
         "id": 25
        },
        {
         "title": "size 与 capacity",
         "depth": 1,
-        "line": 413,
+        "line": 115,
         "id": 26
        },
        {
         "title": "reserve 与 resize",
         "depth": 1,
-        "line": 434,
+        "line": 116,
         "id": 27
        },
        {
         "title": "迭代器失效",
         "depth": 1,
-        "line": 448,
+        "line": 117,
         "id": 28
        },
        {
-        "title": "二维动态数组",
+        "title": "二维表示",
         "depth": 1,
-        "line": 467,
+        "line": 119,
         "id": 29
        },
        {
-        "title": "vector<bool> 的特殊性",
+        "title": "vector<bool> 的代理元素",
         "depth": 1,
-        "line": 484,
+        "line": 121,
         "id": 30
        },
        {
-        "title": "顺序表与链表的取舍",
-        "line": 490,
-        "id": 31
+        "title": "顺序表与链表的选择",
+        "line": 123,
+        "id": 31,
+        "depth": 1
        },
        {
-        "title": "常见误解",
-        "line": 512,
-        "id": 32
+        "title": "修改时的边界",
+        "line": 125,
+        "id": 32,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 525,
-        "id": 33
+        "title": "批量删除的移动量",
+        "line": 127,
+        "id": 33,
+        "depth": 1
        }
       ],
       "summary": "连续存储让下标能直接换算成地址。中间插入要向后搬元素，尾部追加则把偶发的扩容成本分摊到多次操作中。"
@@ -4141,242 +4154,249 @@ const routes = [
       "items": [
        {
         "title": "链式存储与结点",
-        "line": 19,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "结点",
+        "title": "结点与数据域",
         "depth": 1,
-        "line": 21,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "用指针表示逻辑关系",
+        "title": "指针与所有权",
         "depth": 1,
-        "line": 36,
+        "line": 6,
         "id": 2
        },
        {
         "title": "单链表",
-        "line": 51,
-        "id": 3
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "结点定义",
+        "title": "结点类型",
         "depth": 1,
-        "line": 53,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "头指针与头结点",
+        "title": "带头结点和无头结点",
         "depth": 1,
-        "line": 73,
+        "line": 29,
         "id": 5
        },
        {
-        "title": "初始化与判空",
+        "title": "初始化与释放",
         "depth": 1,
-        "line": 93,
+        "line": 31,
         "id": 6
        },
        {
         "title": "建表",
-        "line": 127,
+        "line": 33,
         "id": 7
        },
        {
-        "title": "头插法",
+        "title": "头插",
         "depth": 1,
-        "line": 129,
+        "line": 35,
         "id": 8
        },
        {
-        "title": "尾插法",
+        "title": "尾插",
         "depth": 1,
-        "line": 157,
+        "line": 37,
         "id": 9
        },
        {
-        "title": "查找",
-        "line": 182,
-        "id": 10
+        "title": "定位代价",
+        "line": 56,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "按序号查找",
+        "title": "按下标查找",
         "depth": 1,
-        "line": 184,
+        "line": 58,
         "id": 11
        },
        {
         "title": "按值查找",
         "depth": 1,
-        "line": 202,
+        "line": 60,
         "id": 12
        },
        {
-        "title": "求表长",
+        "title": "求长度",
         "depth": 1,
-        "line": 216,
+        "line": 62,
         "id": 13
        },
        {
         "title": "插入与删除",
-        "line": 231,
+        "line": 82,
         "id": 14
        },
        {
-        "title": "后插：在 p 之后插入 s",
+        "title": "已知前驱的后插",
         "depth": 1,
-        "line": 233,
+        "line": 84,
         "id": 15
        },
        {
-        "title": "前插：在 p 之前插入",
+        "title": "在指定位置之前插入",
         "depth": 1,
-        "line": 245,
+        "line": 86,
         "id": 16
        },
        {
         "title": "删除后继",
         "depth": 1,
-        "line": 275,
+        "line": 88,
         "id": 17
        },
        {
-        "title": "删除第 i 个结点",
+        "title": "统一处理首结点和中间结点",
+        "line": 90,
+        "id": 41,
+        "depth": 1
+       },
+       {
+        "title": "按零基位置增删",
         "depth": 1,
-        "line": 291,
+        "line": 92,
         "id": 18
        },
        {
-        "title": "插入删除的复杂度总结",
+        "title": "成本与边界",
         "depth": 1,
-        "line": 322,
+        "line": 118,
         "id": 19
        },
        {
         "title": "双链表",
-        "line": 337,
+        "line": 120,
         "id": 20
        },
        {
-        "title": "结构",
+        "title": "双向链接",
         "depth": 1,
-        "line": 339,
+        "line": 122,
         "id": 21
        },
        {
-        "title": "在 p 之后插入 s",
+        "title": "在相邻结点之间插入",
         "depth": 1,
-        "line": 356,
+        "line": 124,
         "id": 22
        },
        {
-        "title": "删除 p 的后继 q",
+        "title": "双链表的删除",
         "depth": 1,
-        "line": 368,
+        "line": 147,
         "id": 23
        },
        {
-        "title": "双链表的判空与循环",
+        "title": "判空",
         "depth": 1,
-        "line": 380,
+        "line": 149,
         "id": 24
        },
        {
-        "title": "循环链表",
-        "line": 387,
-        "id": 25
+        "title": "循环遍历",
+        "line": 151,
+        "id": 25,
+        "depth": 1
        },
        {
         "title": "循环单链表",
         "depth": 1,
-        "line": 389,
+        "line": 153,
         "id": 26
        },
        {
         "title": "循环双链表",
         "depth": 1,
-        "line": 420,
+        "line": 155,
         "id": 27
        },
        {
         "title": "静态链表",
-        "line": 433,
-        "id": 28
+        "line": 157,
+        "id": 28,
+        "depth": 1
        },
        {
-        "title": "经典技巧",
-        "line": 471,
+        "title": "常用链表算法",
+        "line": 159,
         "id": 29
        },
        {
-        "title": "反转链表（迭代）",
+        "title": "迭代反转",
         "depth": 1,
-        "line": 475,
+        "line": 161,
         "id": 30
        },
        {
-        "title": "找中间结点（快慢指针）",
+        "title": "快慢指针",
         "depth": 1,
-        "line": 498,
+        "line": 187,
         "id": 31
        },
        {
-        "title": "判断是否有环（Floyd 判圈）",
+        "title": "Floyd 判圈与入口",
         "depth": 1,
-        "line": 513,
+        "line": 189,
         "id": 32
        },
        {
-        "title": "找倒数第 k 个结点",
+        "title": "保持固定间隔",
         "depth": 1,
-        "line": 531,
+        "line": 193,
         "id": 33
        },
        {
-        "title": "合并两个有序链表",
+        "title": "归并有序链表",
         "depth": 1,
-        "line": 550,
+        "line": 225,
         "id": 34
        },
        {
-        "title": "STL 链表容器",
-        "line": 578,
+        "title": "标准库容器",
+        "line": 245,
         "id": 35
        },
        {
-        "title": "std::list（双向链表）",
+        "title": "list",
         "depth": 1,
-        "line": 580,
+        "line": 247,
         "id": 36
        },
        {
-        "title": "std::forward_list（单向链表）",
+        "title": "forward_list",
         "depth": 1,
-        "line": 607,
+        "line": 248,
         "id": 37
        },
        {
-        "title": "迭代器失效规则",
+        "title": "迭代器失效",
         "depth": 1,
-        "line": 620,
+        "line": 249,
         "id": 38
        },
        {
-        "title": "顺序表与链表的取舍",
-        "line": 639,
-        "id": 39
+        "title": "与动态数组的取舍",
+        "line": 251,
+        "id": 39,
+        "depth": 1
        },
        {
-        "title": "常见误解",
-        "line": 663,
-        "id": 40
-       },
-       {
-        "title": "练习",
-        "line": 678,
-        "id": 41
+        "title": "共享尾部与释放边界",
+        "line": 253,
+        "id": 40,
+        "depth": 1
        }
       ],
       "summary": "链表通过链接表达顺序。改动前先保存后继，特别检查头结点和尾结点。常数时间的插入依赖于已经找到了插入位置。"
@@ -4388,308 +4408,315 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/04.栈与队列.md",
       "items": [
        {
-        "title": "栈的定义与 ADT",
-        "line": 20,
+        "title": "栈的定义",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "定义",
+        "title": "后进先出",
         "depth": 1,
-        "line": 22,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "栈的 ADT",
+        "title": "接口和前置条件",
         "depth": 1,
-        "line": 45,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "栈的数学性质",
+        "title": "前缀约束",
         "depth": 1,
-        "line": 58,
+        "line": 8,
         "id": 3
        },
        {
         "title": "顺序栈",
-        "line": 74,
-        "id": 4
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "结构定义",
+        "title": "数组表示",
         "depth": 1,
-        "line": 76,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "约定一：top 指向栈顶元素，初始为 −1",
+        "title": "指向当前栈顶",
         "depth": 1,
-        "line": 89,
+        "line": 14,
         "id": 6
        },
        {
-        "title": "约定二：top 指向栈顶的下一个空位，初始为 0",
+        "title": "指向下一空位",
         "depth": 1,
-        "line": 139,
+        "line": 15,
         "id": 7
        },
        {
-        "title": "栈满与溢出",
+        "title": "容量与失败",
         "depth": 1,
-        "line": 165,
+        "line": 17,
         "id": 8
        },
        {
-        "title": "共享栈与链栈",
-        "line": 174,
-        "id": 9
+        "title": "存储方式",
+        "line": 19,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "共享栈",
+        "title": "两个栈共享数组",
         "depth": 1,
-        "line": 176,
+        "line": 21,
         "id": 10
        },
        {
         "title": "链栈",
         "depth": 1,
-        "line": 218,
+        "line": 23,
         "id": 11
        },
        {
-        "title": "栈的应用",
-        "line": 270,
+        "title": "括号与表达式",
+        "line": 25,
         "id": 12
        },
        {
         "title": "括号匹配",
         "depth": 1,
-        "line": 272,
+        "line": 27,
         "id": 13
        },
        {
-        "title": "表达式求值",
+        "title": "运算符与操作数",
         "depth": 1,
-        "line": 303,
+        "line": 61,
         "id": 14
        },
        {
-        "title": "三种表达式",
-        "depth": 2,
-        "line": 305,
+        "title": "三种表示法",
+        "depth": 1,
+        "line": 63,
         "id": 15
        },
        {
-        "title": "中缀转后缀（调度场算法）",
-        "depth": 2,
-        "line": 315,
+        "title": "运算符栈",
+        "depth": 1,
+        "line": 65,
         "id": 16
        },
        {
-        "title": "后缀表达式求值",
-        "depth": 2,
-        "line": 383,
+        "title": "后缀求值",
+        "depth": 1,
+        "line": 122,
         "id": 17
        },
        {
-        "title": "中缀直接求值（双栈法）",
-        "depth": 2,
-        "line": 415,
+        "title": "双栈直接求值",
+        "depth": 1,
+        "line": 152,
         "id": 18
        },
        {
-        "title": "递归与函数调用",
+        "title": "递归和显式栈",
         "depth": 1,
-        "line": 419,
+        "line": 154,
         "id": 19
        },
        {
         "title": "进制转换",
         "depth": 1,
-        "line": 470,
+        "line": 156,
         "id": 20
        },
        {
-        "title": "其他应用",
+        "title": "撤销与回溯",
         "depth": 1,
-        "line": 490,
+        "line": 158,
         "id": 21
        },
        {
         "title": "单调栈",
-        "depth": 1,
-        "line": 501,
+        "line": 160,
         "id": 22
        },
        {
-        "title": "两种单调性",
-        "depth": 2,
-        "line": 509,
+        "title": "存的是尚未确定答案的下标",
+        "depth": 1,
+        "line": 162,
         "id": 23
        },
        {
-        "title": "下一个更大元素",
-        "depth": 2,
-        "line": 518,
+        "title": "下一个严格更大元素",
+        "depth": 1,
+        "line": 164,
         "id": 24
        },
        {
-        "title": "变体与细节",
-        "depth": 2,
-        "line": 543,
+        "title": "相等元素与柱形边界",
+        "depth": 1,
+        "line": 180,
         "id": 25
        },
        {
-        "title": "队列的定义与 ADT",
-        "line": 571,
+        "title": "队列",
+        "line": 200,
         "id": 26
        },
        {
-        "title": "定义",
+        "title": "先进先出",
         "depth": 1,
-        "line": 573,
+        "line": 202,
         "id": 27
        },
        {
-        "title": "队列的 ADT",
+        "title": "两端的职责",
         "depth": 1,
-        "line": 589,
+        "line": 204,
         "id": 28
        },
        {
-        "title": "顺序队列与假溢出",
-        "line": 601,
-        "id": 29
+        "title": "顺序队列",
+        "line": 206,
+        "id": 29,
+        "depth": 1
        },
        {
-        "title": "朴素顺序队列",
+        "title": "顺序存储",
         "depth": 1,
-        "line": 603,
+        "line": 208,
         "id": 30
        },
        {
         "title": "假溢出",
         "depth": 1,
-        "line": 630,
+        "line": 210,
         "id": 31
        },
        {
         "title": "循环队列",
-        "line": 647,
-        "id": 32
+        "line": 212,
+        "id": 32,
+        "depth": 1
        },
        {
-        "title": "取模映射",
+        "title": "下标回绕",
         "depth": 1,
-        "line": 649,
+        "line": 214,
         "id": 33
        },
        {
-        "title": "判空与判满的冲突",
+        "title": "首尾相等的歧义",
         "depth": 1,
-        "line": 666,
+        "line": 216,
         "id": 34
        },
        {
-        "title": "牺牲一个单元的循环队列",
+        "title": "保留一个空位",
         "depth": 1,
-        "line": 683,
+        "line": 218,
         "id": 35
        },
        {
-        "title": "三种方案的取舍",
+        "title": "计数与标记",
         "depth": 1,
-        "line": 730,
+        "line": 220,
         "id": 36
        },
        {
         "title": "链队列",
-        "line": 740,
-        "id": 37
+        "line": 250,
+        "id": 37,
+        "depth": 1
        },
        {
         "title": "双端队列",
-        "line": 800,
-        "id": 38
+        "line": 252,
+        "id": 38,
+        "depth": 1
        },
        {
-        "title": "队列的应用",
-        "line": 818,
-        "id": 39
+        "title": "分层与依赖",
+        "line": 254,
+        "id": 39,
+        "depth": 1
        },
        {
         "title": "单调队列",
-        "depth": 1,
-        "line": 834,
+        "line": 256,
         "id": 40
        },
        {
-        "title": "卡特兰数与出栈序列",
-        "line": 883,
+        "title": "出栈次序",
+        "line": 277,
         "id": 41
        },
        {
-        "title": "合法出栈序列的计数",
+        "title": "卡特兰数",
         "depth": 1,
-        "line": 885,
+        "line": 279,
         "id": 42
        },
        {
-        "title": "判断一个序列是否合法",
+        "title": "模拟判定",
         "depth": 1,
-        "line": 910,
+        "line": 285,
         "id": 43
        },
        {
-        "title": "出栈序列与二叉树",
+        "title": "与二叉树的递推",
         "depth": 1,
-        "line": 936,
+        "line": 305,
         "id": 44
        },
        {
-        "title": "STL 容器",
-        "line": 942,
+        "title": "标准库与接口组合",
+        "line": 307,
         "id": 45
        },
        {
         "title": "std::stack",
         "depth": 1,
-        "line": 944,
+        "line": 309,
         "id": 46
        },
        {
         "title": "std::queue",
         "depth": 1,
-        "line": 971,
+        "line": 310,
         "id": 47
        },
        {
         "title": "std::deque",
         "depth": 1,
-        "line": 986,
+        "line": 311,
         "id": 48
        },
        {
         "title": "std::priority_queue",
         "depth": 1,
-        "line": 1003,
+        "line": 312,
         "id": 49
        },
        {
-        "title": "用两个栈实现队列 / 用两个队列实现栈",
+        "title": "两个栈模拟队列",
         "depth": 1,
-        "line": 1015,
+        "line": 314,
         "id": 50
        },
        {
-        "title": "常见误解",
-        "line": 1032,
-        "id": 51
+        "title": "引用有效期",
+        "line": 339,
+        "id": 51,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 1048,
-        "id": 52
+        "title": "并发边界",
+        "line": 341,
+        "id": 52,
+        "depth": 1
        }
       ],
       "summary": "栈把最近进入的元素优先交还，队列保留到达顺序。循环队列让下标取模复用空间，因此还要另定判空和判满的规则。"
@@ -4702,261 +4729,263 @@ const routes = [
       "items": [
        {
         "title": "串的基本概念",
-        "line": 17,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "定义",
+        "title": "串与空串",
         "depth": 1,
-        "line": 19,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "术语",
+        "title": "术语与区间",
         "depth": 1,
-        "line": 31,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "串的 ADT",
+        "title": "串的操作",
         "depth": 1,
-        "line": 49,
+        "line": 16,
         "id": 3
        },
        {
-        "title": "串的存储结构",
-        "line": 69,
-        "id": 4
+        "title": "存储方式",
+        "line": 18,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "定长顺序存储",
+        "title": "定长缓冲区",
         "depth": 1,
-        "line": 71,
+        "line": 20,
         "id": 5
        },
        {
-        "title": "堆分配存储",
+        "title": "动态连续存储",
         "depth": 1,
-        "line": 89,
+        "line": 21,
         "id": 6
        },
        {
-        "title": "块链存储",
+        "title": "分块存储",
         "depth": 1,
-        "line": 114,
+        "line": 22,
         "id": 7
        },
        {
-        "title": "三种存储的比较",
+        "title": "选用条件",
         "depth": 1,
-        "line": 127,
+        "line": 23,
         "id": 8
        },
        {
-        "title": "朴素模式匹配 BF",
-        "line": 137,
+        "title": "朴素匹配",
+        "line": 25,
         "id": 9
        },
        {
-        "title": "问题定义",
+        "title": "匹配约定",
         "depth": 1,
-        "line": 139,
+        "line": 27,
         "id": 10
        },
        {
-        "title": "暴力算法",
+        "title": "逐起点扫描",
         "depth": 1,
-        "line": 143,
+        "line": 29,
         "id": 11
        },
        {
-        "title": "复杂度",
+        "title": "重复比较的代价",
         "depth": 1,
-        "line": 174,
+        "line": 51,
         "id": 12
        },
        {
         "title": "KMP 与前缀函数",
-        "line": 184,
+        "line": 53,
         "id": 13
        },
        {
-        "title": "核心思想",
+        "title": "复用已匹配的后缀",
         "depth": 1,
-        "line": 186,
+        "line": 55,
         "id": 14
        },
        {
-        "title": "前缀函数 π",
+        "title": "前缀函数的下标",
         "depth": 1,
-        "line": 202,
+        "line": 57,
         "id": 15
        },
        {
-        "title": "递推计算 π",
+        "title": "递推与不变量",
         "depth": 1,
-        "line": 227,
+        "line": 59,
         "id": 16
        },
        {
-        "title": "手算示例",
+        "title": "前缀函数算例",
         "depth": 1,
-        "line": 252,
+        "line": 74,
         "id": 17
        },
        {
-        "title": "教材的 1-based next 数组",
+        "title": "一基 next 与零基 pi 的关系",
         "depth": 1,
-        "line": 269,
+        "line": 81,
         "id": 18
        },
        {
-        "title": "KMP 主过程",
-        "line": 294,
+        "title": "KMP 匹配",
+        "line": 87,
         "id": 19
        },
        {
         "title": "匹配过程",
         "depth": 1,
-        "line": 296,
+        "line": 89,
         "id": 20
        },
        {
-        "title": "匹配过程示例",
+        "title": "返回所有起点",
         "depth": 1,
-        "line": 325,
-        "id": 21
-       },
-       {
-        "title": "复杂度分析",
-        "depth": 1,
-        "line": 342,
-        "id": 22
-       },
-       {
-        "title": "统计所有出现位置",
-        "depth": 1,
-        "line": 352,
+        "line": 91,
         "id": 23
        },
        {
+        "title": "重叠匹配",
+        "depth": 1,
+        "line": 113,
+        "id": 21
+       },
+       {
+        "title": "为什么是线性时间",
+        "depth": 1,
+        "line": 115,
+        "id": 22
+       },
+       {
         "title": "nextval 优化",
-        "line": 376,
+        "line": 117,
         "id": 24
        },
        {
-        "title": "next 的缺陷",
+        "title": "重复比较",
         "depth": 1,
-        "line": 378,
+        "line": 119,
         "id": 25
        },
        {
-        "title": "nextval 的定义",
+        "title": "nextval 的递推",
         "depth": 1,
-        "line": 384,
+        "line": 121,
         "id": 26
        },
        {
-        "title": "手算示例",
+        "title": "nextval 算例",
         "depth": 1,
-        "line": 410,
+        "line": 123,
         "id": 27
        },
        {
-        "title": "KMP 的典型应用",
-        "line": 431,
+        "title": "前缀函数的其他用途",
+        "line": 125,
         "id": 28
        },
        {
-        "title": "最小循环周期",
+        "title": "最小周期与完整重复",
         "depth": 1,
-        "line": 433,
+        "line": 127,
         "id": 29
        },
        {
-        "title": "统计每个前缀出现的次数",
+        "title": "枚举所有 border",
         "depth": 1,
-        "line": 447,
-        "id": 30
-       },
-       {
-        "title": "字符串的 border 链",
-        "depth": 1,
-        "line": 463,
+        "line": 129,
         "id": 31
        },
        {
-        "title": "其他应用",
+        "title": "统计前缀出现次数",
         "depth": 1,
-        "line": 467,
+        "line": 131,
+        "id": 30
+       },
+       {
+        "title": "旋转与多模式",
+        "depth": 1,
+        "line": 145,
         "id": 32
        },
        {
         "title": "字符串哈希",
-        "line": 480,
+        "line": 147,
         "id": 33
        },
        {
-        "title": "多项式哈希",
+        "title": "多项式前缀值",
         "depth": 1,
-        "line": 484,
+        "line": 149,
         "id": 34
        },
        {
-        "title": "冲突",
+        "title": "相等与冲突",
         "depth": 1,
-        "line": 517,
+        "line": 175,
         "id": 35
        },
        {
-        "title": "哈希 vs KMP",
+        "title": "和 KMP 的选择",
         "depth": 1,
-        "line": 528,
+        "line": 177,
         "id": 36
        },
        {
-        "title": "std::string",
-        "line": 542,
+        "title": "C++ 字符串接口",
+        "line": 179,
         "id": 37
        },
        {
-        "title": "基本操作",
+        "title": "string 与 string_view",
         "depth": 1,
-        "line": 544,
+        "line": 181,
         "id": 38
        },
        {
-        "title": "查找与 npos",
+        "title": "npos 与长度类型",
         "depth": 1,
-        "line": 568,
+        "line": 182,
         "id": 39
        },
        {
-        "title": "输入整行",
+        "title": "读整行",
         "depth": 1,
-        "line": 581,
+        "line": 183,
         "id": 40
        },
        {
-        "title": "数值转换",
+        "title": "数值解析",
         "depth": 1,
-        "line": 590,
+        "line": 184,
         "id": 41
        },
        {
-        "title": "性能提示",
+        "title": "拼接与分配",
         "depth": 1,
-        "line": 601,
+        "line": 185,
         "id": 42
        },
        {
-        "title": "常见误解",
-        "line": 610,
-        "id": 43
+        "title": "边界与访问",
+        "line": 187,
+        "id": 43,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 625,
+        "title": "跨缓冲区的匹配",
+        "line": 189,
         "id": 44
        }
       ],
@@ -4972,189 +5001,192 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/06.数组与稀疏矩阵.md",
       "items": [
        {
-        "title": "数组的定义与 ADT",
-        "line": 13,
+        "title": "数组的模型",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "数组的递归定义",
+        "title": "递归结构",
         "depth": 1,
-        "line": 15,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "数组的 ADT",
+        "title": "形状与下标",
         "depth": 1,
-        "line": 36,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "数组与线性表的关系",
+        "title": "数组与线性表",
         "depth": 1,
-        "line": 52,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "数组的存储与地址计算",
-        "line": 64,
-        "id": 4
+        "title": "地址计算",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "一维数组",
         "depth": 1,
-        "line": 66,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "二维数组：行优先",
+        "title": "行优先",
         "depth": 1,
-        "line": 74,
+        "line": 14,
         "id": 6
        },
        {
-        "title": "二维数组：列优先",
+        "title": "列优先",
         "depth": 1,
-        "line": 91,
+        "line": 15,
         "id": 7
        },
        {
-        "title": "三维及更高维",
+        "title": "高维数组",
         "depth": 1,
-        "line": 101,
+        "line": 17,
         "id": 8
        },
        {
-        "title": "行优先 vs 列优先的缓存影响",
+        "title": "局部性与跨行步长",
         "depth": 1,
-        "line": 117,
+        "line": 19,
         "id": 9
        },
        {
-        "title": "特殊矩阵的压缩存储",
-        "line": 137,
+        "title": "特殊矩阵",
+        "line": 21,
         "id": 10
        },
        {
-        "title": "压缩存储的思想",
+        "title": "数有几项排在前面",
         "depth": 1,
-        "line": 139,
+        "line": 23,
         "id": 11
        },
        {
         "title": "对称矩阵",
         "depth": 1,
-        "line": 145,
+        "line": 25,
         "id": 12
        },
        {
         "title": "三角矩阵",
         "depth": 1,
-        "line": 179,
+        "line": 35,
         "id": 13
        },
        {
-        "title": "对角矩阵（带状矩阵）",
+        "title": "三对角与带状矩阵",
         "depth": 1,
-        "line": 195,
+        "line": 45,
         "id": 14
        },
        {
-        "title": "压缩存储的共性",
+        "title": "固定带宽",
         "depth": 1,
-        "line": 225,
+        "line": 66,
         "id": 15
        },
        {
         "title": "稀疏矩阵",
-        "line": 237,
+        "line": 68,
         "id": 16
        },
        {
-        "title": "定义",
+        "title": "存储开销",
         "depth": 1,
-        "line": 239,
+        "line": 70,
         "id": 17
        },
        {
-        "title": "三元组表",
+        "title": "三元组 COO",
         "depth": 1,
-        "line": 249,
+        "line": 72,
         "id": 18
        },
        {
-        "title": "普通转置",
+        "title": "转置的输出顺序",
         "depth": 1,
-        "line": 279,
+        "line": 74,
         "id": 19
        },
        {
-        "title": "快速转置",
+        "title": "计数、前缀和与稳定分发",
         "depth": 1,
-        "line": 302,
+        "line": 76,
         "id": 20
        },
        {
         "title": "十字链表",
         "depth": 1,
-        "line": 336,
+        "line": 120,
         "id": 21
        },
        {
-        "title": "稀疏矩阵的两种存储对比",
+        "title": "COO、CSR、CSC 与十字链表",
         "depth": 1,
-        "line": 371,
+        "line": 124,
         "id": 22
        },
        {
         "title": "广义表",
-        "line": 383,
+        "line": 133,
         "id": 23
        },
        {
-        "title": "定义",
+        "title": "原子与表",
         "depth": 1,
-        "line": 385,
+        "line": 135,
         "id": 24
        },
        {
         "title": "长度与深度",
         "depth": 1,
-        "line": 402,
+        "line": 137,
         "id": 25
        },
        {
         "title": "表头与表尾",
         "depth": 1,
-        "line": 416,
+        "line": 139,
         "id": 26
        },
        {
-        "title": "广义表的存储结构",
+        "title": "存储表示",
         "depth": 1,
-        "line": 436,
+        "line": 141,
         "id": 27
        },
        {
-        "title": "广义表的递归操作",
+        "title": "递归求深度",
         "depth": 1,
-        "line": 466,
+        "line": 143,
         "id": 28
        },
        {
-        "title": "广义表的应用",
+        "title": "递归结构的应用",
         "depth": 1,
-        "line": 492,
+        "line": 159,
         "id": 29
        },
        {
-        "title": "常见误解",
-        "line": 502,
-        "id": 30
+        "title": "递归代价",
+        "line": 161,
+        "id": 30,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 515,
-        "id": 31
+        "title": "布局转换的成本",
+        "line": 163,
+        "id": 31,
+        "depth": 1
        }
       ],
       "summary": "多维数组按约定的维度顺序铺成一段内存。零元素占绝大多数时，可以只记录非零元素的坐标和值，用索引空间换存储量。"
@@ -5167,336 +5199,341 @@ const routes = [
       "items": [
        {
         "title": "树的定义与术语",
-        "line": 18,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "定义",
+        "title": "无根树与有根树",
         "depth": 1,
-        "line": 20,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "基本术语",
+        "title": "度、深度、层数与高度",
         "depth": 1,
-        "line": 35,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "树与线性结构的区别",
+        "title": "从线性表到分支结构",
         "depth": 1,
-        "line": 56,
+        "line": 11,
         "id": 3
        },
        {
-        "title": "树的性质",
-        "line": 68,
-        "id": 4
+        "title": "由边数推出节点数",
+        "line": 13,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "结点数 = 总度数 + 1",
+        "title": "度数和与叶子数",
         "depth": 1,
-        "line": 70,
+        "line": 15,
         "id": 5
        },
        {
-        "title": "度为 $m$ 的树第 $i$ 层至多 $m^{i-1}$ 个结点",
+        "title": "森林与多棵根",
         "depth": 1,
-        "line": 88,
-        "id": 6
-       },
-       {
-        "title": "高度为 $h$ 的 $m$ 叉树至多 $\\frac{m^h - 1}{m - 1}$ 个结点",
-        "depth": 1,
-        "line": 92,
-        "id": 7
-       },
-       {
-        "title": "具有 $n$ 个结点的 $m$ 叉树最小高度",
-        "depth": 1,
-        "line": 101,
-        "id": 8
-       },
-       {
-        "title": "其他常用结论",
-        "depth": 1,
-        "line": 115,
+        "line": 22,
         "id": 9
        },
        {
-        "title": "二叉树的定义与性质",
-        "line": 125,
+        "title": "每层节点上限",
+        "depth": 1,
+        "line": 24,
+        "id": 6
+       },
+       {
+        "title": "高度与容量",
+        "depth": 1,
+        "line": 26,
+        "id": 7
+       },
+       {
+        "title": "最小高度的反推",
+        "depth": 1,
+        "line": 31,
+        "id": 8
+       },
+       {
+        "title": "二叉树",
+        "line": 33,
         "id": 10
        },
        {
-        "title": "定义",
+        "title": "左右位置",
         "depth": 1,
-        "line": 127,
+        "line": 35,
         "id": 11
        },
        {
-        "title": "性质",
+        "title": "二叉树与度为 2 的树",
         "depth": 1,
-        "line": 145,
-        "id": 12
-       },
-       {
-        "title": "满二叉树与完全二叉树",
-        "depth": 1,
-        "line": 178,
-        "id": 13
-       },
-       {
-        "title": "二叉树与度为 2 的树的区别",
-        "depth": 1,
-        "line": 197,
+        "line": 37,
         "id": 14
        },
        {
-        "title": "二叉树的存储结构",
-        "line": 209,
-        "id": 15
+        "title": "二叉树的叶子与空指针",
+        "depth": 1,
+        "line": 39,
+        "id": 12
        },
        {
-        "title": "顺序存储",
+        "title": "满、完全与严格二叉树",
         "depth": 1,
-        "line": 211,
+        "line": 41,
+        "id": 13
+       },
+       {
+        "title": "存储结构",
+        "line": 47,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "顺序存储的编号",
+        "depth": 1,
+        "line": 49,
         "id": 16
        },
        {
         "title": "二叉链表",
         "depth": 1,
-        "line": 231,
+        "line": 51,
         "id": 17
        },
        {
         "title": "三叉链表",
         "depth": 1,
-        "line": 251,
+        "line": 53,
         "id": 18
        },
        {
-        "title": "静态二叉链表",
+        "title": "节点池与空节点约定",
         "depth": 1,
-        "line": 264,
+        "line": 55,
         "id": 19
        },
        {
         "title": "二叉树的遍历",
-        "line": 276,
+        "line": 71,
         "id": 20
        },
        {
-        "title": "遍历的定义",
+        "title": "根的三个访问时刻",
         "depth": 1,
-        "line": 278,
+        "line": 73,
         "id": 21
        },
        {
-        "title": "递归实现",
+        "title": "递归遍历与高度",
         "depth": 1,
-        "line": 290,
+        "line": 75,
         "id": 22
        },
        {
-        "title": "非递归遍历",
+        "title": "子树归并",
         "depth": 1,
-        "line": 317,
-        "id": 23
-       },
-       {
-        "title": "层序遍历（用队列）",
-        "depth": 1,
-        "line": 379,
-        "id": 24
-       },
-       {
-        "title": "Morris 遍历（$O(1)$ 空间）",
-        "depth": 1,
-        "line": 410,
-        "id": 25
-       },
-       {
-        "title": "遍历的应用",
-        "depth": 1,
-        "line": 439,
+        "line": 89,
         "id": 26
        },
        {
-        "title": "由遍历序列构造二叉树",
-        "line": 460,
+        "title": "用显式栈模拟三个时刻",
+        "depth": 1,
+        "line": 91,
+        "id": 23
+       },
+       {
+        "title": "层序与按层分组",
+        "depth": 1,
+        "line": 133,
+        "id": 24
+       },
+       {
+        "title": "Morris 中序遍历",
+        "depth": 1,
+        "line": 156,
+        "id": 25
+       },
+       {
+        "title": "从遍历序列重建",
+        "line": 186,
         "id": 27
        },
        {
-        "title": "哪些组合能唯一确定",
+        "title": "唯一性的条件",
         "depth": 1,
-        "line": 462,
+        "line": 188,
         "id": 28
        },
        {
-        "title": "先序 + 中序构造",
+        "title": "单孩子造成的歧义",
         "depth": 1,
-        "line": 473,
-        "id": 29
-       },
-       {
-        "title": "后序 + 中序构造",
-        "depth": 1,
-        "line": 514,
-        "id": 30
-       },
-       {
-        "title": "先序 + 后序为什么不能唯一确定",
-        "depth": 1,
-        "line": 535,
+        "line": 190,
         "id": 31
        },
        {
+        "title": "先序与中序的区间划分",
+        "depth": 1,
+        "line": 192,
+        "id": 29
+       },
+       {
+        "title": "后序与中序的区间划分",
+        "depth": 1,
+        "line": 194,
+        "id": 30
+       },
+       {
         "title": "树、森林与二叉树的转换",
-        "line": 548,
+        "line": 232,
         "id": 32
        },
        {
-        "title": "孩子兄弟表示法",
+        "title": "左孩子右兄弟",
         "depth": 1,
-        "line": 550,
+        "line": 234,
         "id": 33
        },
        {
-        "title": "树 → 二叉树",
+        "title": "单棵树的转换",
         "depth": 1,
-        "line": 572,
+        "line": 236,
         "id": 34
        },
        {
-        "title": "森林 → 二叉树",
+        "title": "森林的转换",
         "depth": 1,
-        "line": 590,
+        "line": 238,
         "id": 35
        },
        {
-        "title": "二叉树 → 树/森林",
+        "title": "反向恢复",
         "depth": 1,
-        "line": 606,
+        "line": 240,
         "id": 36
        },
        {
-        "title": "转换的意义",
+        "title": "转换后深度的含义",
         "depth": 1,
-        "line": 614,
+        "line": 242,
         "id": 37
        },
        {
-        "title": "树与森林的遍历",
-        "line": 623,
-        "id": 38
+        "title": "遍历次序的对应",
+        "line": 244,
+        "id": 38,
+        "depth": 1
        },
        {
-        "title": "树的遍历",
+        "title": "树的先根与后根",
         "depth": 1,
-        "line": 625,
+        "line": 246,
         "id": 39
        },
        {
-        "title": "森林的遍历",
+        "title": "森林的先序与中序",
         "depth": 1,
-        "line": 635,
+        "line": 248,
         "id": 40
        },
        {
-        "title": "遍历序列的例子",
+        "title": "转换实例",
         "depth": 1,
-        "line": 643,
+        "line": 250,
         "id": 41
        },
        {
         "title": "并查集",
-        "line": 673,
+        "line": 252,
         "id": 42
        },
        {
-        "title": "问题背景",
+        "title": "等价类与动态连通性",
         "depth": 1,
-        "line": 675,
+        "line": 254,
         "id": 43
        },
        {
-        "title": "用双亲数组表示树",
+        "title": "负值记录分量大小",
         "depth": 1,
-        "line": 687,
+        "line": 256,
         "id": 44
        },
        {
         "title": "路径压缩",
         "depth": 1,
-        "line": 712,
+        "line": 258,
         "id": 45
        },
        {
-        "title": "按秩合并",
+        "title": "按大小或按秩合并",
         "depth": 1,
-        "line": 736,
+        "line": 260,
         "id": 46
        },
        {
-        "title": "并查集的理解",
+        "title": "复杂度与代表元",
         "depth": 1,
-        "line": 759,
+        "line": 290,
         "id": 47
        },
        {
-        "title": "并查集的应用",
+        "title": "加边、判环与回滚",
         "depth": 1,
-        "line": 768,
+        "line": 292,
         "id": 48
        },
        {
-        "title": "最近公共祖先（LCA）",
-        "line": 779,
+        "title": "最近公共祖先",
+        "line": 294,
         "id": 49
        },
        {
-        "title": "问题背景",
+        "title": "最近公共祖先的定义",
         "depth": 1,
-        "line": 781,
+        "line": 296,
         "id": 50
        },
        {
-        "title": "倍增预处理",
+        "title": "倍增递推",
         "depth": 1,
-        "line": 787,
+        "line": 298,
         "id": 51
        },
        {
-        "title": "查询过程",
+        "title": "同深度后同步上跳",
         "depth": 1,
-        "line": 799,
+        "line": 304,
         "id": 52
        },
        {
-        "title": "C++20 实现",
+        "title": "倍增实现与树上距离",
         "depth": 1,
-        "line": 823,
+        "line": 306,
         "id": 53
        },
        {
-        "title": "复杂度与注意点",
+        "title": "倍增表的开销与限制",
         "depth": 1,
-        "line": 898,
+        "line": 360,
         "id": 54
        },
        {
-        "title": "常见误解",
-        "line": 907,
-        "id": 55
+        "title": "原树父边与并查集父链",
+        "line": 362,
+        "id": 55,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 922,
-        "id": 56
+        "title": "子树区间与路径查询",
+        "line": 364,
+        "id": 56,
+        "depth": 1
        }
       ],
-      "summary": "递归遍历都要处理当前结点和左右子树，访问当前结点的时机决定前、中、后序。层序遍历则用队列保存尚未展开的一层。"
+      "summary": "二叉树遍历的区别在于何时处理根。层序使用队列，深度优先可保存显式状态。并查集与祖先倍增表分别维护集合归属和树上祖先。"
      },
      {
       "id": "algo/数据结构与算法/10.线索二叉树与哈夫曼",
@@ -5505,246 +5542,252 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/10.线索二叉树与哈夫曼.md",
       "items": [
        {
-        "title": "线索化的动机",
-        "line": 16,
+        "title": "线索化",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "空指针的浪费",
+        "title": "空链接的数量",
         "depth": 1,
-        "line": 18,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "用空指针存\"前驱/后继\"",
+        "title": "前驱与后继",
         "depth": 1,
-        "line": 26,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "线索化的代价",
+        "title": "持久线索的成本",
         "depth": 1,
-        "line": 49,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "线索二叉树的结构",
-        "line": 58,
-        "id": 4
+        "title": "节点与哨兵",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "结点定义",
+        "title": "链接的标记",
         "depth": 1,
-        "line": 60,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "三种线索二叉树",
+        "title": "头节点的边界约定",
         "depth": 1,
-        "line": 78,
-        "id": 6
-       },
-       {
-        "title": "头结点",
-        "depth": 1,
-        "line": 87,
+        "line": 34,
         "id": 7
        },
        {
         "title": "中序线索化",
-        "line": 105,
-        "id": 8
+        "line": 36,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "基本思路",
+        "title": "维护前一个访问节点",
         "depth": 1,
-        "line": 107,
+        "line": 38,
         "id": 9
        },
        {
-        "title": "手算示例",
+        "title": "一次线索化的过程",
         "depth": 1,
-        "line": 140,
+        "line": 40,
         "id": 10
        },
        {
-        "title": "加头结点的线索化",
+        "title": "带头节点的实现",
         "depth": 1,
-        "line": 163,
+        "line": 42,
         "id": 11
        },
        {
-        "title": "线索树上找前驱/后继",
-        "line": 191,
-        "id": 12
+        "title": "查前驱与后继",
+        "line": 68,
+        "id": 12,
+        "depth": 1
        },
        {
         "title": "中序后继",
         "depth": 1,
-        "line": 193,
+        "line": 70,
         "id": 13
        },
        {
         "title": "中序前驱",
         "depth": 1,
-        "line": 214,
+        "line": 72,
         "id": 14
        },
        {
-        "title": "不用栈遍历中序线索树",
+        "title": "单步与整轮的复杂度",
         "depth": 1,
-        "line": 233,
+        "line": 91,
         "id": 15
        },
        {
-        "title": "在线索树上插入/删除",
+        "title": "插入、删除与释放",
         "depth": 1,
-        "line": 249,
+        "line": 93,
         "id": 16
        },
        {
-        "title": "先序/后序线索",
-        "line": 261,
-        "id": 17
+        "title": "其他遍历次序的线索",
+        "line": 95,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "先序线索",
+        "title": "三种次序的区别",
         "depth": 1,
-        "line": 263,
+        "line": 97,
+        "id": 6
+       },
+       {
+        "title": "先序的后继",
+        "depth": 1,
+        "line": 99,
         "id": 18
        },
        {
-        "title": "后序线索",
+        "title": "后序的后继",
         "depth": 1,
-        "line": 280,
+        "line": 100,
         "id": 19
        },
        {
-        "title": "三种线索的对比",
+        "title": "哪些方向容易遍历",
         "depth": 1,
-        "line": 288,
+        "line": 101,
         "id": 20
        },
        {
         "title": "哈夫曼树",
-        "line": 302,
+        "line": 103,
         "id": 21
        },
        {
-        "title": "带权路径长度 WPL",
+        "title": "带权路径长度",
         "depth": 1,
-        "line": 304,
+        "line": 105,
         "id": 22
        },
        {
-        "title": "哈夫曼树的定义",
+        "title": "最优二叉前缀码",
         "depth": 1,
-        "line": 341,
+        "line": 111,
         "id": 23
        },
        {
-        "title": "贪心构造算法",
+        "title": "两个最小权为什么可以合并",
         "depth": 1,
-        "line": 350,
+        "line": 113,
         "id": 24
        },
        {
-        "title": "性质",
+        "title": "节点数",
         "depth": 1,
-        "line": 372,
+        "line": 119,
         "id": 25
        },
        {
-        "title": "哈夫曼树不唯一",
+        "title": "最优解不唯一",
         "depth": 1,
-        "line": 384,
+        "line": 121,
         "id": 26
        },
        {
-        "title": "手算技巧",
+        "title": "合并代价算例",
         "depth": 1,
-        "line": 390,
+        "line": 123,
         "id": 27
        },
        {
-        "title": "$k$ 叉哈夫曼树",
+        "title": "多叉哈夫曼树",
         "depth": 1,
-        "line": 419,
+        "line": 125,
         "id": 28
        },
        {
-        "title": "哈夫曼编码",
-        "line": 429,
-        "id": 29
-       },
-       {
-        "title": "从哈夫曼树到编码",
-        "depth": 1,
-        "line": 431,
-        "id": 30
-       },
-       {
-        "title": "前缀码",
-        "depth": 1,
-        "line": 449,
-        "id": 31
-       },
-       {
-        "title": "编码与解码",
-        "depth": 1,
-        "line": 458,
-        "id": 32
-       },
-       {
-        "title": "压缩效果",
-        "depth": 1,
-        "line": 476,
-        "id": 33
-       },
-       {
-        "title": "哈夫曼编码的实现",
-        "depth": 1,
-        "line": 490,
-        "id": 34
-       },
-       {
         "title": "堆与优先队列",
-        "line": 561,
+        "line": 127,
         "id": 35
        },
        {
-        "title": "为什么需要堆",
+        "title": "反复取最小值",
         "depth": 1,
-        "line": 563,
+        "line": 129,
         "id": 36
        },
        {
-        "title": "小根堆",
+        "title": "小根堆的下沉与上浮",
         "depth": 1,
-        "line": 572,
+        "line": 131,
         "id": 37
        },
        {
-        "title": "用 priority_queue 构造哈夫曼树",
+        "title": "优先队列的比较方向",
         "depth": 1,
-        "line": 603,
-        "id": 38
-       },
-       {
-        "title": "堆的其他应用",
-        "depth": 1,
-        "line": 637,
+        "line": 159,
         "id": 39
        },
        {
-        "title": "常见误解",
-        "line": 648,
-        "id": 40
+        "title": "哈夫曼编码",
+        "line": 161,
+        "id": 29
        },
        {
-        "title": "练习",
-        "line": 662,
-        "id": 41
+        "title": "从路径到码字",
+        "depth": 1,
+        "line": 163,
+        "id": 30
+       },
+       {
+        "title": "前缀码与即时解码",
+        "depth": 1,
+        "line": 165,
+        "id": 31
+       },
+       {
+        "title": "最小堆建树",
+        "depth": 1,
+        "line": 167,
+        "id": 38
+       },
+       {
+        "title": "从叶子逆推码表",
+        "depth": 1,
+        "line": 200,
+        "id": 34
+       },
+       {
+        "title": "解码与截断检测",
+        "depth": 1,
+        "line": 220,
+        "id": 32
+       },
+       {
+        "title": "空输入与单个符号",
+        "line": 243,
+        "id": 40,
+        "depth": 1
+       },
+       {
+        "title": "码长与实际存储成本",
+        "depth": 1,
+        "line": 245,
+        "id": 33
+       },
+       {
+        "title": "规范哈夫曼码",
+        "line": 249,
+        "id": 41,
+        "depth": 1
        }
       ],
       "summary": "线索化把空指针用于记录遍历前驱和后继。哈夫曼树反复合并权值最小的两棵树，使高频符号倾向于获得较短的编码。"
@@ -5757,222 +5800,225 @@ const routes = [
       "items": [
        {
         "title": "图的基本概念",
-        "line": 15,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "定义",
+        "title": "有向图与无向图",
         "depth": 1,
-        "line": 17,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "术语",
+        "title": "路径、回路与连通性",
         "depth": 1,
-        "line": 28,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "度的性质",
+        "title": "度与边数",
         "depth": 1,
-        "line": 54,
+        "line": 16,
         "id": 3
        },
        {
-        "title": "图的性质与特殊图",
-        "line": 69,
-        "id": 4
+        "title": "常见图类",
+        "line": 18,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "完全图",
         "depth": 1,
-        "line": 71,
+        "line": 20,
         "id": 5
        },
        {
-        "title": "二分图",
+        "title": "二分图与奇环",
         "depth": 1,
-        "line": 89,
+        "line": 21,
         "id": 6
        },
        {
-        "title": "有向无环图 DAG",
+        "title": "DAG 与依赖",
         "depth": 1,
-        "line": 97,
+        "line": 22,
         "id": 7
        },
        {
-        "title": "图与树的关系",
+        "title": "树、森林与边数",
         "depth": 1,
-        "line": 103,
+        "line": 23,
         "id": 8
        },
        {
-        "title": "图的存储结构",
-        "line": 114,
+        "title": "存储结构",
+        "line": 25,
         "id": 9
        },
        {
-        "title": "邻接矩阵",
+        "title": "存储成本对照",
         "depth": 1,
-        "line": 116,
+        "line": 27,
+        "id": 16
+       },
+       {
+        "title": "邻接矩阵与无边标记",
+        "depth": 1,
+        "line": 34,
         "id": 10
        },
        {
-        "title": "邻接表",
+        "title": "邻接表与编号",
         "depth": 1,
-        "line": 152,
+        "line": 36,
         "id": 11
        },
        {
         "title": "逆邻接表",
         "depth": 1,
-        "line": 191,
+        "line": 60,
         "id": 12
        },
        {
-        "title": "十字链表（有向图）",
+        "title": "十字链表",
         "depth": 1,
-        "line": 201,
+        "line": 62,
         "id": 13
        },
        {
-        "title": "邻接多重表（无向图）",
+        "title": "邻接多重表与边编号",
         "depth": 1,
-        "line": 225,
+        "line": 64,
         "id": 14
        },
        {
         "title": "边集数组",
         "depth": 1,
-        "line": 237,
+        "line": 66,
         "id": 15
        },
        {
-        "title": "存储结构对比",
-        "depth": 1,
-        "line": 248,
-        "id": 16
+        "title": "CSR 与静态稀疏图",
+        "line": 68,
+        "id": 37,
+        "depth": 1
        },
        {
-        "title": "深度优先遍历 DFS",
-        "line": 260,
+        "title": "深度优先遍历",
+        "line": 88,
         "id": 17
        },
        {
-        "title": "思想",
+        "title": "发现与完成",
         "depth": 1,
-        "line": 262,
+        "line": 90,
         "id": 18
        },
        {
-        "title": "递归实现（邻接表）",
+        "title": "递归 DFS",
         "depth": 1,
-        "line": 276,
+        "line": 92,
         "id": 19
        },
        {
-        "title": "非递归实现（栈）",
+        "title": "显式栈与退出时刻",
         "depth": 1,
-        "line": 295,
+        "line": 103,
         "id": 20
        },
        {
-        "title": "非连通图的遍历",
+        "title": "非连通图的外层循环",
         "depth": 1,
-        "line": 317,
+        "line": 142,
         "id": 21
        },
        {
-        "title": "DFS 生成树与生成森林",
+        "title": "生成森林与子树区间",
         "depth": 1,
-        "line": 330,
+        "line": 144,
         "id": 22
        },
        {
-        "title": "广度优先遍历 BFS",
-        "line": 340,
+        "title": "广度优先遍历",
+        "line": 146,
         "id": 23
        },
        {
-        "title": "思想",
+        "title": "FIFO 的分层不变量",
         "depth": 1,
-        "line": 342,
+        "line": 148,
         "id": 24
        },
        {
-        "title": "实现（邻接表）",
+        "title": "BFS 距离与父指针",
         "depth": 1,
-        "line": 357,
+        "line": 150,
         "id": 25
        },
        {
-        "title": "BFS 与无权最短路",
+        "title": "无权最短路",
         "depth": 1,
-        "line": 382,
+        "line": 175,
         "id": 26
        },
        {
         "title": "多源 BFS",
         "depth": 1,
-        "line": 408,
+        "line": 177,
         "id": 27
        },
        {
-        "title": "BFS 生成树",
+        "title": "BFS 生成树与最短路计数",
         "depth": 1,
-        "line": 435,
+        "line": 179,
         "id": 28
        },
        {
-        "title": "遍历的应用",
-        "line": 443,
+        "title": "连通性与判环",
+        "line": 181,
         "id": 29
        },
        {
-        "title": "连通分量计数",
+        "title": "无向连通分量",
         "depth": 1,
-        "line": 445,
+        "line": 183,
         "id": 30
        },
        {
-        "title": "二分图判定（染色）",
+        "title": "二分图染色",
         "depth": 1,
-        "line": 461,
+        "line": 187,
         "id": 31
        },
        {
-        "title": "判环",
+        "title": "有向环、无向环与桥",
         "depth": 1,
-        "line": 493,
+        "line": 211,
         "id": 32
        },
        {
-        "title": "Flood Fill（连通块填充）",
+        "title": "强连通分量与缩点",
         "depth": 1,
-        "line": 513,
-        "id": 33
-       },
-       {
-        "title": "其他应用",
-        "depth": 1,
-        "line": 535,
+        "line": 258,
         "id": 34
        },
        {
-        "title": "DFS 与 BFS 的对比",
-        "line": 549,
+        "title": "网格连通块填充",
+        "depth": 1,
+        "line": 291,
+        "id": 33
+       },
+       {
+        "title": "DFS 与 BFS 的选择",
+        "line": 319,
         "id": 35
        },
        {
-        "title": "常见误解",
-        "line": 570,
-        "id": 36
-       },
-       {
-        "title": "练习",
-        "line": 584,
-        "id": 37
+        "title": "存储方式与空间上限",
+        "line": 328,
+        "id": 36,
+        "depth": 1
        }
       ],
       "summary": "邻接矩阵便于检查两点间是否有边，邻接表便于枚举出边。广搜按距离展开无权图，深搜沿当前路径探索并在回溯时收集信息。",
@@ -5984,277 +6030,281 @@ const routes = [
      {
       "id": "algo/数据结构与算法/12.图的经典算法",
       "title": "图的经典算法",
-      "goal": "区分最小生成树与最短路，按边权选择算法，完成拓扑排序与环检测。",
+      "goal": "按图的方向和边权选择算法，说明入度不变量、判环条件和字典序贪心选择。",
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/12.图的经典算法.md",
       "items": [
        {
         "title": "最小生成树",
-        "line": 16,
+        "line": 32,
         "id": 0
        },
        {
-        "title": "定义",
+        "title": "生成树与最小生成森林",
         "depth": 1,
-        "line": 18,
+        "line": 34,
         "id": 1
        },
        {
-        "title": "贪心为什么有效：切分性质",
+        "title": "割性质与交换论证",
         "depth": 1,
-        "line": 28,
+        "line": 36,
         "id": 2
        },
        {
-        "title": "MST 的性质",
+        "title": "等权、负权和唯一性",
         "depth": 1,
-        "line": 39,
+        "line": 38,
         "id": 3
        },
        {
         "title": "Prim 算法",
-        "line": 48,
-        "id": 4
+        "line": 40,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "思想（加点法）",
+        "title": "low 数组的不变量",
         "depth": 1,
-        "line": 50,
+        "line": 42,
         "id": 5
        },
        {
-        "title": "实现（邻接矩阵）",
+        "title": "邻接矩阵实现与断开检测",
         "depth": 1,
-        "line": 71,
+        "line": 44,
         "id": 6
        },
        {
-        "title": "复杂度",
+        "title": "矩阵与最小堆的成本",
         "depth": 1,
-        "line": 107,
+        "line": 68,
         "id": 7
        },
        {
-        "title": "Prim 的正确性",
+        "title": "Prim 的割与选边记录",
         "depth": 1,
-        "line": 137,
+        "line": 93,
         "id": 8
        },
        {
         "title": "Kruskal 算法",
-        "line": 142,
-        "id": 9
+        "line": 95,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "思想（加边法）",
+        "title": "按权排序与并查集判环",
         "depth": 1,
-        "line": 150,
+        "line": 97,
         "id": 10
        },
        {
-        "title": "实现",
+        "title": "Kruskal 返回选中的边",
         "depth": 1,
-        "line": 164,
+        "line": 101,
         "id": 11
        },
        {
-        "title": "复杂度",
+        "title": "排序与合并的复杂度",
         "depth": 1,
-        "line": 198,
+        "line": 132,
         "id": 12
        },
        {
-        "title": "Prim vs Kruskal",
+        "title": "Prim 与 Kruskal 的输入选择",
         "depth": 1,
-        "line": 203,
+        "line": 134,
         "id": 13
        },
        {
-        "title": "Dijkstra 算法",
-        "line": 219,
+        "title": "单源最短路",
+        "line": 136,
         "id": 14
        },
        {
-        "title": "问题",
+        "title": "松弛与距离上界",
         "depth": 1,
-        "line": 221,
+        "line": 138,
         "id": 15
        },
        {
-        "title": "思想（贪心定案）",
+        "title": "Dijkstra 的定点条件",
         "depth": 1,
-        "line": 225,
+        "line": 140,
         "id": 16
        },
        {
-        "title": "实现（邻接矩阵，$O(n^2)$）",
+        "title": "稠密图的矩阵实现",
         "depth": 1,
-        "line": 234,
+        "line": 144,
         "id": 17
        },
        {
-        "title": "堆优化（邻接表，$O((n+e)\\log n)$）",
+        "title": "堆优化与过期项",
         "depth": 1,
-        "line": 259,
+        "line": 169,
         "id": 18
        },
        {
-        "title": "为什么负权会失效",
+        "title": "负边反例",
         "depth": 1,
-        "line": 289,
+        "line": 192,
         "id": 19
        },
        {
-        "title": "路径还原",
+        "title": "前驱与不可达",
         "depth": 1,
-        "line": 300,
+        "line": 194,
         "id": 20
        },
        {
-        "title": "Floyd 算法",
-        "line": 312,
+        "title": "Floyd–Warshall",
+        "line": 230,
         "id": 21
        },
        {
-        "title": "问题",
+        "title": "初始化与平行边",
         "depth": 1,
-        "line": 314,
+        "line": 232,
         "id": 22
        },
        {
-        "title": "思想（区间 DP）",
+        "title": "中转点集合的动态规划",
         "depth": 1,
-        "line": 317,
+        "line": 234,
         "id": 23
        },
        {
-        "title": "为什么 $k$ 必须在最外层",
+        "title": "外层循环与原地更新",
         "depth": 1,
-        "line": 332,
+        "line": 240,
         "id": 24
        },
        {
-        "title": "路径还原",
+        "title": "第一跳矩阵",
         "depth": 1,
-        "line": 339,
+        "line": 242,
         "id": 25
        },
        {
-        "title": "负权与负环",
+        "title": "负环影响哪些点对",
         "depth": 1,
-        "line": 363,
+        "line": 284,
         "id": 26
        },
        {
-        "title": "Floyd 的优缺点",
+        "title": "全源算法选择",
         "depth": 1,
-        "line": 368,
+        "line": 286,
         "id": 27
        },
        {
-        "title": "Bellman-Ford 与 SPFA",
-        "line": 387,
+        "title": "负权单源最短路",
+        "line": 288,
         "id": 28
        },
        {
-        "title": "Bellman-Ford",
+        "title": "按边数递推与负环检测",
         "depth": 1,
-        "line": 389,
+        "line": 290,
         "id": 29
        },
        {
-        "title": "SPFA（队列优化的 Bellman-Ford）",
+        "title": "SPFA 的队列与最坏代价",
         "depth": 1,
-        "line": 423,
+        "line": 315,
         "id": 30
        },
        {
-        "title": "三种最短路算法对比",
+        "title": "按图结构缩小算法范围",
         "depth": 1,
-        "line": 458,
+        "line": 342,
         "id": 31
        },
        {
         "title": "拓扑排序",
-        "line": 470,
+        "line": 344,
         "id": 32
        },
        {
-        "title": "AOV 网",
+        "title": "AOV 网与边的方向",
         "depth": 1,
-        "line": 472,
+        "line": 346,
         "id": 33
        },
        {
-        "title": "入度法",
+        "title": "Kahn 队列与入度不变量",
         "depth": 1,
-        "line": 480,
+        "line": 348,
         "id": 34
        },
        {
-        "title": "DFS 法",
+        "title": "判环与唯一性",
         "depth": 1,
-        "line": 521,
-        "id": 35
-       },
-       {
-        "title": "拓扑排序与 DAG",
-        "depth": 1,
-        "line": 536,
+        "line": 381,
         "id": 36
        },
        {
+        "title": "最小堆与字典序贪心",
+        "line": 386,
+        "id": 45,
+        "depth": 1
+       },
+       {
+        "title": "DFS 逆后序与环",
+        "depth": 1,
+        "line": 416,
+        "id": 35
+       },
+       {
         "title": "关键路径",
-        "line": 543,
+        "line": 443,
         "id": 37
        },
        {
-        "title": "AOE 网",
+        "title": "AOE 网与工期",
         "depth": 1,
-        "line": 545,
+        "line": 445,
         "id": 38
        },
        {
-        "title": "四个量",
+        "title": "事件时间、活动时间与余量",
         "depth": 1,
-        "line": 556,
+        "line": 447,
         "id": 39
        },
        {
-        "title": "计算步骤",
+        "title": "按拓扑序正推与逆推",
         "depth": 1,
-        "line": 573,
+        "line": 456,
         "id": 40
        },
        {
-        "title": "手算示例",
+        "title": "汇合点的时间计算",
         "depth": 1,
-        "line": 580,
+        "line": 490,
         "id": 41
        },
        {
-        "title": "缩短工期的结论",
+        "title": "压缩工期与关键路径转移",
         "depth": 1,
-        "line": 605,
+        "line": 492,
         "id": 42
        },
        {
-        "title": "关键路径与拓扑排序的关系",
+        "title": "从边权到点权动态规划",
         "depth": 1,
-        "line": 611,
+        "line": 494,
         "id": 43
        },
        {
-        "title": "常见误解",
-        "line": 620,
-        "id": 44
-       },
-       {
-        "title": "练习",
-        "line": 636,
-        "id": 45
+        "title": "区分总成本、最短路与依赖顺序",
+        "line": 496,
+        "id": 44,
+        "depth": 1
        }
       ],
-      "summary": "最小生成树关注连通全图的总成本，单源最短路关心起点到各点的距离。两种目标在同一张图上可能给出不同的边集。",
+      "summary": "最小生成树优化总边权，最短路优化路径代价。拓扑排序维护可执行的零入度点，任意合法序可用队列，要求最小字典序时用最小堆。",
       "see": [
        "note/Documents/Structured Notes/数学/离散数学/图论",
        "algo/数据结构与算法/11.图的存储与遍历"
@@ -6267,404 +6317,409 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/13.查找.md",
       "items": [
        {
-        "title": "基本概念与 ASL",
-        "line": 20,
+        "title": "查找的成本",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "术语",
+        "title": "静态表、动态表与关键字",
         "depth": 1,
-        "line": 22,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "平均查找长度 ASL",
+        "title": "查询需求与结构选择",
         "depth": 1,
-        "line": 32,
+        "line": 6,
+        "id": 66
+       },
+       {
+        "title": "成功与失败 ASL",
+        "depth": 1,
+        "line": 15,
         "id": 2
        },
        {
         "title": "顺序查找",
-        "line": 50,
+        "line": 40,
         "id": 3
        },
        {
-        "title": "思想",
+        "title": "顺序扫描与哨兵",
         "depth": 1,
-        "line": 52,
+        "line": 42,
         "id": 4
        },
        {
-        "title": "ASL",
+        "title": "顺序表的比较次数",
         "depth": 1,
-        "line": 67,
+        "line": 46,
         "id": 5
        },
        {
-        "title": "优缺点",
+        "title": "热点与局部性",
         "depth": 1,
-        "line": 77,
+        "line": 48,
         "id": 6
        },
        {
         "title": "折半查找",
-        "line": 87,
-        "id": 7
+        "line": 50,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "前提",
+        "title": "单调谓词与随机访问",
         "depth": 1,
-        "line": 89,
+        "line": 52,
         "id": 8
        },
        {
-        "title": "实现",
+        "title": "第一个不小于目标的位置",
         "depth": 1,
-        "line": 96,
+        "line": 54,
         "id": 9
        },
        {
-        "title": "判定树",
+        "title": "上下界、重复值与空区间",
         "depth": 1,
-        "line": 115,
-        "id": 10
-       },
-       {
-        "title": "复杂度",
-        "depth": 1,
-        "line": 140,
-        "id": 11
-       },
-       {
-        "title": "边界变体：lower_bound 与 upper_bound",
-        "depth": 1,
-        "line": 145,
+        "line": 66,
         "id": 12
        },
        {
-        "title": "二分答案",
+        "title": "判定树与 ASL",
         "depth": 1,
-        "line": 160,
+        "line": 68,
+        "id": 10
+       },
+       {
+        "title": "比较次数与迭代器移动",
+        "depth": 1,
+        "line": 70,
+        "id": 11
+       },
+       {
+        "title": "在答案空间二分",
+        "depth": 1,
+        "line": 72,
         "id": 13
        },
        {
         "title": "分块查找",
-        "line": 177,
-        "id": 14
+        "line": 74,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "思想",
+        "title": "块间有序与块内无序",
         "depth": 1,
-        "line": 179,
+        "line": 76,
         "id": 15
        },
        {
-        "title": "ASL",
+        "title": "分块查找的 ASL",
         "depth": 1,
-        "line": 196,
+        "line": 78,
         "id": 16
        },
        {
-        "title": "优缺点",
+        "title": "索引的维护成本",
         "depth": 1,
-        "line": 204,
+        "line": 80,
         "id": 17
        },
        {
-        "title": "二叉排序树 BST",
-        "line": 213,
+        "title": "二叉搜索树",
+        "line": 82,
         "id": 18
        },
        {
-        "title": "定义",
+        "title": "全局有序性",
         "depth": 1,
-        "line": 215,
+        "line": 84,
         "id": 19
        },
        {
-        "title": "查找",
+        "title": "比较后沿唯一分支下降",
         "depth": 1,
-        "line": 224,
+        "line": 86,
         "id": 20
        },
        {
-        "title": "插入",
+        "title": "插入到空链接",
         "depth": 1,
-        "line": 241,
+        "line": 88,
         "id": 21
        },
        {
-        "title": "删除（三种情况）",
+        "title": "删除的三种情况",
         "depth": 1,
-        "line": 259,
+        "line": 127,
         "id": 22
        },
        {
-        "title": "性能与退化",
+        "title": "树高与退化",
         "depth": 1,
-        "line": 292,
+        "line": 131,
         "id": 23
        },
        {
-        "title": "平衡二叉树 AVL",
-        "line": 303,
+        "title": "AVL 树",
+        "line": 133,
         "id": 24
        },
        {
-        "title": "定义",
+        "title": "高度和平衡因子",
         "depth": 1,
-        "line": 305,
+        "line": 135,
         "id": 25
        },
        {
-        "title": "四种失衡与旋转",
+        "title": "四种失衡与旋转方向",
         "depth": 1,
-        "line": 313,
+        "line": 137,
         "id": 26
        },
        {
-        "title": "旋转代码",
+        "title": "旋转与插删回溯",
         "depth": 1,
-        "line": 350,
+        "line": 154,
         "id": 27
        },
        {
-        "title": "AVL 的性质",
+        "title": "插入与删除时的平衡恢复",
         "depth": 1,
-        "line": 410,
+        "line": 222,
         "id": 28
        },
        {
-        "title": "AVL vs 普通 BST",
+        "title": "AVL 的最坏时间",
         "depth": 1,
-        "line": 420,
+        "line": 224,
         "id": 29
        },
        {
         "title": "红黑树",
-        "line": 431,
-        "id": 30
+        "line": 226,
+        "id": 30,
+        "depth": 1
        },
        {
-        "title": "定义与性质",
+        "title": "黑高与高度上界",
         "depth": 1,
-        "line": 433,
+        "line": 228,
         "id": 31
        },
        {
-        "title": "与 AVL 的对比",
+        "title": "插入染色与删除修复",
         "depth": 1,
-        "line": 444,
-        "id": 32
-       },
-       {
-        "title": "红黑树的调整",
-        "depth": 1,
-        "line": 455,
+        "line": 230,
         "id": 33
        },
        {
-        "title": "FHQ-Treap（无旋 Treap）",
-        "line": 461,
+        "title": "两种平衡约束的取舍",
+        "depth": 1,
+        "line": 232,
+        "id": 32
+       },
+       {
+        "title": "FHQ-Treap",
+        "line": 234,
         "id": 34
        },
        {
         "title": "关键字与随机优先级",
         "depth": 1,
-        "line": 463,
+        "line": 236,
         "id": 35
        },
        {
-        "title": "结点与子树大小",
+        "title": "重复键与子树大小",
         "depth": 1,
-        "line": 482,
+        "line": 238,
         "id": 36
        },
        {
-        "title": "按值分裂 Split",
+        "title": "按值分裂",
         "depth": 1,
-        "line": 505,
+        "line": 240,
         "id": 37
        },
        {
-        "title": "合并 Merge",
+        "title": "合并的前置条件",
         "depth": 1,
-        "line": 535,
+        "line": 242,
         "id": 38
        },
        {
-        "title": "插入与删除",
+        "title": "插入与单次删除",
         "depth": 1,
-        "line": 557,
+        "line": 244,
         "id": 39
        },
        {
-        "title": "排名与第 $k$ 小",
+        "title": "排名与第 k 小",
         "depth": 1,
-        "line": 585,
+        "line": 331,
         "id": 40
        },
        {
         "title": "伸展树 Splay",
-        "line": 620,
+        "line": 333,
         "id": 41
        },
        {
-        "title": "基本思想",
+        "title": "访问后伸展",
         "depth": 1,
-        "line": 622,
+        "line": 335,
         "id": 42
        },
        {
-        "title": "三种伸展情况",
+        "title": "Zig、Zig-Zig 与 Zig-Zag",
         "depth": 1,
-        "line": 630,
+        "line": 337,
         "id": 43
        },
        {
-        "title": "单次旋转的实现",
+        "title": "单旋的三条连接",
         "depth": 1,
-        "line": 664,
+        "line": 345,
         "id": 44
        },
        {
-        "title": "伸展与查找",
+        "title": "查找的写入行为",
         "depth": 1,
-        "line": 708,
+        "line": 418,
         "id": 45
        },
        {
-        "title": "插入与删除",
+        "title": "插入与删除后的连接",
         "depth": 1,
-        "line": 736,
+        "line": 420,
         "id": 46
        },
        {
-        "title": "期望与均摊的区别",
+        "title": "期望、均摊与最坏界",
         "depth": 1,
-        "line": 789,
+        "line": 422,
         "id": 47
        },
        {
-        "title": "B 树与 B+ 树",
-        "line": 805,
+        "title": "多路查找树",
+        "line": 424,
         "id": 48
        },
        {
-        "title": "为什么需要多路平衡树",
+        "title": "页大小与扇出",
         "depth": 1,
-        "line": 807,
+        "line": 426,
         "id": 49
        },
        {
-        "title": "m 阶 B 树的定义",
+        "title": "m 阶 B 树",
         "depth": 1,
-        "line": 813,
+        "line": 428,
         "id": 50
        },
        {
-        "title": "B 树的查找",
+        "title": "页内定位",
         "depth": 1,
-        "line": 830,
+        "line": 430,
         "id": 51
        },
        {
-        "title": "B 树的插入",
+        "title": "插入与分裂",
         "depth": 1,
-        "line": 834,
+        "line": 432,
         "id": 52
        },
        {
-        "title": "B 树的删除",
+        "title": "删除、借位与合并",
         "depth": 1,
-        "line": 842,
+        "line": 433,
         "id": 53
        },
        {
-        "title": "B+ 树",
+        "title": "B+ 树的叶层与区间扫描",
         "depth": 1,
-        "line": 850,
+        "line": 435,
         "id": 54
        },
        {
         "title": "哈希表",
-        "line": 870,
+        "line": 437,
         "id": 55
        },
        {
-        "title": "基本思想",
+        "title": "相等关系与桶",
         "depth": 1,
-        "line": 872,
+        "line": 439,
         "id": 56
        },
        {
-        "title": "哈希函数",
+        "title": "散列函数与探测",
         "depth": 1,
-        "line": 881,
+        "line": 441,
         "id": 57
        },
        {
-        "title": "冲突处理：开放定址法",
+        "title": "开放定址与墓碑",
         "depth": 1,
-        "line": 892,
+        "line": 443,
         "id": 58
        },
        {
-        "title": "冲突处理：拉链法",
+        "title": "删除为什么不能直接清空",
         "depth": 1,
-        "line": 921,
-        "id": 59
-       },
-       {
-        "title": "装填因子与 ASL",
-        "depth": 1,
-        "line": 948,
-        "id": 60
-       },
-       {
-        "title": "手算示例",
-        "depth": 1,
-        "line": 967,
+        "line": 453,
         "id": 61
        },
        {
-        "title": "哈希表的优缺点",
+        "title": "可删除的固定容量散列表",
+        "line": 455,
+        "id": 68,
+        "depth": 1
+       },
+       {
+        "title": "拉链法",
         "depth": 1,
-        "line": 990,
+        "line": 492,
+        "id": 59
+       },
+       {
+        "title": "装填因子与查找长度",
+        "depth": 1,
+        "line": 496,
+        "id": 60
+       },
+       {
+        "title": "退化与有序性",
+        "depth": 1,
+        "line": 498,
         "id": 62
        },
        {
-        "title": "STL 容器",
-        "line": 1005,
+        "title": "标准库查找接口",
+        "line": 500,
         "id": 63
        },
        {
-        "title": "std::map / std::set（红黑树）",
+        "title": "有序容器与严格前驱后继",
         "depth": 1,
-        "line": 1007,
+        "line": 502,
         "id": 64
        },
        {
-        "title": "std::unordered_map / unordered_set（哈希）",
+        "title": "哈希容器的容量与查询",
         "depth": 1,
-        "line": 1033,
+        "line": 514,
         "id": 65
        },
        {
-        "title": "选型",
-        "depth": 1,
-        "line": 1051,
-        "id": 66
-       },
-       {
-        "title": "常见误解",
-        "line": 1062,
-        "id": 67
-       },
-       {
-        "title": "练习",
-        "line": 1081,
-        "id": 68
+        "title": "删除一个副本与排名代价",
+        "line": 516,
+        "id": 67,
+        "depth": 1
        }
       ],
       "summary": "查找性能取决于事先维护了什么结构。有序数组便于确定边界，平衡树支持动态有序查询，散列表擅长按键精确匹配。",
@@ -6680,233 +6735,236 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/14.排序.md",
       "items": [
        {
-        "title": "基本概念",
-        "line": 17,
+        "title": "排序的性质",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "排序的定义",
+        "title": "排序与比较",
         "depth": 1,
-        "line": 19,
+        "line": 4,
         "id": 1
        },
        {
         "title": "稳定性",
         "depth": 1,
-        "line": 26,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "内部排序与外部排序",
+        "title": "内部与外部排序",
         "depth": 1,
-        "line": 39,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "原地排序与自适应",
+        "title": "原地与自适应",
         "depth": 1,
-        "line": 47,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "插入排序",
-        "line": 53,
+        "title": "插入类排序",
+        "line": 12,
         "id": 5
        },
        {
-        "title": "直接插入排序",
+        "title": "直接插入",
         "depth": 1,
-        "line": 55,
+        "line": 14,
         "id": 6
        },
        {
-        "title": "折半插入排序",
+        "title": "折半插入",
         "depth": 1,
-        "line": 90,
+        "line": 40,
         "id": 7
        },
        {
         "title": "希尔排序",
         "depth": 1,
-        "line": 112,
+        "line": 42,
         "id": 8
        },
        {
-        "title": "交换排序",
-        "line": 147,
+        "title": "交换类排序",
+        "line": 60,
         "id": 9
        },
        {
         "title": "冒泡排序",
         "depth": 1,
-        "line": 149,
+        "line": 62,
         "id": 10
        },
        {
-        "title": "快速排序",
+        "title": "三向快速排序",
         "depth": 1,
-        "line": 175,
+        "line": 79,
         "id": 11
        },
        {
-        "title": "Hoare 划分（双指针交换）",
-        "depth": 2,
-        "line": 215,
+        "title": "Hoare 分界的返回值",
+        "depth": 1,
+        "line": 106,
         "id": 12
        },
        {
-        "title": "冒泡 vs 快排",
+        "title": "两种交换的不变量",
         "depth": 1,
-        "line": 264,
+        "line": 127,
         "id": 13
        },
        {
-        "title": "选择排序",
-        "line": 277,
+        "title": "选择类排序",
+        "line": 129,
         "id": 14
        },
        {
-        "title": "简单选择排序",
+        "title": "简单选择",
         "depth": 1,
-        "line": 279,
+        "line": 131,
         "id": 15
        },
        {
-        "title": "堆排序",
+        "title": "堆排序与线性建堆",
         "depth": 1,
-        "line": 302,
+        "line": 142,
         "id": 16
        },
        {
-        "title": "优先队列",
+        "title": "优先队列与 Top K",
         "depth": 1,
-        "line": 355,
+        "line": 169,
         "id": 17
        },
        {
         "title": "归并排序",
-        "line": 366,
+        "line": 171,
         "id": 18
        },
        {
-        "title": "二路归并",
+        "title": "稳定的二路归并",
         "depth": 1,
-        "line": 368,
+        "line": 173,
         "id": 19
        },
        {
-        "title": "归并排序的特点",
+        "title": "归并的成本",
         "depth": 1,
-        "line": 408,
+        "line": 195,
         "id": 20
        },
        {
         "title": "外部排序",
         "depth": 1,
-        "line": 419,
+        "line": 197,
         "id": 21
        },
        {
         "title": "非比较排序",
-        "line": 433,
+        "line": 199,
         "id": 22
        },
        {
-        "title": "计数排序",
+        "title": "计数排序与值域约束",
         "depth": 1,
-        "line": 435,
+        "line": 201,
         "id": 23
        },
        {
-        "title": "桶排序",
+        "title": "桶排序与分布假设",
         "depth": 1,
-        "line": 464,
+        "line": 225,
         "id": 24
        },
        {
-        "title": "基数排序",
+        "title": "LSD 基数排序",
         "depth": 1,
-        "line": 475,
+        "line": 227,
         "id": 25
        },
        {
-        "title": "八大排序对比",
-        "line": 529,
+        "title": "排序复杂度",
+        "line": 255,
         "id": 26
        },
        {
-        "title": "按场景选型",
+        "title": "根据约束选择",
         "depth": 1,
-        "line": 550,
+        "line": 272,
         "id": 27
        },
        {
-        "title": "手算\"这是哪种排序\"",
+        "title": "一趟结束时能确定的性质",
         "depth": 1,
-        "line": 565,
+        "line": 274,
         "id": 28
        },
        {
         "title": "比较排序的下界",
-        "line": 577,
-        "id": 29
+        "line": 276,
+        "id": 29,
+        "depth": 1
        },
        {
-        "title": "决策树模型",
+        "title": "决策树",
         "depth": 1,
-        "line": 579,
+        "line": 278,
         "id": 30
        },
        {
-        "title": "下界的意义",
+        "title": "下界的范围",
         "depth": 1,
-        "line": 594,
+        "line": 280,
         "id": 31
        },
        {
-        "title": "为什么不能\"既通用又线性\"",
+        "title": "非比较方法为何能更快",
         "depth": 1,
-        "line": 600,
+        "line": 282,
         "id": 32
        },
        {
-        "title": "STL 排序",
-        "line": 606,
+        "title": "标准库选型",
+        "line": 284,
         "id": 33
        },
        {
         "title": "std::sort",
         "depth": 1,
-        "line": 608,
+        "line": 286,
         "id": 34
        },
        {
         "title": "std::stable_sort",
         "depth": 1,
-        "line": 628,
+        "line": 287,
         "id": 35
        },
        {
-        "title": "std::partial_sort 与 std::nth_element",
+        "title": "partial_sort 与 nth_element",
         "depth": 1,
-        "line": 639,
+        "line": 288,
         "id": 36
        },
        {
-        "title": "自定义比较",
+        "title": "比较器的严格弱序",
         "depth": 1,
-        "line": 653,
+        "line": 290,
         "id": 37
        },
        {
-        "title": "常见误解",
-        "line": 678,
-        "id": 38
+        "title": "等价关系的边界",
+        "line": 302,
+        "id": 38,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 695,
-        "id": 39
+        "title": "稳定排序与多关键字",
+        "line": 304,
+        "id": 39,
+        "depth": 1
        }
       ],
       "summary": "排序的选择还要看辅助空间、输入是否近乎有序，以及相等元素的先后关系是否需要保留。一次分区与一次归并解决的是不同的子问题。",
@@ -6927,80 +6985,80 @@ const routes = [
       "items": [
        {
         "title": "问题与思想",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "一维前缀和",
-        "line": 22,
+        "line": 10,
         "id": 1
        },
        {
         "title": "定义",
         "depth": 1,
-        "line": 24,
+        "line": 12,
         "id": 2
        },
        {
         "title": "区间和",
         "depth": 1,
-        "line": 40,
+        "line": 28,
         "id": 3
        },
        {
         "title": "前缀和的变形",
         "depth": 1,
-        "line": 58,
+        "line": 46,
         "id": 4
        },
        {
         "title": "二维前缀和",
-        "line": 68,
+        "line": 54,
         "id": 5
        },
        {
         "title": "定义",
         "depth": 1,
-        "line": 70,
+        "line": 56,
         "id": 6
        },
        {
         "title": "递推（容斥）",
         "depth": 1,
-        "line": 80,
+        "line": 66,
         "id": 7
        },
        {
         "title": "子矩阵和",
         "depth": 1,
-        "line": 88,
+        "line": 74,
         "id": 8
        },
        {
         "title": "代码实现",
-        "line": 107,
+        "line": 91,
         "id": 9
        },
        {
         "title": "一维",
         "depth": 1,
-        "line": 109,
+        "line": 93,
         "id": 10
        },
        {
         "title": "二维",
         "depth": 1,
-        "line": 134,
+        "line": 118,
         "id": 11
        },
        {
         "title": "常见误解",
-        "line": 169,
+        "line": 151,
         "id": 12
        },
        {
-        "title": "练习",
-        "line": 180,
+        "title": "下标与数值范围",
+        "line": 160,
         "id": 13
        }
       ],
@@ -7017,68 +7075,68 @@ const routes = [
       "items": [
        {
         "title": "差分的定义",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "一维区间修改",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "原理",
         "depth": 1,
-        "line": 35,
+        "line": 23,
         "id": 2
        },
        {
         "title": "适用场景",
         "depth": 1,
-        "line": 58,
+        "line": 46,
         "id": 3
        },
        {
         "title": "二维差分",
-        "line": 67,
+        "line": 53,
         "id": 4
        },
        {
         "title": "定义",
         "depth": 1,
-        "line": 69,
+        "line": 55,
         "id": 5
        },
        {
         "title": "矩形修改",
         "depth": 1,
-        "line": 75,
+        "line": 61,
         "id": 6
        },
        {
         "title": "代码实现",
-        "line": 100,
+        "line": 84,
         "id": 7
        },
        {
         "title": "一维",
         "depth": 1,
-        "line": 102,
+        "line": 86,
         "id": 8
        },
        {
         "title": "二维",
         "depth": 1,
-        "line": 132,
+        "line": 116,
         "id": 9
        },
        {
         "title": "常见误解",
-        "line": 177,
+        "line": 160,
         "id": 10
        },
        {
-        "title": "练习",
-        "line": 186,
+        "title": "半开区间的端点",
+        "line": 167,
         "id": 11
        }
       ],
@@ -7095,50 +7153,50 @@ const routes = [
       "items": [
        {
         "title": "为什么需要离散化",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "离散化的定义",
-        "line": 25,
+        "line": 13,
         "id": 1
        },
        {
         "title": "标准步骤",
-        "line": 42,
+        "line": 28,
         "id": 2
        },
        {
         "title": "代码实现",
-        "line": 57,
+        "line": 41,
         "id": 3
        },
        {
         "title": "标准写法（1-based 排名）",
         "depth": 1,
-        "line": 59,
+        "line": 43,
         "id": 4
        },
        {
         "title": "不去重的离散化",
         "depth": 1,
-        "line": 90,
+        "line": 74,
         "id": 5
        },
        {
         "title": "离散化 + 树状数组",
         "depth": 1,
-        "line": 93,
+        "line": 77,
         "id": 6
        },
        {
         "title": "常见误解",
-        "line": 109,
+        "line": 91,
         "id": 7
        },
        {
-        "title": "练习",
-        "line": 119,
+        "title": "保序与几何长度",
+        "line": 99,
         "id": 8
        }
       ],
@@ -7152,67 +7210,67 @@ const routes = [
       "items": [
        {
         "title": "思想与前提",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "同向双指针模板",
-        "line": 23,
+        "line": 10,
         "id": 1
        },
        {
         "title": "另一种写法：先收缩再扩张",
         "depth": 1,
-        "line": 44,
+        "line": 31,
         "id": 2
        },
        {
         "title": "典型问题",
-        "line": 62,
+        "line": 47,
         "id": 3
        },
        {
         "title": "和 ≥ target 的最短子数组（元素全正）",
         "depth": 1,
-        "line": 64,
+        "line": 49,
         "id": 4
        },
        {
         "title": "最长无重复字符子串",
         "depth": 1,
-        "line": 84,
+        "line": 69,
         "id": 5
        },
        {
         "title": "定长窗口",
         "depth": 1,
-        "line": 104,
+        "line": 89,
         "id": 6
        },
        {
         "title": "覆盖所有字符的最短窗口",
         "depth": 1,
-        "line": 120,
+        "line": 105,
         "id": 7
        },
        {
         "title": "代码实现要点",
-        "line": 126,
+        "line": 109,
         "id": 8
        },
        {
         "title": "与单调队列的区别",
-        "line": 138,
+        "line": 119,
         "id": 9
        },
        {
         "title": "常见误解",
-        "line": 152,
+        "line": 131,
         "id": 10
        },
        {
-        "title": "练习",
-        "line": 163,
+        "title": "负数破坏和的单调性",
+        "line": 140,
         "id": 11
        }
       ],
@@ -7230,111 +7288,113 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/08.二分/01.二分查找.md",
       "items": [
        {
-        "title": "前提与思想",
-        "line": 13,
+        "title": "单调分界",
+        "line": 2,
         "id": 0
        },
        {
         "title": "两种区间写法",
-        "line": 27,
+        "line": 6,
         "id": 1
        },
        {
-        "title": "双闭区间 [l, r]",
+        "title": "双闭区间",
         "depth": 1,
-        "line": 29,
+        "line": 8,
         "id": 2
        },
        {
-        "title": "左闭右开 [l, r)",
+        "title": "左闭右开区间",
         "depth": 1,
-        "line": 47,
+        "line": 29,
         "id": 3
        },
        {
-        "title": "防溢出",
+        "title": "统一模板",
         "depth": 1,
-        "line": 73,
-        "id": 4
-       },
-       {
-        "title": "边界变体",
-        "line": 85,
-        "id": 5
-       },
-       {
-        "title": "lower_bound：第一个 $\\ge x$",
-        "depth": 1,
-        "line": 89,
-        "id": 6
-       },
-       {
-        "title": "upper_bound：第一个 $> x$",
-        "depth": 1,
-        "line": 102,
-        "id": 7
-       },
-       {
-        "title": "用途",
-        "depth": 1,
-        "line": 115,
-        "id": 8
-       },
-       {
-        "title": "手写二分的统一框架",
-        "depth": 1,
-        "line": 124,
+        "line": 31,
         "id": 9
        },
        {
-        "title": "复杂度与判定树",
-        "line": 142,
-        "id": 10
-       },
-       {
-        "title": "时间复杂度",
+        "title": "中点与溢出",
         "depth": 1,
-        "line": 144,
-        "id": 11
+        "line": 44,
+        "id": 4
        },
        {
-        "title": "判定树",
+        "title": "上下界",
+        "line": 46,
+        "id": 5
+       },
+       {
+        "title": "lower_bound",
         "depth": 1,
-        "line": 148,
-        "id": 12
+        "line": 48,
+        "id": 6
        },
        {
-        "title": "工程技巧",
-        "line": 174,
-        "id": 13
-       },
-       {
-        "title": "排序下标数组（保留原位置）",
+        "title": "upper_bound",
         "depth": 1,
-        "line": 176,
-        "id": 14
+        "line": 50,
+        "id": 7
        },
        {
-        "title": "找首次/最后出现",
+        "title": "由两个边界恢复查询结果",
         "depth": 1,
-        "line": 191,
+        "line": 61,
+        "id": 8
+       },
+       {
+        "title": "首次和最后出现",
+        "depth": 1,
+        "line": 68,
         "id": 15
        },
        {
-        "title": "二分与浮点",
+        "title": "复杂度与判定树",
+        "line": 70,
+        "id": 10
+       },
+       {
+        "title": "对数级比较",
         "depth": 1,
-        "line": 204,
+        "line": 72,
+        "id": 11
+       },
+       {
+        "title": "成功与失败的判定树",
+        "depth": 1,
+        "line": 74,
+        "id": 12
+       },
+       {
+        "title": "保持原顺序的索引",
+        "line": 76,
+        "id": 13
+       },
+       {
+        "title": "排序下标而保留原位置",
+        "depth": 1,
+        "line": 78,
+        "id": 14
+       },
+       {
+        "title": "比较器的一致性",
+        "line": 89,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "浮点比较",
+        "depth": 1,
+        "line": 91,
         "id": 16
        },
        {
-        "title": "常见误解",
-        "line": 210,
-        "id": 17
-       },
-       {
-        "title": "练习",
-        "line": 222,
-        "id": 18
+        "title": "极端边界",
+        "line": 93,
+        "id": 18,
+        "depth": 1
        }
       ],
       "summary": "二分的关键是始终保留答案可能出现的区间。把目标写成第一个满足谓词的位置，可以统一处理重复元素、空数组和未命中。",
@@ -7349,57 +7409,59 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/08.二分/02.二分答案.md",
       "items": [
        {
-        "title": "从查找元素到查找答案",
-        "line": 13,
+        "title": "将最优化转为判定",
+        "line": 2,
         "id": 0
        },
        {
         "title": "单调性",
-        "line": 28,
-        "id": 1
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "整数二分模板",
-        "line": 46,
+        "title": "整数值域",
+        "line": 13,
         "id": 2
        },
        {
-        "title": "求\"最小的可行值\"（最小化最大）",
+        "title": "最小可行值",
         "depth": 1,
-        "line": 48,
+        "line": 17,
         "id": 3
        },
        {
-        "title": "求\"最大的可行值\"（最大化最小）",
+        "title": "最大可行值",
         "depth": 1,
-        "line": 68,
+        "line": 38,
         "id": 4
        },
        {
-        "title": "统一写法（左闭右开）",
+        "title": "循环收缩的证明",
         "depth": 1,
-        "line": 86,
+        "line": 51,
         "id": 5
        },
        {
-        "title": "浮点二分",
-        "line": 106,
-        "id": 6
-       },
-       {
-        "title": "判定函数的设计",
-        "line": 132,
+        "title": "判定函数的正确性",
+        "line": 53,
         "id": 7
        },
        {
-        "title": "常见误解",
-        "line": 149,
-        "id": 8
+        "title": "负数与贪心前提",
+        "line": 79,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "练习",
-        "line": 161,
+        "title": "最大化最小间距",
+        "line": 81,
         "id": 9
+       },
+       {
+        "title": "实数区间与停止条件",
+        "line": 101,
+        "id": 6
        }
       ],
       "summary": "把最优值问题改写成给定阈值能否达成。只有当可行性沿阈值单调变化时，才能用一次判定排除一半候选范围。",
@@ -7420,62 +7482,62 @@ const routes = [
       "items": [
        {
         "title": "为什么需要高精度",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "存储约定",
-        "line": 32,
+        "line": 20,
         "id": 1
        },
        {
         "title": "逆序存储",
         "depth": 1,
-        "line": 34,
+        "line": 22,
         "id": 2
        },
        {
         "title": "字符串转数组",
         "depth": 1,
-        "line": 46,
+        "line": 34,
         "id": 3
        },
        {
         "title": "加法原理",
-        "line": 66,
+        "line": 52,
         "id": 4
        },
        {
         "title": "代码实现",
-        "line": 91,
+        "line": 75,
         "id": 5
        },
        {
         "title": "带符号的加法",
         "depth": 1,
-        "line": 136,
+        "line": 120,
         "id": 6
        },
        {
         "title": "复杂度与常见误解",
-        "line": 147,
+        "line": 129,
         "id": 7
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 149,
+        "line": 131,
         "id": 8
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 155,
+        "line": 137,
         "id": 9
        },
        {
-        "title": "练习",
-        "line": 165,
+        "title": "进位范围与规范表示",
+        "line": 145,
         "id": 10
        }
       ],
@@ -7489,44 +7551,44 @@ const routes = [
       "items": [
        {
         "title": "减法与加法的关系",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "比较两个大数",
-        "line": 24,
+        "line": 12,
         "id": 1
        },
        {
         "title": "减法原理",
-        "line": 45,
+        "line": 31,
         "id": 2
        },
        {
         "title": "代码实现",
-        "line": 66,
+        "line": 50,
         "id": 3
        },
        {
         "title": "复杂度与常见误解",
-        "line": 122,
+        "line": 104,
         "id": 4
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 124,
+        "line": 106,
         "id": 5
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 130,
+        "line": 112,
         "id": 6
        },
        {
-        "title": "练习",
-        "line": 140,
+        "title": "符号与借位",
+        "line": 120,
         "id": 7
        }
       ],
@@ -7540,50 +7602,50 @@ const routes = [
       "items": [
        {
         "title": "乘法与加减法的关系",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "高精 × 单精",
-        "line": 26,
+        "line": 14,
         "id": 1
        },
        {
         "title": "高精 × 高精",
-        "line": 46,
+        "line": 32,
         "id": 2
        },
        {
         "title": "代码实现",
-        "line": 67,
+        "line": 51,
         "id": 3
        },
        {
         "title": "带符号的乘法",
         "depth": 1,
-        "line": 113,
+        "line": 97,
         "id": 4
        },
        {
         "title": "复杂度与常见误解",
-        "line": 121,
+        "line": 103,
         "id": 5
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 123,
+        "line": 105,
         "id": 6
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 131,
+        "line": 113,
         "id": 7
        },
        {
-        "title": "练习",
-        "line": 141,
+        "title": "乘加的中间上界",
+        "line": 121,
         "id": 8
        }
       ],
@@ -7597,56 +7659,56 @@ const routes = [
       "items": [
        {
         "title": "除法的两种形式",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "高精 ÷ 单精",
-        "line": 22,
+        "line": 10,
         "id": 1
        },
        {
         "title": "高精 ÷ 高精",
-        "line": 47,
+        "line": 33,
         "id": 2
        },
        {
         "title": "代码实现",
-        "line": 68,
+        "line": 52,
         "id": 3
        },
        {
         "title": "高精 ÷ 单精",
         "depth": 1,
-        "line": 70,
+        "line": 54,
         "id": 4
        },
        {
         "title": "高精 ÷ 高精（逐位减法试商）",
         "depth": 1,
-        "line": 103,
+        "line": 87,
         "id": 5
        },
        {
         "title": "复杂度与常见误解",
-        "line": 166,
+        "line": 148,
         "id": 6
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 168,
+        "line": 150,
         "id": 7
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 175,
+        "line": 157,
         "id": 8
        },
        {
-        "title": "练习",
-        "line": 185,
+        "title": "余数不变量",
+        "line": 165,
         "id": 9
        }
       ],
@@ -7665,44 +7727,44 @@ const routes = [
       "items": [
        {
         "title": "术语与定义",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "欧几里得算法",
-        "line": 22,
+        "line": 10,
         "id": 1
        },
        {
         "title": "辗转相除法",
         "depth": 1,
-        "line": 24,
+        "line": 12,
         "id": 2
        },
        {
         "title": "正确性证明",
         "depth": 1,
-        "line": 49,
+        "line": 37,
         "id": 3
        },
        {
         "title": "最小公倍数",
-        "line": 60,
+        "line": 46,
         "id": 4
        },
        {
         "title": "常用性质",
-        "line": 83,
+        "line": 67,
         "id": 5
        },
        {
         "title": "多个数的 GCD/LCM",
-        "line": 98,
+        "line": 80,
         "id": 6
        },
        {
-        "title": "练习",
-        "line": 116,
+        "title": "零值与溢出",
+        "line": 96,
         "id": 7
        }
       ],
@@ -7719,56 +7781,56 @@ const routes = [
       "items": [
        {
         "title": "问题与暴力法的局限",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "二进制分解",
-        "line": 20,
+        "line": 8,
         "id": 1
        },
        {
         "title": "取模的封闭性",
-        "line": 51,
+        "line": 37,
         "id": 2
        },
        {
         "title": "代码实现",
-        "line": 67,
+        "line": 51,
         "id": 3
        },
        {
         "title": "递归版",
         "depth": 1,
-        "line": 91,
+        "line": 75,
         "id": 4
        },
        {
         "title": "扩展与常见误解",
-        "line": 107,
+        "line": 89,
         "id": 5
        },
        {
         "title": "矩阵快速幂",
         "depth": 1,
-        "line": 109,
+        "line": 91,
         "id": 6
        },
        {
         "title": "负指数与模逆",
         "depth": 1,
-        "line": 113,
+        "line": 95,
         "id": 7
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 117,
+        "line": 99,
         "id": 8
        },
        {
-        "title": "练习",
-        "line": 127,
+        "title": "指数和乘法代价",
+        "line": 107,
         "id": 9
        }
       ],
@@ -7782,50 +7844,50 @@ const routes = [
       "items": [
        {
         "title": "素数判定",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "埃氏筛（Eratosthenes）",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "欧拉筛（线性筛）",
-        "line": 54,
+        "line": 40,
         "id": 2
        },
        {
         "title": "线性筛的扩展",
         "depth": 1,
-        "line": 75,
+        "line": 61,
         "id": 3
        },
        {
         "title": "代码实现对比",
-        "line": 84,
+        "line": 68,
         "id": 4
        },
        {
         "title": "扩展与常见误解",
-        "line": 96,
+        "line": 78,
         "id": 5
        },
        {
         "title": "素数计数",
         "depth": 1,
-        "line": 98,
+        "line": 80,
         "id": 6
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 102,
+        "line": 84,
         "id": 7
        },
        {
-        "title": "练习",
-        "line": 112,
+        "title": "筛表的边界",
+        "line": 92,
         "id": 8
        }
       ],
@@ -7839,56 +7901,56 @@ const routes = [
       "items": [
        {
         "title": "算术基本定理",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "试除法",
-        "line": 26,
+        "line": 14,
         "id": 1
        },
        {
         "title": "用线性筛加速",
         "depth": 1,
-        "line": 52,
+        "line": 40,
         "id": 2
        },
        {
         "title": "约数个数与约数和",
-        "line": 75,
+        "line": 61,
         "id": 3
        },
        {
         "title": "约数个数",
         "depth": 1,
-        "line": 79,
+        "line": 65,
         "id": 4
        },
        {
         "title": "约数和",
         "depth": 1,
-        "line": 87,
+        "line": 73,
         "id": 5
        },
        {
         "title": "代码实现",
-        "line": 117,
+        "line": 101,
         "id": 6
        },
        {
         "title": "完整示例",
         "depth": 1,
-        "line": 119,
+        "line": 103,
         "id": 7
        },
        {
         "title": "常见误解",
-        "line": 139,
+        "line": 121,
         "id": 8
        },
        {
-        "title": "练习",
-        "line": 149,
+        "title": "按指数分组",
+        "line": 129,
         "id": 9
        }
       ],
@@ -7902,116 +7964,116 @@ const routes = [
       "items": [
        {
         "title": "同余的定义与性质",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "定义",
         "depth": 1,
-        "line": 14,
+        "line": 4,
         "id": 1
        },
        {
         "title": "运算性质",
         "depth": 1,
-        "line": 26,
+        "line": 16,
         "id": 2
        },
        {
         "title": "同余的等价刻画",
         "depth": 1,
-        "line": 43,
+        "line": 33,
         "id": 3
        },
        {
         "title": "剩余类与完全剩余系",
-        "line": 53,
+        "line": 41,
         "id": 4
        },
        {
         "title": "剩余类",
         "depth": 1,
-        "line": 55,
+        "line": 43,
         "id": 5
        },
        {
         "title": "完全剩余系",
         "depth": 1,
-        "line": 65,
+        "line": 53,
         "id": 6
        },
        {
         "title": "欧拉定理与费马小定理",
         "depth": 1,
-        "line": 75,
+        "line": 63,
         "id": 7
        },
        {
         "title": "模逆元",
-        "line": 93,
+        "line": 79,
         "id": 8
        },
        {
         "title": "定义",
         "depth": 1,
-        "line": 95,
+        "line": 81,
         "id": 9
        },
        {
         "title": "为什么需要逆元",
         "depth": 1,
-        "line": 107,
+        "line": 93,
         "id": 10
        },
        {
         "title": "逆元的三种求法",
-        "line": 121,
+        "line": 105,
         "id": 11
        },
        {
         "title": "扩展欧几里得（通用）",
         "depth": 1,
-        "line": 123,
+        "line": 107,
         "id": 12
        },
        {
         "title": "费马小定理（$m$ 为素数）",
         "depth": 1,
-        "line": 144,
+        "line": 128,
         "id": 13
        },
        {
         "title": "线性递推（求 $1 \\sim n$ 的所有逆元）",
         "depth": 1,
-        "line": 160,
+        "line": 144,
         "id": 14
        },
        {
         "title": "三种方法对比",
         "depth": 1,
-        "line": 179,
+        "line": 163,
         "id": 15
        },
        {
         "title": "应用与常见误解",
-        "line": 189,
+        "line": 171,
         "id": 16
        },
        {
         "title": "组合数取模",
         "depth": 1,
-        "line": 191,
+        "line": 173,
         "id": 17
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 199,
+        "line": 181,
         "id": 18
        },
        {
-        "title": "练习",
-        "line": 210,
+        "title": "剩余类的表示",
+        "line": 190,
         "id": 19
        }
       ],
@@ -8025,74 +8087,74 @@ const routes = [
       "items": [
        {
         "title": "裴蜀定理",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "扩展欧几里得的推导",
-        "line": 30,
+        "line": 18,
         "id": 1
        },
        {
         "title": "递归结构",
         "depth": 1,
-        "line": 34,
+        "line": 22,
         "id": 2
        },
        {
         "title": "边界",
         "depth": 1,
-        "line": 66,
+        "line": 54,
         "id": 3
        },
        {
         "title": "代码实现",
-        "line": 72,
+        "line": 58,
         "id": 4
        },
        {
         "title": "通解与最小正整数解",
-        "line": 101,
+        "line": 85,
         "id": 5
        },
        {
         "title": "通解",
         "depth": 1,
-        "line": 103,
+        "line": 87,
         "id": 6
        },
        {
         "title": "最小正整数解",
         "depth": 1,
-        "line": 113,
+        "line": 97,
         "id": 7
        },
        {
         "title": "应用与常见误解",
-        "line": 129,
+        "line": 111,
         "id": 8
        },
        {
         "title": "求模逆元",
         "depth": 1,
-        "line": 131,
+        "line": 113,
         "id": 9
        },
        {
         "title": "解不定方程",
         "depth": 1,
-        "line": 135,
+        "line": 117,
         "id": 10
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 139,
+        "line": 121,
         "id": 11
        },
        {
-        "title": "练习",
-        "line": 149,
+        "title": "等式与符号约定",
+        "line": 129,
         "id": 12
        }
       ],
@@ -8109,74 +8171,74 @@ const routes = [
       "items": [
        {
         "title": "位权制与基数",
-        "line": 12,
+        "line": 2,
         "id": 0
        },
        {
         "title": "$b$ 进制转十进制",
-        "line": 43,
+        "line": 31,
         "id": 1
        },
        {
         "title": "按位权展开",
         "depth": 1,
-        "line": 45,
+        "line": 33,
         "id": 2
        },
        {
         "title": "十进制转 $b$ 进制",
-        "line": 86,
+        "line": 72,
         "id": 3
        },
        {
         "title": "除基取余",
         "depth": 1,
-        "line": 88,
+        "line": 74,
         "id": 4
        },
        {
         "title": "为什么逆序",
         "depth": 1,
-        "line": 120,
+        "line": 106,
         "id": 5
        },
        {
         "title": "任意进制互转",
-        "line": 126,
+        "line": 110,
         "id": 6
        },
        {
         "title": "二进制的快速特例",
         "depth": 1,
-        "line": 138,
+        "line": 122,
         "id": 7
        },
        {
         "title": "进制的边界",
         "depth": 1,
-        "line": 144,
+        "line": 128,
         "id": 8
        },
        {
         "title": "负进制与常见误解",
-        "line": 153,
+        "line": 135,
         "id": 9
        },
        {
         "title": "负进制",
         "depth": 1,
-        "line": 155,
+        "line": 137,
         "id": 10
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 184,
+        "line": 166,
         "id": 11
        },
        {
-        "title": "练习",
-        "line": 195,
+        "title": "零与负数的表示",
+        "line": 175,
         "id": 12
        }
       ],
@@ -8222,74 +8284,78 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/18.树状数组与线段树/01.ST表.md",
       "items": [
        {
-        "title": "问题与思想",
-        "line": 14,
-        "id": 0
+        "title": "区间查询的适用条件",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "可重复贡献性",
-        "line": 27,
+        "title": "结合律与幂等性",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "状态转移",
-        "line": 48,
+        "title": "预处理",
+        "line": 8,
         "id": 2
        },
        {
         "title": "状态",
         "depth": 1,
-        "line": 50,
+        "line": 10,
         "id": 3
        },
        {
         "title": "边界",
         "depth": 1,
-        "line": 57,
+        "line": 12,
         "id": 4
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 64,
+        "line": 14,
         "id": 5
        },
        {
-        "title": "查询",
-        "line": 81,
+        "title": "查询公式",
+        "line": 19,
         "id": 6
        },
        {
-        "title": "代码实现",
-        "line": 106,
-        "id": 7
+        "title": "C++17 实现",
+        "line": 23,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "整数对数与空区间",
+        "line": 52,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "重叠的数值算例",
+        "line": 54,
+        "id": 12,
+        "depth": 1
        },
        {
         "title": "二维 ST 表",
-        "depth": 1,
-        "line": 156,
+        "line": 56,
         "id": 8
        },
        {
-        "title": "ST 表 + 二分",
+        "title": "区间最值配合二分",
         "depth": 1,
-        "line": 166,
+        "line": 60,
         "id": 9
        },
        {
-        "title": "与线段树/树状数组的对比",
-        "line": 171,
-        "id": 10
-       },
-       {
-        "title": "常见误解",
-        "line": 188,
-        "id": 11
-       },
-       {
-        "title": "练习",
-        "line": 199,
-        "id": 12
+        "title": "结构选择",
+        "line": 62,
+        "id": 10,
+        "depth": 1
        }
       ],
       "summary": "预处理长度为二的幂的区间。求最值时可用两段重叠区间覆盖查询范围，因为同一个元素重复参与取最值不会改变结果。"
@@ -8301,122 +8367,125 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/18.树状数组与线段树/02.树状数组.md",
       "items": [
        {
-        "title": "结构思想",
-        "line": 16,
+        "title": "区间的二进制分解",
+        "line": 2,
         "id": 0
        },
        {
         "title": "lowbit",
         "depth": 1,
-        "line": 22,
+        "line": 6,
         "id": 1
        },
        {
         "title": "管辖区间",
         "depth": 1,
-        "line": 34,
+        "line": 8,
         "id": 2
        },
        {
-        "title": "单点修改 + 前缀和",
-        "line": 59,
+        "title": "单点修改与区间和",
+        "line": 12,
         "id": 3
        },
        {
-        "title": "单点修改",
+        "title": "单点累加",
         "depth": 1,
-        "line": 61,
+        "line": 14,
         "id": 4
        },
        {
-        "title": "前缀和",
+        "title": "前缀求和",
         "depth": 1,
-        "line": 72,
+        "line": 15,
         "id": 5
        },
        {
-        "title": "区间和",
+        "title": "区间求和",
         "depth": 1,
-        "line": 85,
+        "line": 16,
         "id": 6
        },
        {
-        "title": "复杂度",
+        "title": "时间与空间",
         "depth": 1,
-        "line": 90,
+        "line": 18,
         "id": 7
        },
        {
-        "title": "初始化",
+        "title": "线性建树",
         "depth": 1,
-        "line": 93,
+        "line": 20,
         "id": 8
        },
        {
-        "title": "区间修改 + 单点查询",
-        "line": 109,
+        "title": "C++17 模板",
+        "line": 22,
+        "id": 18
+       },
+       {
+        "title": "动态排名与选择",
+        "depth": 1,
+        "line": 77,
+        "id": 15
+       },
+       {
+        "title": "前缀下界的适用条件",
+        "line": 79,
+        "id": 20,
+        "depth": 1
+       },
+       {
+        "title": "差分与单点读取",
+        "line": 81,
         "id": 9
        },
        {
-        "title": "区间修改 + 区间查询",
-        "line": 130,
-        "id": 10
+        "title": "两棵树的含义",
+        "line": 85,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "推导",
+        "title": "交换求和顺序",
         "depth": 1,
-        "line": 134,
+        "line": 87,
         "id": 11
        },
        {
-        "title": "代码",
+        "title": "双树实现",
         "depth": 1,
-        "line": 153,
+        "line": 94,
         "id": 12
        },
        {
-        "title": "常见应用",
-        "line": 186,
+        "title": "应用",
+        "line": 121,
         "id": 13
        },
        {
         "title": "逆序对",
         "depth": 1,
-        "line": 188,
+        "line": 123,
         "id": 14
-       },
-       {
-        "title": "动态排名 / 第 $k$ 小",
-        "depth": 1,
-        "line": 200,
-        "id": 15
        },
        {
         "title": "二维树状数组",
         "depth": 1,
-        "line": 203,
+        "line": 125,
         "id": 16
        },
        {
-        "title": "树状数组 vs 线段树",
+        "title": "与线段树的边界",
         "depth": 1,
-        "line": 206,
+        "line": 127,
         "id": 17
        },
        {
-        "title": "代码实现（单点修改 + 区间和）",
-        "line": 219,
-        "id": 18
-       },
-       {
-        "title": "常见误解",
-        "line": 266,
-        "id": 19
-       },
-       {
-        "title": "练习",
-        "line": 277,
-        "id": 20
+        "title": "端点与零下标",
+        "line": 129,
+        "id": 19,
+        "depth": 1
        }
       ],
       "summary": "树状数组用最低有效位确定每个结点覆盖的后缀长度。向前跳可拼成前缀和，向后跳可找到包含某个点的所有维护区间。",
@@ -8431,86 +8500,91 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/18.树状数组与线段树/03.线段树.md",
       "items": [
        {
-        "title": "结构与思想",
-        "line": 14,
+        "title": "区间分解与合并",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "建树与单点修改",
-        "line": 37,
-        "id": 1
+        "title": "建树与修改",
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "存储",
+        "title": "数组存储",
         "depth": 1,
-        "line": 39,
+        "line": 8,
         "id": 2
        },
        {
-        "title": "建树",
+        "title": "线性建树",
         "depth": 1,
-        "line": 48,
+        "line": 10,
         "id": 3
        },
        {
         "title": "单点修改",
         "depth": 1,
-        "line": 65,
+        "line": 12,
         "id": 4
        },
        {
         "title": "区间查询",
-        "line": 84,
-        "id": 5
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
         "title": "区间修改与懒标记",
-        "line": 108,
+        "line": 18,
         "id": 6
        },
        {
-        "title": "为什么需要懒标记",
+        "title": "整段更新的成本",
         "depth": 1,
-        "line": 110,
+        "line": 20,
         "id": 7
        },
        {
-        "title": "下传标记",
+        "title": "完全覆盖时更新",
         "depth": 1,
-        "line": 120,
-        "id": 8
-       },
-       {
-        "title": "区间修改",
-        "depth": 1,
-        "line": 140,
+        "line": 22,
         "id": 9
        },
        {
-        "title": "带懒标记的查询",
+        "title": "下传与清空",
         "depth": 1,
-        "line": 157,
+        "line": 24,
+        "id": 8
+       },
+       {
+        "title": "查询时的下传",
+        "depth": 1,
+        "line": 26,
         "id": 10
        },
        {
-        "title": "多重懒标记",
-        "line": 177,
-        "id": 11
+        "title": "多种区间操作的统一表示",
+        "line": 28,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "代码实现（区间加 + 区间和）",
-        "line": 204,
+        "title": "复合顺序",
+        "line": 32,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "C++17 线段树",
+        "line": 38,
         "id": 12
        },
        {
-        "title": "常见误解",
-        "line": 276,
-        "id": 13
-       },
-       {
-        "title": "练习",
-        "line": 289,
-        "id": 14
+        "title": "标记与摘要的一致性",
+        "line": 110,
+        "id": 13,
+        "depth": 1
        }
       ],
       "summary": "线段树把区间拆成少量完整结点。延迟标记记录已经作用于结点、尚未分发到子区间的更新，合并时必须遵守操作次序。",
@@ -8531,97 +8605,97 @@ const routes = [
       "items": [
        {
         "title": "问题描述",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "模拟解法",
-        "line": 22,
+        "line": 9,
         "id": 1
        },
        {
         "title": "队列",
         "depth": 1,
-        "line": 24,
+        "line": 11,
         "id": 2
        },
        {
         "title": "循环链表",
         "depth": 1,
-        "line": 45,
+        "line": 32,
         "id": 3
        },
        {
         "title": "数组 + 标记",
         "depth": 1,
-        "line": 49,
+        "line": 36,
         "id": 4
        },
        {
         "title": "递推解法",
-        "line": 55,
+        "line": 40,
         "id": 5
        },
        {
         "title": "状态定义",
         "depth": 1,
-        "line": 57,
+        "line": 42,
         "id": 6
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 65,
+        "line": 50,
         "id": 7
        },
        {
         "title": "推导",
         "depth": 1,
-        "line": 71,
+        "line": 56,
         "id": 8
        },
        {
         "title": "迭代实现",
         "depth": 1,
-        "line": 89,
+        "line": 74,
         "id": 9
        },
        {
         "title": "下标约定",
-        "line": 104,
+        "line": 87,
         "id": 10
        },
        {
         "title": "代码实现",
-        "line": 121,
+        "line": 102,
         "id": 11
        },
        {
         "title": "求最后幸存者（$O(n)$）",
         "depth": 1,
-        "line": 123,
+        "line": 104,
         "id": 12
        },
        {
         "title": "求全部出列顺序（模拟）",
         "depth": 1,
-        "line": 140,
+        "line": 121,
         "id": 13
        },
        {
         "title": "大规模 $n$ 的优化",
         "depth": 1,
-        "line": 166,
+        "line": 147,
         "id": 14
        },
        {
         "title": "常见误解",
-        "line": 178,
+        "line": 157,
         "id": 15
        },
        {
-        "title": "练习",
-        "line": 189,
+        "title": "最后一个人与完整出列顺序",
+        "line": 166,
         "id": 16
        }
       ],
@@ -8635,272 +8709,230 @@ const routes = [
       "items": [
        {
         "title": "问题描述",
-        "line": 14,
+        "line": 2,
         "id": 0
        },
        {
         "title": "递归解法",
-        "line": 25,
+        "line": 11,
         "id": 1
        },
        {
         "title": "分治思路",
         "depth": 1,
-        "line": 27,
+        "line": 13,
         "id": 2
        },
        {
         "title": "递归代码",
         "depth": 1,
-        "line": 36,
+        "line": 22,
         "id": 3
        },
        {
         "title": "递推与通项",
-        "line": 53,
+        "line": 37,
         "id": 4
        },
        {
         "title": "递推式",
         "depth": 1,
-        "line": 55,
+        "line": 39,
         "id": 5
        },
        {
         "title": "通项",
         "depth": 1,
-        "line": 64,
+        "line": 48,
         "id": 6
        },
        {
         "title": "规模与溢出",
         "depth": 1,
-        "line": 74,
+        "line": 58,
         "id": 7
        },
        {
         "title": "最优性证明",
-        "line": 88,
+        "line": 70,
         "id": 8
        },
        {
         "title": "变体",
-        "line": 100,
+        "line": 80,
         "id": 9
        },
        {
         "title": "任意初始/目标状态（P1242）",
         "depth": 1,
-        "line": 102,
+        "line": 82,
         "id": 10
        },
        {
         "title": "四柱汉诺塔（Frame–Stewart）",
         "depth": 1,
-        "line": 110,
+        "line": 90,
         "id": 11
        },
        {
         "title": "优先级汉诺塔（P4285）",
         "depth": 1,
-        "line": 120,
+        "line": 100,
         "id": 12
        },
        {
         "title": "双塔问题（P1096）",
         "depth": 1,
-        "line": 126,
+        "line": 106,
         "id": 13
        },
        {
         "title": "代码实现",
-        "line": 132,
+        "line": 110,
         "id": 14
        },
        {
         "title": "输出移动方案",
         "depth": 1,
-        "line": 134,
+        "line": 112,
         "id": 15
        },
        {
         "title": "只求步数",
         "depth": 1,
-        "line": 155,
+        "line": 133,
         "id": 16
        },
        {
         "title": "递归调用次数",
         "depth": 1,
-        "line": 165,
+        "line": 143,
         "id": 17
        },
        {
         "title": "常见误解",
-        "line": 171,
+        "line": 147,
         "id": 18
        },
        {
-        "title": "练习",
-        "line": 182,
+        "title": "输出规模决定下界",
+        "line": 156,
         "id": 19
        }
       ],
       "summary": "移动最大盘之前必须先搬开上面的整叠盘子，之后再把它们搬回。两个规模减一的子问题之间只有一次最大盘移动。"
      },
      {
-      "id": "algo/19.经典问题/3.蚂蚁掉杆",
-      "title": "蚂蚁掉杆",
-      "goal": "解释身份交换如何化简碰撞，计算全部掉落的最早与最晚时间。",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/19.经典问题/03.蚂蚁掉杆.md",
-      "items": [
-       {
-        "title": "问题描述",
-        "line": 13,
-        "id": 0
-       },
-       {
-        "title": "核心洞察",
-        "line": 25,
-        "id": 1
-       },
-       {
-        "title": "相遇掉头 = 直接穿过",
-        "depth": 1,
-        "line": 27,
-        "id": 2
-       },
-       {
-        "title": "独立性",
-        "depth": 1,
-        "line": 41,
-        "id": 3
-       },
-       {
-        "title": "相对次序不变",
-        "depth": 1,
-        "line": 48,
-        "id": 4
-       },
-       {
-        "title": "最早时间",
-        "line": 65,
-        "id": 5
-       },
-       {
-        "title": "最晚时间",
-        "line": 83,
-        "id": 6
-       },
-       {
-        "title": "代码实现",
-        "line": 101,
-        "id": 7
-       },
-       {
-        "title": "常见误解",
-        "line": 133,
-        "id": 8
-       },
-       {
-        "title": "练习",
-        "line": 145,
-        "id": 9
-       }
-      ],
-      "summary": "等速蚂蚁相撞后掉头，若只看位置集合，就像互相穿过。要求具体身份时还要利用蚂蚁沿杆的相对顺序。"
-     },
-     {
-      "id": "algo/19.经典问题/4.最近点对",
+      "id": "algo/19.经典问题/3.最近点对",
       "title": "最近点对",
       "goal": "用分治缩小跨边界候选集，说明保持有序的作用并验证重复点。",
-      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/19.经典问题/04.最近点对.md",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/19.经典问题/03.最近点对.md",
       "items": [
        {
-        "title": "问题定义",
-        "line": 13,
+        "title": "按横坐标划分，按纵坐标合并",
+        "line": 4,
         "id": 0
        },
        {
-        "title": "暴力与分治",
-        "line": 23,
-        "id": 1
+        "title": "为什么只检查七个后继",
+        "line": 12,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "分治框架",
-        "depth": 1,
-        "line": 25,
+        "title": "以平方距离比较",
+        "line": 22,
         "id": 2
-       },
-       {
-        "title": "合并的难点",
-        "depth": 1,
-        "line": 32,
-        "id": 3
-       },
-       {
-        "title": "跨中线的合并",
-        "line": 40,
-        "id": 4
-       },
-       {
-        "title": "带状区域",
-        "depth": 1,
-        "line": 42,
-        "id": 5
-       },
-       {
-        "title": "常数个候选点",
-        "depth": 1,
-        "line": 52,
-        "id": 6
-       },
-       {
-        "title": "递归式",
-        "depth": 1,
-        "line": 58,
-        "id": 7
-       },
-       {
-        "title": "正确性证明",
-        "line": 68,
-        "id": 8
-       },
-       {
-        "title": "代码实现",
-        "line": 80,
-        "id": 9
-       },
-       {
-        "title": "平方距离",
-        "depth": 1,
-        "line": 82,
-        "id": 10
-       },
-       {
-        "title": "分治",
-        "depth": 1,
-        "line": 93,
-        "id": 11
-       },
-       {
-        "title": "主函数",
-        "depth": 1,
-        "line": 156,
-        "id": 12
-       },
-       {
-        "title": "常见误解",
-        "line": 179,
-        "id": 13
-       },
-       {
-        "title": "练习",
-        "line": 191,
-        "id": 14
        }
       ],
       "summary": "按横坐标分治得到左右两侧的距离上界后，跨界候选只会落在分隔线附近。按纵坐标扫描能跳过不可能更近的点。"
+     },
+     {
+      "id": "algo/19.经典问题/4.最长回文子串和数字",
+      "title": "最长回文子串和数字",
+      "goal": "实现中心扩展与动态规划两种解法，说明 Manacher 的线性原理，并完成回文数字的计数构造。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/19.经典问题/04.最长回文子串和数字.md",
+      "items": [
+       {
+        "title": "问题描述",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "最长回文子串",
+        "line": 10,
+        "id": 1
+       },
+       {
+        "title": "暴力枚举",
+        "line": 12,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "中心扩展",
+        "line": 16,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "动态规划",
+        "line": 45,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "Manacher 算法（$O(n)$）",
+        "line": 75,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "最长回文数字（重排构造）",
+        "line": 112,
+        "id": 6
+       },
+       {
+        "title": "计数思路",
+        "line": 114,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "求最大回文数",
+        "line": 130,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "代码实现",
+        "line": 167,
+        "id": 9
+       },
+       {
+        "title": "最长回文子串（中心扩展）",
+        "line": 169,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "最长回文数字",
+        "line": 193,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "常见误解",
+        "line": 217,
+        "id": 12
+       },
+       {
+        "title": "对称与计数：殊途同归",
+        "line": 228,
+        "id": 13
+       }
+      ],
+      "summary": "子串问题靠中心扩展或区间 DP 枚举所有回文中心；数字问题只依赖字符频次，奇数次字符至多留一个。"
      }
     ]
    },
@@ -8915,73 +8947,73 @@ const routes = [
       "items": [
        {
         "title": "为什么需要 IO 优化",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "流加速",
-        "line": 29,
+        "line": 16,
         "id": 1
        },
        {
         "title": "快读",
-        "line": 45,
+        "line": 30,
         "id": 2
        },
        {
         "title": "getchar 版",
         "depth": 1,
-        "line": 47,
+        "line": 32,
         "id": 3
        },
        {
         "title": "fread 版（更快）",
         "depth": 1,
-        "line": 73,
+        "line": 58,
         "id": 4
        },
        {
         "title": "读 long long 与 __int128",
         "depth": 1,
-        "line": 107,
+        "line": 92,
         "id": 5
        },
        {
         "title": "快写",
-        "line": 130,
+        "line": 113,
         "id": 6
        },
        {
         "title": "递归版",
         "depth": 1,
-        "line": 132,
+        "line": 115,
         "id": 7
        },
        {
         "title": "栈式版（避免递归）",
         "depth": 1,
-        "line": 147,
+        "line": 130,
         "id": 8
        },
        {
         "title": "fwrite 版",
         "depth": 1,
-        "line": 163,
+        "line": 146,
         "id": 9
        },
        {
         "title": "代码实现（完整模板）",
-        "line": 192,
+        "line": 173,
         "id": 10
        },
        {
         "title": "常见误解",
-        "line": 262,
+        "line": 241,
         "id": 11
        },
        {
-        "title": "练习",
-        "line": 274,
+        "title": "字符与 EOF",
+        "line": 251,
         "id": 12
        }
       ],
@@ -9019,126 +9051,126 @@ const routes = [
       "items": [
        {
         "title": "渲染管线与术语",
-        "line": 14,
+        "line": 2,
         "id": 0
        },
        {
         "title": "BRDF 与渲染方程",
-        "line": 35,
+        "line": 21,
         "id": 1
        },
        {
         "title": "BRDF 的定义",
         "depth": 1,
-        "line": 37,
+        "line": 23,
         "id": 2
        },
        {
         "title": "性质",
         "depth": 1,
-        "line": 47,
+        "line": 33,
         "id": 3
        },
        {
         "title": "常见 BRDF",
         "depth": 1,
-        "line": 57,
+        "line": 43,
         "id": 4
        },
        {
         "title": "渲染方程",
         "depth": 1,
-        "line": 76,
+        "line": 62,
         "id": 5
        },
        {
         "title": "蒙特卡洛采样",
-        "line": 89,
+        "line": 73,
         "id": 6
        },
        {
         "title": "估计积分",
         "depth": 1,
-        "line": 91,
+        "line": 75,
         "id": 7
        },
        {
         "title": "重要性采样",
         "depth": 1,
-        "line": 101,
+        "line": 85,
         "id": 8
        },
        {
         "title": "半球均匀采样",
         "depth": 1,
-        "line": 107,
+        "line": 91,
         "id": 9
        },
        {
         "title": "俄罗斯轮盘赌",
         "depth": 1,
-        "line": 117,
+        "line": 101,
         "id": 10
        },
        {
         "title": "光线追踪与路径追踪",
-        "line": 127,
+        "line": 109,
         "id": 11
        },
        {
         "title": "光线",
         "depth": 1,
-        "line": 129,
+        "line": 111,
         "id": 12
        },
        {
         "title": "光线与场景求交",
         "depth": 1,
-        "line": 137,
+        "line": 119,
         "id": 13
        },
        {
         "title": "路径追踪循环",
         "depth": 1,
-        "line": 144,
+        "line": 126,
         "id": 14
        },
        {
         "title": "降噪与 TAA",
-        "line": 183,
+        "line": 163,
         "id": 15
        },
        {
         "title": "为什么需要降噪",
         "depth": 1,
-        "line": 185,
+        "line": 165,
         "id": 16
        },
        {
         "title": "TAA（Temporal Anti-Aliasing）",
         "depth": 1,
-        "line": 196,
+        "line": 176,
         "id": 17
        },
        {
         "title": "采样与降噪的关系",
         "depth": 1,
-        "line": 221,
+        "line": 201,
         "id": 18
        },
        {
         "title": "代码实现（完整的最小路径追踪器）",
-        "line": 229,
+        "line": 207,
         "id": 19
        },
        {
         "title": "常见误解",
-        "line": 271,
+        "line": 247,
         "id": 20
        },
        {
-        "title": "练习",
-        "line": 283,
+        "title": "采样概率与贡献权重",
+        "line": 257,
         "id": 21
        }
       ],
@@ -9155,215 +9187,215 @@ const routes = [
       "items": [
        {
         "title": "变换层级与 FK",
-        "line": 15,
+        "line": 2,
         "id": 0
        },
        {
         "title": "术语",
         "depth": 1,
-        "line": 17,
+        "line": 4,
         "id": 1
        },
        {
         "title": "FK 的数学",
         "depth": 1,
-        "line": 28,
+        "line": 15,
         "id": 2
        },
        {
         "title": "欧拉角与万向节死锁",
         "depth": 1,
-        "line": 54,
+        "line": 41,
         "id": 3
        },
        {
         "title": "IK",
-        "line": 72,
+        "line": 57,
         "id": 4
        },
        {
         "title": "问题",
         "depth": 1,
-        "line": 74,
+        "line": 59,
         "id": 5
        },
        {
         "title": "解析法（两骨）",
         "depth": 1,
-        "line": 78,
+        "line": 63,
         "id": 6
        },
        {
         "title": "CCD（循环坐标下降）",
         "depth": 1,
-        "line": 88,
+        "line": 73,
         "id": 7
        },
        {
         "title": "雅可比法",
         "depth": 1,
-        "line": 107,
+        "line": 92,
         "id": 8
        },
        {
         "title": "FABRIK",
         "depth": 1,
-        "line": 123,
+        "line": 108,
         "id": 9
        },
        {
         "title": "样条插值",
-        "line": 129,
+        "line": 112,
         "id": 10
        },
        {
         "title": "为什么需要样条",
         "depth": 1,
-        "line": 131,
+        "line": 114,
         "id": 11
        },
        {
         "title": "Bezier 曲线",
         "depth": 1,
-        "line": 135,
+        "line": 118,
         "id": 12
        },
        {
         "title": "Catmull-Rom 样条",
         "depth": 1,
-        "line": 151,
+        "line": 134,
         "id": 13
        },
        {
         "title": "B 样条",
         "depth": 1,
-        "line": 161,
+        "line": 144,
         "id": 14
        },
        {
         "title": "四元数插值",
         "depth": 1,
-        "line": 165,
+        "line": 148,
         "id": 15
        },
        {
         "title": "弹簧质点与积分",
-        "line": 177,
+        "line": 158,
         "id": 16
        },
        {
         "title": "弹簧质点模型",
         "depth": 1,
-        "line": 179,
+        "line": 160,
         "id": 17
        },
        {
         "title": "显式欧拉",
         "depth": 1,
-        "line": 187,
+        "line": 168,
         "id": 18
        },
        {
         "title": "半隐式欧拉",
         "depth": 1,
-        "line": 195,
+        "line": 176,
         "id": 19
        },
        {
         "title": "Verlet 积分",
         "depth": 1,
-        "line": 205,
+        "line": 186,
         "id": 20
        },
        {
         "title": "稳定性条件",
         "depth": 1,
-        "line": 222,
+        "line": 203,
         "id": 21
        },
        {
         "title": "碰撞检测",
-        "line": 234,
+        "line": 213,
         "id": 22
        },
        {
         "title": "宽相（broad phase）",
         "depth": 1,
-        "line": 236,
+        "line": 215,
         "id": 23
        },
        {
         "title": "窄相（narrow phase）",
         "depth": 1,
-        "line": 243,
+        "line": 222,
         "id": 24
        },
        {
         "title": "连续碰撞检测（CCD）",
         "depth": 1,
-        "line": 252,
+        "line": 231,
         "id": 25
        },
        {
         "title": "约束求解",
-        "line": 258,
+        "line": 235,
         "id": 26
        },
        {
         "title": "PBD（Position Based Dynamics）",
         "depth": 1,
-        "line": 260,
+        "line": 237,
         "id": 27
        },
        {
         "title": "XPBD",
         "depth": 1,
-        "line": 287,
+        "line": 264,
         "id": 28
        },
        {
         "title": "顺序脉冲（Sequential Impulses）",
         "depth": 1,
-        "line": 291,
+        "line": 268,
         "id": 29
        },
        {
         "title": "约束顺序",
         "depth": 1,
-        "line": 295,
+        "line": 272,
         "id": 30
        },
        {
         "title": "代码实现",
-        "line": 301,
+        "line": 276,
         "id": 31
        },
        {
         "title": "FK",
         "depth": 1,
-        "line": 303,
+        "line": 278,
         "id": 32
        },
        {
         "title": "CCD IK",
         "depth": 1,
-        "line": 318,
+        "line": 293,
         "id": 33
        },
        {
         "title": "Verlet 布料",
         "depth": 1,
-        "line": 337,
+        "line": 312,
         "id": 34
        },
        {
         "title": "常见误解",
-        "line": 359,
+        "line": 332,
         "id": 35
        },
        {
-        "title": "练习",
-        "line": 372,
+        "title": "固定步长与显示帧",
+        "line": 343,
         "id": 36
        }
       ],
@@ -9377,167 +9409,167 @@ const routes = [
       "items": [
        {
         "title": "向量与基础运算",
-        "line": 15,
+        "line": 2,
         "id": 0
        },
        {
         "title": "点积",
         "depth": 1,
-        "line": 17,
+        "line": 4,
         "id": 1
        },
        {
         "title": "叉积",
         "depth": 1,
-        "line": 28,
+        "line": 15,
         "id": 2
        },
        {
         "title": "浮点误差",
         "depth": 1,
-        "line": 42,
+        "line": 29,
         "id": 3
        },
        {
         "title": "包围盒 AABB/OBB",
-        "line": 58,
+        "line": 43,
         "id": 4
        },
        {
         "title": "AABB（轴对齐包围盒）",
         "depth": 1,
-        "line": 60,
+        "line": 45,
         "id": 5
        },
        {
         "title": "OBB（有向包围盒）",
         "depth": 1,
-        "line": 80,
+        "line": 65,
         "id": 6
        },
        {
         "title": "包围盒的选择",
         "depth": 1,
-        "line": 84,
+        "line": 69,
         "id": 7
        },
        {
         "title": "射线检测与点线面相交",
-        "line": 94,
+        "line": 77,
         "id": 8
        },
        {
         "title": "射线与 AABB：Slab 法",
         "depth": 1,
-        "line": 96,
+        "line": 79,
         "id": 9
        },
        {
         "title": "射线与三角形：Möller–Trumbore",
         "depth": 1,
-        "line": 131,
+        "line": 114,
         "id": 10
        },
        {
         "title": "射线与球",
         "depth": 1,
-        "line": 165,
+        "line": 148,
         "id": 11
        },
        {
         "title": "点、线、面相交",
         "depth": 1,
-        "line": 175,
+        "line": 158,
         "id": 12
        },
        {
         "title": "分离轴定理 SAT",
-        "line": 220,
+        "line": 201,
         "id": 13
        },
        {
         "title": "二维 OBB",
         "depth": 1,
-        "line": 224,
+        "line": 205,
         "id": 14
        },
        {
         "title": "三维",
         "depth": 1,
-        "line": 243,
+        "line": 224,
         "id": 15
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 247,
+        "line": 228,
         "id": 16
        },
        {
         "title": "三角剖分",
-        "line": 254,
+        "line": 233,
         "id": 17
        },
        {
         "title": "耳切法（Ear Clipping）",
         "depth": 1,
-        "line": 256,
+        "line": 235,
         "id": 18
        },
        {
         "title": "Delaunay 三角剖分",
         "depth": 1,
-        "line": 265,
+        "line": 244,
         "id": 19
        },
        {
         "title": "应用",
         "depth": 1,
-        "line": 273,
+        "line": 252,
         "id": 20
        },
        {
         "title": "BVH",
-        "line": 282,
+        "line": 259,
         "id": 21
        },
        {
         "title": "结构",
         "depth": 1,
-        "line": 284,
+        "line": 261,
         "id": 22
        },
        {
         "title": "构建",
         "depth": 1,
-        "line": 298,
+        "line": 275,
         "id": 23
        },
        {
         "title": "遍历",
         "depth": 1,
-        "line": 312,
+        "line": 289,
         "id": 24
        },
        {
         "title": "动态 BVH",
         "depth": 1,
-        "line": 333,
+        "line": 310,
         "id": 25
        },
        {
         "title": "代码实现（向量与求交）",
-        "line": 342,
+        "line": 317,
         "id": 26
        },
        {
         "title": "常见误解",
-        "line": 372,
+        "line": 345,
         "id": 27
        },
        {
-        "title": "练习",
-        "line": 385,
+        "title": "边界点的归属",
+        "line": 356,
         "id": 28
        }
       ],
@@ -9554,189 +9586,696 @@ const routes = [
       "items": [
        {
         "title": "资源管线的全貌",
-        "line": 15,
+        "line": 2,
         "id": 0
        },
        {
         "title": "Mesh 简化",
-        "line": 32,
+        "line": 17,
         "id": 1
        },
        {
         "title": "问题",
         "depth": 1,
-        "line": 34,
+        "line": 19,
         "id": 2
        },
        {
         "title": "边折叠（Edge Collapse）",
         "depth": 1,
-        "line": 38,
+        "line": 23,
         "id": 3
        },
        {
         "title": "QEM（二次误差度量）",
         "depth": 1,
-        "line": 51,
+        "line": 36,
         "id": 4
        },
        {
         "title": "其他简化方法",
         "depth": 1,
-        "line": 86,
+        "line": 71,
         "id": 5
        },
        {
         "title": "UV 展开",
-        "line": 97,
+        "line": 80,
         "id": 6
        },
        {
         "title": "问题",
         "depth": 1,
-        "line": 99,
+        "line": 82,
         "id": 7
        },
        {
         "title": "接缝与图集",
         "depth": 1,
-        "line": 103,
+        "line": 86,
         "id": 8
        },
        {
         "title": "常见算法",
         "depth": 1,
-        "line": 108,
+        "line": 91,
         "id": 9
        },
        {
         "title": "图集打包",
         "depth": 1,
-        "line": 117,
+        "line": 100,
         "id": 10
        },
        {
         "title": "纹理压缩",
-        "line": 126,
+        "line": 107,
         "id": 11
        },
        {
         "title": "为什么压缩",
         "depth": 1,
-        "line": 128,
+        "line": 109,
         "id": 12
        },
        {
         "title": "块压缩（Block Compression）",
         "depth": 1,
-        "line": 132,
+        "line": 113,
         "id": 13
        },
        {
         "title": "压缩的代价",
         "depth": 1,
-        "line": 146,
+        "line": 127,
         "id": 14
        },
        {
         "title": "其他压缩",
         "depth": 1,
-        "line": 152,
+        "line": 133,
         "id": 15
        },
        {
         "title": "LOD",
-        "line": 160,
+        "line": 139,
         "id": 16
        },
        {
         "title": "概念",
         "depth": 1,
-        "line": 162,
+        "line": 141,
         "id": 17
        },
        {
         "title": "切换依据",
         "depth": 1,
-        "line": 173,
+        "line": 152,
         "id": 18
        },
        {
         "title": "连续 LOD",
         "depth": 1,
-        "line": 184,
+        "line": 163,
         "id": 19
        },
        {
         "title": "LOD 与合批",
         "depth": 1,
-        "line": 190,
+        "line": 169,
         "id": 20
        },
        {
         "title": "序列化与资源管理",
-        "line": 199,
+        "line": 176,
         "id": 21
        },
        {
         "title": "序列化格式",
         "depth": 1,
-        "line": 201,
+        "line": 178,
         "id": 22
        },
        {
         "title": "句柄与引用",
         "depth": 1,
-        "line": 227,
+        "line": 204,
         "id": 23
        },
        {
         "title": "流式加载",
         "depth": 1,
-        "line": 241,
+        "line": 218,
         "id": 24
        },
        {
         "title": "资源依赖与去重",
         "depth": 1,
-        "line": 249,
+        "line": 226,
         "id": 25
        },
        {
         "title": "代码实现",
-        "line": 257,
+        "line": 232,
         "id": 26
        },
        {
         "title": "QEM 代价（简化）",
         "depth": 1,
-        "line": 259,
+        "line": 234,
         "id": 27
        },
        {
         "title": "LOD 选择",
         "depth": 1,
-        "line": 286,
+        "line": 261,
         "id": 28
        },
        {
         "title": "纹理块解码（BC1 概念）",
         "depth": 1,
-        "line": 296,
+        "line": 271,
         "id": 29
        },
        {
         "title": "常见误解",
-        "line": 310,
+        "line": 283,
         "id": 30
        },
        {
-        "title": "练习",
-        "line": 323,
+        "title": "增量构建的缓存键",
+        "line": 294,
         "id": 31
        }
       ],
       "summary": "把源文件、转换参数和产物组织成依赖图，变更才能只触发必要的重建。运行时还要明确资源由谁持有、何时释放。"
+     },
+     {
+      "id": "algo/21.Engine/05.八叉树",
+      "title": "八叉树",
+      "summary": "递归平分立方体，用三个方向的比较结果确定子结点。点和有体积对象的归属规则决定查询如何剪枝。",
+      "goal": "写出八个子区的编号规则，证明跨分割面的包围盒在父结点保留时不会漏检。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/21.Engine/05.八叉树.md",
+      "items": [
+       {
+        "title": "空间划分",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "边界约定",
+        "line": 14,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "编号与路径",
+        "line": 20,
+        "id": 2
+       },
+       {
+        "title": "从三次比较得到编号",
+        "line": 22,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "路径与 Morton 编码",
+        "line": 43,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "插入与分裂",
+        "line": 57,
+        "id": 5
+       },
+       {
+        "title": "点数据",
+        "line": 59,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "有体积的对象",
+        "line": 71,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "查询与剪枝",
+        "line": 83,
+        "id": 8
+       },
+       {
+        "title": "范围查询",
+        "line": 85,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "半径查询与最近邻",
+        "line": 99,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "动态维护",
+        "line": 109,
+        "id": 11
+       },
+       {
+        "title": "代码实现",
+        "line": 117,
+        "id": 12
+       },
+       {
+        "title": "复杂度与常见误解",
+        "line": 178,
+        "id": 13
+       }
+      ]
+     },
+     {
+      "id": "algo/21.Engine/06.BVH",
+      "title": "BVH",
+      "summary": "包围体层次结构按图元集合组织树，用包围盒给出整棵子树的排除条件和最近命中的距离下界。",
+      "goal": "比较中位数与表面积启发式划分，追踪最近命中遍历，并判断何时需要重建。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/21.Engine/06.BVH.md",
+      "items": [
+       {
+        "title": "BVH 的性质",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "合并包围盒",
+        "line": 16,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "自顶向下构建",
+        "line": 26,
+        "id": 2
+       },
+       {
+        "title": "质心中位数",
+        "line": 28,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "分裂失败",
+        "line": 37,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "数组布局",
+        "line": 41,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "表面积启发式",
+        "line": 45,
+        "id": 6
+       },
+       {
+        "title": "两种划分的代价",
+        "line": 58,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "分桶 SAH",
+        "line": 69,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "查询与遍历",
+        "line": 75,
+        "id": 9
+       },
+       {
+        "title": "射线与盒的区间",
+        "line": 77,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "任意命中与最近命中",
+        "line": 81,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "动态更新",
+        "line": 104,
+        "id": 12
+       },
+       {
+        "title": "代码实现",
+        "line": 112,
+        "id": 13
+       },
+       {
+        "title": "复杂度与常见误解",
+        "line": 195,
+        "id": 14
+       }
+      ]
+     },
+     {
+      "id": "algo/21.Engine/07.空间哈希",
+      "title": "空间哈希",
+      "summary": "把连续坐标映射为整数格，再用哈希表保存非空格。网格覆盖规则决定候选集的完整性和重复次数。",
+      "goal": "处理负坐标和恰落格线的边界，推导多格插入时只需报告一次的判定条件。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/21.Engine/07.空间哈希.md",
+      "items": [
+       {
+        "title": "网格与哈希",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "世界坐标到格坐标",
+        "line": 6,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "空间重合和哈希冲突",
+        "line": 25,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "覆盖规则",
+        "line": 31,
+        "id": 3
+       },
+       {
+        "title": "点和定半径邻域",
+        "line": 33,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "包围盒覆盖的全部格子",
+        "line": 39,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "候选去重",
+        "line": 52,
+        "id": 6
+       },
+       {
+        "title": "编号规范化",
+        "line": 54,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "只在第一个公共格输出",
+        "line": 58,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "构建与更新",
+        "line": 81,
+        "id": 9
+       },
+       {
+        "title": "代码实现",
+        "line": 89,
+        "id": 10
+       },
+       {
+        "title": "代价与参数",
+        "line": 160,
+        "id": 11
+       }
+      ]
+     },
+     {
+      "id": "algo/21.Engine/08.对象池",
+      "title": "对象池",
+      "summary": "固定槽位与空闲链表提供常数时间的分配和归还，代数句柄区分同一槽位的不同对象。",
+      "goal": "追踪槽位分配、构造失败、归还与再次利用，验证旧句柄和重复归还都会被拒绝。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/21.Engine/08.对象池.md",
+      "items": [
+       {
+        "title": "存储与对象",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "两种复用方式",
+        "line": 14,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "空闲链表",
+        "line": 23,
+        "id": 2
+       },
+       {
+        "title": "必须保持的不变量",
+        "line": 36,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "分配和释放的次序",
+        "line": 45,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "句柄校验",
+        "line": 51,
+        "id": 5
+       },
+       {
+        "title": "遍历与布局",
+        "line": 66,
+        "id": 6
+       },
+       {
+        "title": "固定槽与稠密数组",
+        "line": 68,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "槽位的实际开销",
+        "line": 83,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "代码实现",
+        "line": 87,
+        "id": 9
+       },
+       {
+        "title": "容量和并发",
+        "line": 172,
+        "id": 10
+       },
+       {
+        "title": "时间复杂度",
+        "line": 174,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "满池策略",
+        "line": 178,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "并发访问",
+        "line": 189,
+        "id": 13,
+        "depth": 1
+       }
+      ]
+     },
+     {
+      "id": "algo/21.Engine/09.资源缓存",
+      "title": "资源缓存",
+      "summary": "用哈希表定位资源、双向链表维护最近访问顺序，用字节预算决定淘汰量。区分驻留、使用和实际释放。",
+      "goal": "手算一次需要连续淘汰多个条目的访问，判断并发加载时哪一个结果仍可发布。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/21.Engine/09.资源缓存.md",
+      "items": [
+       {
+        "title": "键与缓存条目",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "条目与资源分离",
+        "line": 18,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "LRU",
+        "line": 31,
+        "id": 2
+       },
+       {
+        "title": "哈希表与双向链表",
+        "line": 35,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "顺序扫描的影响",
+        "line": 55,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "预算与淘汰",
+        "line": 59,
+        "id": 5
+       },
+       {
+        "title": "按数量和按字节",
+        "line": 61,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "一次完整访问",
+        "line": 71,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "不允许淘汰的条目",
+        "line": 86,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "异步加载",
+        "line": 90,
+        "id": 9
+       },
+       {
+        "title": "合并相同请求",
+        "line": 100,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "旧请求晚到",
+        "line": 109,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "代码实现",
+        "line": 119,
+        "id": 12
+       },
+       {
+        "title": "生命周期与度量",
+        "line": 200,
+        "id": 13
+       }
+      ]
+     },
+     {
+      "id": "algo/21.Engine/10.任务队列",
+      "title": "任务队列",
+      "summary": "队列负责保存已就绪任务。容量、等待谓词、依赖计数与关闭协议共同决定任务何时入队、出队和完成。",
+      "goal": "实现可关闭的有界多生产者多消费者队列，验证拒绝新任务、排空旧任务和唤醒等待者的语义。",
+      "path": "Documents/Structured Notes/02.计算机基础/数据结构与算法/21.Engine/10.任务队列.md",
+      "items": [
+       {
+        "title": "任务和队列",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "组织形式",
+        "line": 19,
+        "id": 1
+       },
+       {
+        "title": "环形队列",
+        "line": 21,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "按调度目标选结构",
+        "line": 39,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "并发控制",
+        "line": 50,
+        "id": 4
+       },
+       {
+        "title": "等待的谓词",
+        "line": 54,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "背压",
+        "line": 67,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "关闭与完成",
+        "line": 71,
+        "id": 7
+       },
+       {
+        "title": "代码实现",
+        "line": 84,
+        "id": 8
+       },
+       {
+        "title": "依赖与调度",
+        "line": 180,
+        "id": 9
+       },
+       {
+        "title": "从依赖计数得到就绪任务",
+        "line": 182,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "工作窃取",
+        "line": 200,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "复杂度与常见误解",
+        "line": 204,
+        "id": 12
+       }
+      ]
      }
     ]
    }
@@ -9765,102 +10304,102 @@ const routes = [
       "items": [
        {
         "title": "什么是动态规划",
-        "line": 14,
+        "line": 2,
         "id": 0
        },
        {
         "title": "三个基本要素",
-        "line": 31,
+        "line": 17,
         "id": 1
        },
        {
         "title": "最优子结构",
         "depth": 1,
-        "line": 33,
+        "line": 19,
         "id": 2
        },
        {
         "title": "无后效性",
         "depth": 1,
-        "line": 41,
+        "line": 27,
         "id": 3
        },
        {
         "title": "重叠子问题",
         "depth": 1,
-        "line": 49,
+        "line": 35,
         "id": 4
        },
        {
         "title": "状态与转移",
-        "line": 57,
+        "line": 41,
         "id": 5
        },
        {
         "title": "状态的定义",
         "depth": 1,
-        "line": 59,
+        "line": 43,
         "id": 6
        },
        {
         "title": "转移方程",
         "depth": 1,
-        "line": 73,
+        "line": 57,
         "id": 7
        },
        {
         "title": "边界与初始化",
         "depth": 1,
-        "line": 86,
+        "line": 70,
         "id": 8
        },
        {
         "title": "两种实现",
-        "line": 97,
+        "line": 79,
         "id": 9
        },
        {
         "title": "递推（填表）",
         "depth": 1,
-        "line": 99,
+        "line": 81,
         "id": 10
        },
        {
         "title": "记忆化搜索",
         "depth": 1,
-        "line": 113,
+        "line": 95,
         "id": 11
        },
        {
         "title": "空间优化",
-        "line": 133,
+        "line": 113,
         "id": 12
        },
        {
         "title": "滚动数组",
         "depth": 1,
-        "line": 135,
+        "line": 115,
         "id": 13
        },
        {
         "title": "一维化（背包）",
         "depth": 1,
-        "line": 149,
+        "line": 129,
         "id": 14
        },
        {
         "title": "复杂度分析",
-        "line": 159,
+        "line": 137,
         "id": 15
        },
        {
         "title": "常见误解",
-        "line": 179,
+        "line": 155,
         "id": 16
        },
        {
-        "title": "练习",
-        "line": 190,
+        "title": "状态充分性",
+        "line": 164,
         "id": 17
        }
       ],
@@ -9874,103 +10413,103 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "二维状态",
-        "line": 25,
+        "line": 12,
         "id": 1
        },
        {
         "title": "状态定义",
         "depth": 1,
-        "line": 27,
+        "line": 14,
         "id": 2
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 35,
+        "line": 22,
         "id": 3
        },
        {
         "title": "边界",
         "depth": 1,
-        "line": 58,
+        "line": 45,
         "id": 4
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 66,
+        "line": 53,
         "id": 5
        },
        {
         "title": "一维优化",
-        "line": 72,
+        "line": 57,
         "id": 6
        },
        {
         "title": "观察依赖",
         "depth": 1,
-        "line": 74,
+        "line": 59,
         "id": 7
        },
        {
         "title": "为什么容量必须逆序",
         "depth": 1,
-        "line": 82,
+        "line": 67,
         "id": 8
        },
        {
         "title": "代码",
         "depth": 1,
-        "line": 101,
+        "line": 86,
         "id": 9
        },
        {
         "title": "边界与变体",
-        "line": 129,
+        "line": 112,
         "id": 10
        },
        {
         "title": "恰好装满",
         "depth": 1,
-        "line": 131,
+        "line": 114,
         "id": 11
        },
        {
         "title": "求方案数",
         "depth": 1,
-        "line": 141,
+        "line": 124,
         "id": 12
        },
        {
         "title": "求具体方案",
         "depth": 1,
-        "line": 154,
+        "line": 137,
         "id": 13
        },
        {
         "title": "二维费用的背包",
         "depth": 1,
-        "line": 162,
+        "line": 145,
         "id": 14
        },
        {
         "title": "代码实现（二维版，便于理解）",
-        "line": 168,
+        "line": 149,
         "id": 15
        },
        {
         "title": "常见误解",
-        "line": 188,
+        "line": 167,
         "id": 16
        },
        {
-        "title": "练习",
-        "line": 199,
+        "title": "恰好装满与允许剩余",
+        "line": 176,
         "id": 17
        }
       ],
@@ -9987,73 +10526,73 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "与 01 背包的区别",
-        "line": 25,
+        "line": 12,
         "id": 1
        },
        {
         "title": "二维转移",
         "depth": 1,
-        "line": 27,
+        "line": 14,
         "id": 2
        },
        {
         "title": "一维化",
         "depth": 1,
-        "line": 42,
+        "line": 29,
         "id": 3
        },
        {
         "title": "为什么正序是对的",
-        "line": 54,
+        "line": 39,
         "id": 4
        },
        {
         "title": "代码实现",
-        "line": 77,
+        "line": 60,
         "id": 5
        },
        {
         "title": "二维写法（便于理解）",
         "depth": 1,
-        "line": 103,
+        "line": 86,
         "id": 6
        },
        {
         "title": "变体与优化",
-        "line": 117,
+        "line": 98,
         "id": 7
        },
        {
         "title": "求方案数（组合）",
         "depth": 1,
-        "line": 119,
+        "line": 100,
         "id": 8
        },
        {
         "title": "最少物品数",
         "depth": 1,
-        "line": 132,
+        "line": 113,
         "id": 9
        },
        {
         "title": "单调队列优化",
         "depth": 1,
-        "line": 142,
+        "line": 123,
         "id": 10
        },
        {
         "title": "常见误解",
-        "line": 154,
+        "line": 133,
         "id": 11
        },
        {
-        "title": "练习",
-        "line": 165,
+        "title": "零体积物品",
+        "line": 142,
         "id": 12
        }
       ],
@@ -10070,67 +10609,67 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "朴素做法",
-        "line": 27,
+        "line": 14,
         "id": 1
        },
        {
         "title": "二进制拆分",
-        "line": 39,
+        "line": 24,
         "id": 2
        },
        {
         "title": "思想",
         "depth": 1,
-        "line": 41,
+        "line": 26,
         "id": 3
        },
        {
         "title": "为什么正确",
         "depth": 1,
-        "line": 67,
+        "line": 52,
         "id": 4
        },
        {
         "title": "代码",
         "depth": 1,
-        "line": 77,
+        "line": 62,
         "id": 5
        },
        {
         "title": "单调队列优化",
-        "line": 120,
+        "line": 103,
         "id": 6
        },
        {
         "title": "按余数分组",
         "depth": 1,
-        "line": 124,
+        "line": 107,
         "id": 7
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 146,
+        "line": 129,
         "id": 8
        },
        {
         "title": "代码实现（单调队列版，了解即可）",
-        "line": 154,
+        "line": 135,
         "id": 9
        },
        {
         "title": "常见误解",
-        "line": 183,
+        "line": 162,
         "id": 10
        },
        {
-        "title": "练习",
-        "line": 194,
+        "title": "二进制拆分与计数",
+        "line": 171,
         "id": 11
        }
       ],
@@ -10144,55 +10683,55 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "状态与转移",
-        "line": 25,
+        "line": 12,
         "id": 1
        },
        {
         "title": "循环顺序",
-        "line": 41,
+        "line": 26,
         "id": 2
        },
        {
         "title": "代码实现",
-        "line": 71,
+        "line": 54,
         "id": 3
        },
        {
         "title": "变体",
-        "line": 112,
+        "line": 93,
         "id": 4
        },
        {
         "title": "每组至少选一个",
         "depth": 1,
-        "line": 114,
+        "line": 95,
         "id": 5
        },
        {
         "title": "依赖背包（主件 + 附件）",
         "depth": 1,
-        "line": 120,
+        "line": 101,
         "id": 6
        },
        {
         "title": "分组背包与多重背包",
         "depth": 1,
-        "line": 124,
+        "line": 105,
         "id": 7
        },
        {
         "title": "常见误解",
-        "line": 130,
+        "line": 109,
         "id": 8
        },
        {
-        "title": "练习",
-        "line": 141,
+        "title": "每组至多选一件",
+        "line": 118,
         "id": 9
        }
       ],
@@ -10206,85 +10745,85 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "状态设计",
-        "line": 25,
+        "line": 12,
         "id": 1
        },
        {
         "title": "Kadane 算法",
-        "line": 41,
+        "line": 26,
         "id": 2
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 43,
+        "line": 28,
         "id": 3
        },
        {
         "title": "正确性",
         "depth": 1,
-        "line": 52,
+        "line": 37,
         "id": 4
        },
        {
         "title": "滚动优化",
         "depth": 1,
-        "line": 56,
+        "line": 41,
         "id": 5
        },
        {
         "title": "分治做法",
         "depth": 1,
-        "line": 70,
+        "line": 55,
         "id": 6
        },
        {
         "title": "变体",
-        "line": 76,
+        "line": 59,
         "id": 7
        },
        {
         "title": "环状最大子数组和",
         "depth": 1,
-        "line": 78,
+        "line": 61,
         "id": 8
        },
        {
         "title": "最大子矩阵",
         "depth": 1,
-        "line": 90,
+        "line": 73,
         "id": 9
        },
        {
         "title": "允许空段",
         "depth": 1,
-        "line": 112,
+        "line": 95,
         "id": 10
        },
        {
         "title": "长度限制",
         "depth": 1,
-        "line": 116,
+        "line": 99,
         "id": 11
        },
        {
         "title": "代码实现",
-        "line": 122,
+        "line": 103,
         "id": 12
        },
        {
         "title": "常见误解",
-        "line": 154,
+        "line": 133,
         "id": 13
        },
        {
-        "title": "练习",
-        "line": 165,
+        "title": "全负数组与区间恢复",
+        "line": 142,
         "id": 14
        }
       ],
@@ -10298,97 +10837,97 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "$O(n^2)$ DP",
-        "line": 25,
+        "line": 12,
         "id": 1
        },
        {
         "title": "状态",
         "depth": 1,
-        "line": 27,
+        "line": 14,
         "id": 2
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 33,
+        "line": 20,
         "id": 3
        },
        {
         "title": "答案与复杂度",
         "depth": 1,
-        "line": 43,
+        "line": 30,
         "id": 4
        },
        {
         "title": "$O(n\\log n)$ 贪心 + 二分",
-        "line": 60,
+        "line": 45,
         "id": 5
        },
        {
         "title": "核心观察",
         "depth": 1,
-        "line": 62,
+        "line": 47,
         "id": 6
        },
        {
         "title": "处理每个元素",
         "depth": 1,
-        "line": 74,
+        "line": 59,
         "id": 7
        },
        {
         "title": "为什么正确",
         "depth": 1,
-        "line": 92,
+        "line": 77,
         "id": 8
        },
        {
         "title": "严格与非严格",
-        "line": 100,
+        "line": 83,
         "id": 9
        },
        {
         "title": "方案与变体",
-        "line": 115,
+        "line": 96,
         "id": 10
        },
        {
         "title": "还原 LIS",
         "depth": 1,
-        "line": 117,
+        "line": 98,
         "id": 11
        },
        {
         "title": "Dilworth 定理",
         "depth": 1,
-        "line": 136,
+        "line": 117,
         "id": 12
        },
        {
         "title": "LCS 转 LIS",
         "depth": 1,
-        "line": 144,
+        "line": 125,
         "id": 13
        },
        {
         "title": "二维偏序",
         "depth": 1,
-        "line": 148,
+        "line": 129,
         "id": 14
        },
        {
         "title": "常见误解",
-        "line": 154,
+        "line": 133,
         "id": 15
        },
        {
-        "title": "练习",
-        "line": 165,
+        "title": "严格与非严格的替换位置",
+        "line": 142,
         "id": 16
        }
       ],
@@ -10402,85 +10941,85 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "二维状态",
-        "line": 23,
+        "line": 10,
         "id": 1
        },
        {
         "title": "转移与正确性",
-        "line": 39,
+        "line": 24,
         "id": 2
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 41,
+        "line": 26,
         "id": 3
        },
        {
         "title": "为什么",
         "depth": 1,
-        "line": 53,
+        "line": 38,
         "id": 4
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 58,
+        "line": 43,
         "id": 5
        },
        {
         "title": "方案还原",
-        "line": 64,
+        "line": 47,
         "id": 6
        },
        {
         "title": "空间优化",
-        "line": 94,
+        "line": 75,
         "id": 7
        },
        {
         "title": "滚动数组",
         "depth": 1,
-        "line": 96,
+        "line": 77,
         "id": 8
        },
        {
         "title": "更省空间的写法",
         "depth": 1,
-        "line": 131,
+        "line": 112,
         "id": 9
        },
        {
         "title": "变体与常见误解",
-        "line": 137,
+        "line": 116,
         "id": 10
        },
        {
         "title": "两个排列的 LCS",
         "depth": 1,
-        "line": 139,
+        "line": 118,
         "id": 11
        },
        {
         "title": "编辑距离",
         "depth": 1,
-        "line": 148,
+        "line": 127,
         "id": 12
        },
        {
         "title": "常见误解",
         "depth": 1,
-        "line": 158,
+        "line": 137,
         "id": 13
        },
        {
-        "title": "练习",
-        "line": 169,
+        "title": "滚动数组里的左上角",
+        "line": 146,
         "id": 14
        }
       ],
@@ -10497,67 +11036,67 @@ const routes = [
       "items": [
        {
         "title": "问题特征",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "状态与转移",
-        "line": 35,
+        "line": 22,
         "id": 1
        },
        {
         "title": "石子合并",
         "depth": 1,
-        "line": 37,
+        "line": 24,
         "id": 2
        },
        {
         "title": "为什么需要区间和",
         "depth": 1,
-        "line": 57,
+        "line": 44,
         "id": 3
        },
        {
         "title": "复杂度",
         "depth": 1,
-        "line": 61,
+        "line": 48,
         "id": 4
        },
        {
         "title": "遍历顺序",
-        "line": 67,
+        "line": 52,
         "id": 5
        },
        {
         "title": "环形区间",
-        "line": 88,
+        "line": 71,
         "id": 6
        },
        {
         "title": "代码实现（石子合并）",
-        "line": 118,
+        "line": 99,
         "id": 7
        },
        {
         "title": "最大值版本",
         "depth": 1,
-        "line": 157,
+        "line": 138,
         "id": 8
        },
        {
         "title": "四边形不等式优化",
         "depth": 1,
-        "line": 161,
+        "line": 142,
         "id": 9
        },
        {
         "title": "常见误解",
-        "line": 173,
+        "line": 152,
         "id": 10
        },
        {
-        "title": "练习",
-        "line": 185,
+        "title": "合并边界与空区间",
+        "line": 162,
         "id": 11
        }
       ],
@@ -10571,103 +11110,103 @@ const routes = [
       "items": [
        {
         "title": "问题定义",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "最少硬币数",
-        "line": 24,
+        "line": 11,
         "id": 1
        },
        {
         "title": "状态",
         "depth": 1,
-        "line": 26,
+        "line": 13,
         "id": 2
        },
        {
         "title": "转移",
         "depth": 1,
-        "line": 32,
+        "line": 19,
         "id": 3
        },
        {
         "title": "初始化",
         "depth": 1,
-        "line": 42,
+        "line": 29,
         "id": 4
        },
        {
         "title": "为什么贪心可能失效",
         "depth": 1,
-        "line": 65,
+        "line": 52,
         "id": 5
        },
        {
         "title": "方案数：组合与排列",
-        "line": 77,
+        "line": 62,
         "id": 6
        },
        {
         "title": "组合数（顺序无关）",
         "depth": 1,
-        "line": 79,
+        "line": 64,
         "id": 7
        },
        {
         "title": "排列数（顺序有关）",
         "depth": 1,
-        "line": 92,
+        "line": 77,
         "id": 8
        },
        {
         "title": "对照表",
         "depth": 1,
-        "line": 106,
+        "line": 91,
         "id": 9
        },
        {
         "title": "无法凑出与边界",
-        "line": 118,
+        "line": 101,
         "id": 10
        },
        {
         "title": "最少硬币数的无解",
         "depth": 1,
-        "line": 120,
+        "line": 103,
         "id": 11
        },
        {
         "title": "方案数的无解",
         "depth": 1,
-        "line": 126,
+        "line": 109,
         "id": 12
        },
        {
         "title": "面额含 0",
         "depth": 1,
-        "line": 130,
+        "line": 113,
         "id": 13
        },
        {
         "title": "金额为 0",
         "depth": 1,
-        "line": 134,
+        "line": 117,
         "id": 14
        },
        {
         "title": "代码实现（三种问法）",
-        "line": 140,
+        "line": 121,
         "id": 15
        },
        {
         "title": "常见误解",
-        "line": 189,
+        "line": 168,
         "id": 16
        },
        {
-        "title": "练习",
-        "line": 200,
+        "title": "组合与排列",
+        "line": 177,
         "id": 17
        }
       ],
@@ -10681,79 +11220,79 @@ const routes = [
       "items": [
        {
         "title": "问题特征",
-        "line": 13,
+        "line": 2,
         "id": 0
        },
        {
         "title": "状态与转移",
-        "line": 27,
+        "line": 14,
         "id": 1
        },
        {
         "title": "固定根，统计子树",
         "depth": 1,
-        "line": 29,
+        "line": 16,
         "id": 2
        },
        {
         "title": "从父结点换到子结点",
         "depth": 1,
-        "line": 50,
+        "line": 37,
         "id": 3
        },
        {
         "title": "遍历顺序与手算",
-        "line": 70,
+        "line": 55,
         "id": 4
        },
        {
         "title": "两趟转移",
         "depth": 1,
-        "line": 72,
+        "line": 57,
         "id": 5
        },
        {
         "title": "手算示例",
         "depth": 1,
-        "line": 81,
+        "line": 66,
         "id": 6
        },
        {
         "title": "代码实现（树上距离和）",
-        "line": 108,
+        "line": 91,
         "id": 7
        },
        {
         "title": "常见变体",
-        "line": 171,
+        "line": 152,
         "id": 8
        },
        {
         "title": "带点权或边权的距离和",
         "depth": 1,
-        "line": 173,
+        "line": 154,
         "id": 9
        },
        {
         "title": "到最远结点的距离",
         "depth": 1,
-        "line": 187,
+        "line": 168,
         "id": 10
        },
        {
         "title": "前后缀合并",
         "depth": 1,
-        "line": 195,
+        "line": 176,
         "id": 11
        },
        {
         "title": "常见误解",
-        "line": 205,
+        "line": 184,
         "id": 12
        },
        {
-        "title": "练习",
-        "line": 215,
+        "title": "带权边的换根增量",
+        "line": 192,
         "id": 13
        }
       ],
@@ -11028,384 +11567,384 @@ const routes = [
      {
       "id": "sys/计算机系统基础/0.环境与工具",
       "title": "环境与工具",
-      "goal": "独立完成 Linux 下编译、运行、调试与版本回退练习，能从日志定位构建失败原因。",
+      "goal": "串联编译、链接与调试流程，根据构建日志定位失败阶段。",
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/00.环境与工具.md",
       "items": [
        {
-        "title": "课程环境与 shell",
-        "line": 8,
+        "title": "Linux 与 shell",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "操作系统与 Linux 的定位",
+        "title": "系统接口的分工",
         "depth": 1,
-        "line": 10,
+        "line": 4,
         "id": 1
        },
        {
         "title": "工作目录与路径",
         "depth": 1,
-        "line": 29,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "文件与目录操作命令",
+        "title": "按任务选择命令",
         "depth": 1,
-        "line": 44,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "用户、用户组与权限",
+        "title": "权限与目录语义",
         "depth": 1,
-        "line": 107,
+        "line": 17,
         "id": 4
        },
        {
-        "title": "文件链接：硬链接与软链接",
+        "title": "硬链接与符号链接",
         "depth": 1,
-        "line": 183,
+        "line": 23,
         "id": 5
        },
        {
-        "title": "打包、压缩与文件查看",
+        "title": "归档与压缩",
         "depth": 1,
-        "line": 210,
+        "line": 25,
         "id": 6
        },
        {
-        "title": "输出重定向、管道与环境变量",
+        "title": "重定向、管道与环境",
         "depth": 1,
-        "line": 268,
+        "line": 27,
         "id": 7
        },
        {
-        "title": "使用终端的注意事项",
+        "title": "引号、作业与退出码",
         "depth": 1,
-        "line": 309,
+        "line": 41,
         "id": 8
        },
        {
-        "title": "帮助系统：man 与 info",
+        "title": "man 的章节",
         "depth": 1,
-        "line": 315,
+        "line": 45,
         "id": 9
        },
        {
-        "title": "文本编辑器 vi/vim",
-        "line": 328,
+        "title": "Vim",
+        "line": 47,
         "id": 10
        },
        {
-        "title": "vi/vim 是什么",
+        "title": "编辑缓冲与文件",
         "depth": 1,
-        "line": 330,
+        "line": 49,
         "id": 11
        },
        {
-        "title": "五种工作模式与切换",
+        "title": "模式转换",
         "depth": 1,
-        "line": 347,
+        "line": 51,
         "id": 12
        },
        {
-        "title": "普通模式下的操作",
+        "title": "普通模式下的动作组合",
         "depth": 1,
-        "line": 382,
+        "line": 58,
         "id": 13
        },
        {
-        "title": "插入模式下的操作",
+        "title": "插入位置",
         "depth": 1,
-        "line": 397,
+        "line": 60,
         "id": 14
        },
        {
-        "title": "查找模式下的操作",
+        "title": "搜索与确认替换",
         "depth": 1,
-        "line": 404,
+        "line": 62,
         "id": 15
        },
        {
-        "title": "命令模式下的操作",
+        "title": "写回与退出",
         "depth": 1,
-        "line": 410,
+        "line": 64,
         "id": 16
        },
        {
-        "title": "可视模式下的操作",
+        "title": "可视选择",
         "depth": 1,
-        "line": 424,
+        "line": 66,
         "id": 17
        },
        {
-        "title": "一次完整的编辑流程",
+        "title": "一次局部修改",
         "depth": 1,
-        "line": 431,
+        "line": 68,
         "id": 18
        },
        {
         "title": "编译工具链",
-        "line": 456,
+        "line": 70,
         "id": 19
        },
        {
-        "title": "GNU 工具链的组成",
+        "title": "编译器驱动的职责",
         "depth": 1,
-        "line": 458,
+        "line": 72,
         "id": 20
        },
        {
-        "title": "编译一个单源文件程序",
+        "title": "四个阶段",
         "depth": 1,
-        "line": 481,
-        "id": 21
-       },
-       {
-        "title": "多源文件程序与增量编译",
-        "depth": 1,
-        "line": 516,
-        "id": 22
-       },
-       {
-        "title": "引用自定义头文件：-I",
-        "depth": 1,
-        "line": 578,
-        "id": 23
-       },
-       {
-        "title": "链接第三方库：-l 与 -L",
-        "depth": 1,
-        "line": 610,
-        "id": 24
-       },
-       {
-        "title": "编译的四个阶段",
-        "depth": 1,
-        "line": 642,
+        "line": 74,
         "id": 25
        },
        {
-        "title": "gcc 常用选项",
+        "title": "单源文件",
         "depth": 1,
-        "line": 667,
+        "line": 81,
+        "id": 21
+       },
+       {
+        "title": "分离编译",
+        "depth": 1,
+        "line": 83,
+        "id": 22
+       },
+       {
+        "title": "头文件搜索路径",
+        "depth": 1,
+        "line": 117,
+        "id": 23
+       },
+       {
+        "title": "库搜索路径",
+        "depth": 1,
+        "line": 119,
+        "id": 24
+       },
+       {
+        "title": "编译选项",
+        "depth": 1,
+        "line": 121,
         "id": 26
        },
        {
-        "title": "查看目标文件与可执行文件",
+        "title": "查看构建结果",
         "depth": 1,
-        "line": 693,
+        "line": 123,
         "id": 27
        },
        {
         "title": "Makefile 与自动化构建",
-        "line": 710,
+        "line": 125,
         "id": 28
        },
        {
-        "title": "为什么需要构建系统",
+        "title": "构建图",
         "depth": 1,
-        "line": 712,
+        "line": 127,
         "id": 29
        },
        {
-        "title": "GNU Make 的使用步骤",
+        "title": "构建入口",
         "depth": 1,
-        "line": 751,
+        "line": 129,
         "id": 30
        },
        {
-        "title": "规则的三要素",
+        "title": "目标、依赖与配方",
         "depth": 1,
-        "line": 781,
+        "line": 131,
         "id": 31
        },
        {
-        "title": "Makefile 变量",
+        "title": "多文件构建与头文件依赖",
         "depth": 1,
-        "line": 796,
+        "line": 133,
+        "id": 37
+       },
+       {
+        "title": "变量与选项",
+        "depth": 1,
+        "line": 155,
         "id": 32
        },
        {
         "title": "模式规则与自动变量",
         "depth": 1,
-        "line": 811,
+        "line": 156,
         "id": 33
        },
        {
-        "title": "链接规则与清理规则",
+        "title": "链接与清理",
         "depth": 1,
-        "line": 829,
+        "line": 157,
         "id": 34
        },
        {
-        "title": "make 的行为与增量构建",
+        "title": "文件时间与增量构建",
         "depth": 1,
-        "line": 844,
+        "line": 158,
         "id": 35
        },
        {
-        "title": "两个经典陷阱与伪目标",
+        "title": "增量构建的边界",
         "depth": 1,
-        "line": 864,
+        "line": 159,
         "id": 36
        },
        {
-        "title": "从课件九个递进示例看 Makefile 的演进",
-        "depth": 1,
-        "line": 889,
-        "id": 37
-       },
-       {
-        "title": "编译时增加调试信息",
-        "depth": 1,
-        "line": 923,
-        "id": 38
-       },
-       {
-        "title": "调试：GDB",
-        "line": 948,
+        "title": "GDB 调试",
+        "line": 161,
         "id": 39
        },
        {
-        "title": "启动 GDB",
+        "title": "调试构建",
         "depth": 1,
-        "line": 950,
+        "line": 163,
+        "id": 38
+       },
+       {
+        "title": "启动与参数",
+        "depth": 1,
+        "line": 165,
         "id": 40
        },
        {
-        "title": "一次完整的调试会话",
+        "title": "从参数追踪到调用者",
         "depth": 1,
-        "line": 981,
+        "line": 167,
         "id": 41
        },
        {
-        "title": "GDB 常用命令",
+        "title": "执行控制",
         "depth": 1,
-        "line": 1037,
+        "line": 180,
         "id": 42
        },
        {
-        "title": "查看内存与调用栈",
+        "title": "内存与调用栈",
         "depth": 1,
-        "line": 1063,
+        "line": 188,
         "id": 43
        },
        {
-        "title": "core dump：事后调试崩溃现场",
+        "title": "事后调试",
         "depth": 1,
-        "line": 1087,
+        "line": 190,
         "id": 44
        },
        {
-        "title": "调试器的工作原理",
+        "title": "断点机制",
         "depth": 1,
-        "line": 1096,
+        "line": 192,
         "id": 45
        },
        {
         "title": "远程开发与版本控制",
-        "line": 1125,
+        "line": 194,
         "id": 46
        },
        {
-        "title": "通过 SSH 协议远程访问 Linux",
+        "title": "SSH 与工作目录",
         "depth": 1,
-        "line": 1127,
+        "line": 196,
         "id": 47
        },
        {
-        "title": "用 VS Code 连接远程 Linux 开发",
+        "title": "本地界面与远端进程",
         "depth": 1,
-        "line": 1148,
+        "line": 198,
         "id": 48
        },
        {
-        "title": "用 VS Code 开发与调试 C 程序",
+        "title": "构建任务与调试目标",
         "depth": 1,
-        "line": 1160,
+        "line": 200,
         "id": 49
        },
        {
-        "title": "Git：版本管理要解决的问题",
+        "title": "提交与历史",
         "depth": 1,
-        "line": 1252,
+        "line": 202,
         "id": 50
        },
        {
-        "title": "基本概念与三区状态模型",
+        "title": "工作区、暂存区与 HEAD",
         "depth": 1,
-        "line": 1282,
+        "line": 204,
         "id": 51
        },
        {
-        "title": "本地仓库操作全流程",
+        "title": "本地提交",
         "depth": 1,
-        "line": 1327,
+        "line": 208,
         "id": 52
        },
        {
-        "title": "查看提交日志与代码还原",
+        "title": "比较历史与恢复",
         "depth": 1,
-        "line": 1417,
+        "line": 216,
         "id": 53
        },
        {
-        "title": "远程仓库：关联、推送与克隆",
+        "title": "本地与远端引用",
         "depth": 1,
-        "line": 1462,
+        "line": 218,
         "id": 54
        },
        {
-        "title": "多人协作与冲突处理",
+        "title": "分支",
         "depth": 1,
-        "line": 1516,
-        "id": 55
-       },
-       {
-        "title": "分支（课件之外的基础用法）",
-        "depth": 1,
-        "line": 1593,
+        "line": 220,
         "id": 56
        },
        {
-        "title": "编译、链接与调试背后的机制",
-        "line": 1612,
+        "title": "合并冲突",
+        "depth": 1,
+        "line": 222,
+        "id": 55
+       },
+       {
+        "title": "从产物定位故障",
+        "line": 224,
         "id": 57
        },
        {
-        "title": "-g 到底生成了什么",
+        "title": "调试信息",
         "depth": 1,
-        "line": 1614,
+        "line": 226,
         "id": 58
        },
        {
-        "title": "链接器做了什么",
+        "title": "符号解析与重定位",
         "depth": 1,
-        "line": 1634,
+        "line": 228,
         "id": 59
        },
        {
-        "title": "库的两种形态",
+        "title": "静态库与共享库",
         "depth": 1,
-        "line": 1643,
+        "line": 230,
         "id": 60
        },
        {
-        "title": "-l 为什么必须写在最后",
+        "title": "静态库的扫描顺序",
         "depth": 1,
-        "line": 1657,
+        "line": 232,
         "id": 61
        },
        {
-        "title": "构建系统要解决的问题（小结）",
+        "title": "构建是否过期",
         "depth": 1,
-        "line": 1678,
+        "line": 234,
         "id": 62
        },
        {
-        "title": "其他工具线索",
+        "title": "运行期观测",
         "depth": 1,
-        "line": 1691,
+        "line": 236,
         "id": 63
        }
       ],
@@ -11421,357 +11960,359 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/01.信息存储与表示.md",
       "items": [
        {
-        "title": "万物皆比特：为什么用二进制",
-        "line": 6,
+        "title": "比特与解释规则",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "一切信息都以比特集合的形式编码",
+        "title": "位模式如何获得含义",
         "depth": 1,
-        "line": 8,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "为什么用二进制：电气实现的两个理由",
+        "title": "数字电路为什么采用二进制",
         "depth": 1,
-        "line": 14,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "用二进制计数",
+        "title": "二进制位权",
         "depth": 1,
-        "line": 36,
+        "line": 8,
         "id": 3
        },
        {
         "title": "字节、十六进制与字长",
-        "line": 44,
+        "line": 10,
         "id": 4
        },
        {
         "title": "字节",
         "depth": 1,
-        "line": 46,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "十六进制：二进制的紧凑写法",
+        "title": "十六进制与二进制的对应",
         "depth": 1,
-        "line": 60,
+        "line": 14,
         "id": 6
        },
        {
         "title": "字长与地址空间",
         "depth": 1,
-        "line": 85,
+        "line": 16,
         "id": 7
        },
        {
-        "title": "C 语言各数据类型的位宽",
+        "title": "C 类型与数据模型",
         "depth": 1,
-        "line": 111,
+        "line": 18,
         "id": 8
        },
        {
-        "title": "字节序与数据在存储器中的表示",
-        "line": 133,
+        "title": "字节序与对象表示",
+        "line": 29,
         "id": 9
        },
        {
-        "title": "字节序的定义",
+        "title": "大端与小端",
         "depth": 1,
-        "line": 135,
+        "line": 31,
         "id": 10
        },
        {
-        "title": "具体示例：0x01234567",
+        "title": "0x01234567 的内存布局",
         "depth": 1,
-        "line": 155,
+        "line": 33,
         "id": 11
        },
        {
-        "title": "阵营与网络字节序",
+        "title": "网络字节序与显式解码",
         "depth": 1,
-        "line": 167,
+        "line": 40,
         "id": 12
        },
        {
-        "title": "查看数据在哪：show_bytes",
+        "title": "用字符类型观察对象",
         "depth": 1,
-        "line": 175,
+        "line": 55,
         "id": 13
        },
        {
-        "title": "多机结果对照",
+        "title": "同一数值的两种编码",
         "depth": 1,
-        "line": 213,
+        "line": 79,
         "id": 14
        },
        {
-        "title": "指针的存储：地址也是数据",
+        "title": "指针对象与所指对象",
         "depth": 1,
-        "line": 238,
+        "line": 86,
         "id": 15
        },
        {
-        "title": "字符串的表示：与字节序无关",
+        "title": "字符串与字节序",
         "depth": 1,
-        "line": 255,
+        "line": 88,
         "id": 16
        },
        {
-        "title": "什么时候才需要关心字节序",
+        "title": "数值、字节与相等",
         "depth": 1,
-        "line": 295,
+        "line": 90,
         "id": 17
        },
        {
-        "title": "地址与指针",
-        "line": 305,
+        "title": "地址与指针算术",
+        "line": 92,
         "id": 18
        },
        {
-        "title": "布尔代数与位级运算",
-        "line": 315,
+        "title": "布尔代数与位运算",
+        "line": 100,
         "id": 19
        },
        {
-        "title": "布尔代数",
+        "title": "真值表",
         "depth": 1,
-        "line": 317,
+        "line": 102,
         "id": 20
        },
        {
-        "title": "位向量上的布尔代数",
+        "title": "位向量与集合",
         "depth": 1,
-        "line": 353,
+        "line": 109,
         "id": 21
        },
        {
-        "title": "C 语言中的位运算",
+        "title": "C 位运算",
         "depth": 1,
-        "line": 365,
+        "line": 111,
         "id": 22
        },
        {
-        "title": "逻辑运算与短路求值",
+        "title": "逻辑运算与短路",
         "depth": 1,
-        "line": 389,
+        "line": 113,
         "id": 23
        },
        {
-        "title": "异或的代数性质与常见用途",
+        "title": "异或与可逆性",
         "depth": 1,
-        "line": 409,
+        "line": 115,
         "id": 24
        },
        {
-        "title": "位运算在硬件上的对应",
+        "title": "位电路与进位",
         "depth": 1,
-        "line": 460,
+        "line": 117,
         "id": 25
        },
        {
-        "title": "移位运算",
-        "line": 475,
+        "title": "移位",
+        "line": 119,
         "id": 26
        },
        {
-        "title": "左移与两种右移",
+        "title": "逻辑与算术移位",
         "depth": 1,
-        "line": 477,
+        "line": 121,
         "id": 27
        },
        {
-        "title": "有符号数右移是\"实现定义\"",
+        "title": "负数的右移",
         "depth": 1,
-        "line": 484,
+        "line": 123,
         "id": 28
        },
        {
-        "title": "用移位实现乘以 / 除以 2 的幂",
+        "title": "与乘除法的关系",
         "depth": 1,
-        "line": 494,
+        "line": 125,
         "id": 29
        },
        {
-        "title": "移位的严格语义",
+        "title": "C11 的移位条件",
         "depth": 1,
-        "line": 531,
+        "line": 127,
         "id": 30
        },
        {
-        "title": "未定义行为（Undefined Behavior）",
-        "line": 539,
-        "id": 31
+        "title": "未定义行为与实现定义",
+        "line": 129,
+        "id": 31,
+        "depth": 1
        },
        {
-        "title": "定义与态度",
+        "title": "三类语言约束",
         "depth": 1,
-        "line": 541,
+        "line": 131,
         "id": 32
        },
        {
-        "title": "移位越界：$k \\ge w$",
+        "title": "移位量越界",
         "depth": 1,
-        "line": 547,
+        "line": 133,
         "id": 33
        },
        {
-        "title": "硬件行为与 C 语义为什么不一致",
+        "title": "硬件掩码与语言语义",
         "depth": 1,
-        "line": 566,
+        "line": 135,
         "id": 34
        },
        {
-        "title": "与本主题相关的其他 UB",
+        "title": "其他常见的未定义行为",
         "depth": 1,
-        "line": 576,
+        "line": 144,
         "id": 35
        },
        {
-        "title": "运算符优先级",
-        "line": 585,
-        "id": 36
+        "title": "优先级与结合性",
+        "line": 146,
+        "id": 36,
+        "depth": 1
        },
        {
-        "title": "位运算技巧集",
-        "line": 619,
+        "title": "位操作的常用实现",
+        "line": 153,
         "id": 37
        },
        {
-        "title": "不用临时变量交换两个整数",
+        "title": "取单个位",
         "depth": 1,
-        "line": 623,
-        "id": 38
-       },
-       {
-        "title": "求整数相反数",
-        "depth": 1,
-        "line": 635,
-        "id": 39
-       },
-       {
-        "title": "整数除以 $2^n$（向 0 取整）",
-        "depth": 1,
-        "line": 655,
-        "id": 40
-       },
-       {
-        "title": "统计整数中 1 的个数（SWAR 分治法）",
-        "depth": 1,
-        "line": 669,
-        "id": 41
-       },
-       {
-        "title": "提取指定位",
-        "depth": 1,
-        "line": 712,
+        "line": 155,
         "id": 42
        },
        {
-        "title": "设置指定位为 1",
+        "title": "置位",
         "depth": 1,
-        "line": 723,
+        "line": 156,
         "id": 43
        },
        {
-        "title": "清除指定位",
+        "title": "清位",
         "depth": 1,
-        "line": 734,
+        "line": 157,
         "id": 44
        },
        {
-        "title": "翻转指定位",
+        "title": "翻转",
         "depth": 1,
-        "line": 745,
+        "line": 158,
         "id": 45
        },
        {
-        "title": "提取指定位段",
+        "title": "取连续位段",
         "depth": 1,
-        "line": 756,
+        "line": 160,
         "id": 46
        },
        {
-        "title": "判断整数奇偶",
+        "title": "奇偶性",
         "depth": 1,
-        "line": 769,
+        "line": 173,
         "id": 47
        },
        {
-        "title": "判断两个整数是否相等",
+        "title": "相等与差异",
         "depth": 1,
-        "line": 780,
+        "line": 174,
         "id": 48
        },
        {
-        "title": "判断正整数是否为 2 的整数次幂",
+        "title": "2 的幂",
         "depth": 1,
-        "line": 791,
+        "line": 175,
         "id": 49
        },
        {
-        "title": "补充：几个同一家族的掩码技巧",
+        "title": "最低的 1",
         "depth": 1,
-        "line": 811,
+        "line": 176,
         "id": 50
        },
        {
-        "title": "有符号数的编码：原码、反码与补码",
-        "line": 823,
+        "title": "SWAR 分组计数",
+        "depth": 1,
+        "line": 178,
+        "id": 41
+       },
+       {
+        "title": "交换与别名",
+        "depth": 1,
+        "line": 195,
+        "id": 38
+       },
+       {
+        "title": "相反数",
+        "depth": 1,
+        "line": 199,
+        "id": 39
+       },
+       {
+        "title": "除以 2 的幂",
+        "depth": 1,
+        "line": 201,
+        "id": 40
+       },
+       {
+        "title": "有符号编码",
+        "line": 203,
         "id": 51
        },
        {
-        "title": "无符号数的编码",
+        "title": "无符号编码",
         "depth": 1,
-        "line": 827,
+        "line": 205,
         "id": 52
        },
        {
-        "title": "补码（Two's Complement）",
+        "title": "补码",
         "depth": 1,
-        "line": 835,
+        "line": 207,
         "id": 53
        },
        {
-        "title": "原码与反码",
+        "title": "原码、反码与补码",
         "depth": 1,
-        "line": 863,
+        "line": 209,
         "id": 54
        },
        {
-        "title": "无符号数的适用场合",
+        "title": "无符号类型的适用场景",
         "depth": 1,
-        "line": 893,
+        "line": 215,
         "id": 55
        },
        {
-        "title": "程序的表示：机器码、PE 与 ELF",
-        "line": 921,
+        "title": "机器指令与文件格式",
+        "line": 217,
         "id": 56
        },
        {
-        "title": "速查表",
-        "line": 938,
+        "title": "数量与掩码速查",
+        "line": 221,
         "id": 57
        },
        {
-        "title": "常用 2 的幂",
+        "title": "2 的幂",
         "depth": 1,
-        "line": 940,
+        "line": 223,
         "id": 58
        },
        {
-        "title": "常用十六进制常量（32 位）",
+        "title": "32 位掩码",
         "depth": 1,
-        "line": 957,
+        "line": 225,
         "id": 59
        },
        {
         "title": "单位前缀",
         "depth": 1,
-        "line": 968,
+        "line": 227,
         "id": 60
        }
       ],
@@ -11784,309 +12325,310 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/02.整数.md",
       "items": [
        {
-        "title": "整数的编码表示",
-        "line": 14,
+        "title": "整数的编码与数值",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "C 语言整型数据类型与取值范围",
+        "title": "整型的宽度与范围",
         "depth": 1,
-        "line": 16,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "位向量与两种基本编码",
+        "title": "无符号与补码的位权",
         "depth": 1,
-        "line": 53,
+        "line": 17,
         "id": 2
        },
        {
-        "title": "编码算例",
+        "title": "位权计算",
         "depth": 1,
-        "line": 71,
+        "line": 27,
         "id": 3
        },
        {
-        "title": "编码对照表与编码的三条性质",
+        "title": "编码对照与唯一性",
         "depth": 1,
-        "line": 97,
+        "line": 29,
         "id": 4
        },
        {
-        "title": "可表示的范围与几个重要数字",
+        "title": "极值关系",
         "depth": 1,
-        "line": 118,
+        "line": 36,
         "id": 5
        },
        {
-        "title": "范围不对称的必然性：一个鸽笼论证",
-        "depth": 2,
-        "line": 141,
+        "title": "负端为什么多一个值",
+        "depth": 1,
+        "line": 43,
         "id": 6
        },
        {
-        "title": "其他有符号编码：原码与反码",
+        "title": "原码和反码",
         "depth": 1,
-        "line": 154,
+        "line": 45,
         "id": 7
        },
        {
-        "title": "模运算视角：为什么同一段位模式可以有两种解释",
+        "title": "模运算视角",
         "depth": 1,
-        "line": 171,
+        "line": 47,
         "id": 8
        },
        {
-        "title": "C 语言中的整数与类型转换",
-        "line": 208,
+        "title": "类型转换",
+        "line": 61,
         "id": 9
        },
        {
-        "title": "整数字面量及其类型",
+        "title": "整数字面量",
         "depth": 1,
-        "line": 210,
+        "line": 63,
         "id": 10
        },
        {
         "title": "进制写法",
-        "depth": 2,
-        "line": 212,
+        "depth": 1,
+        "line": 65,
         "id": 11
        },
        {
         "title": "类型后缀",
-        "depth": 2,
-        "line": 225,
+        "depth": 1,
+        "line": 67,
         "id": 12
        },
        {
-        "title": "无后缀字面量的类型阶梯",
-        "depth": 2,
-        "line": 236,
+        "title": "无后缀字面量",
+        "depth": 1,
+        "line": 69,
         "id": 13
        },
        {
-        "title": "一点辨析：值、位模式与类型是三个概念",
-        "depth": 2,
-        "line": 269,
+        "title": "数值与表达式类型",
+        "depth": 1,
+        "line": 71,
         "id": 14
        },
        {
-        "title": "有符号数与无符号数的相互转换（位宽不变）",
+        "title": "有符号与无符号转换",
         "depth": 1,
-        "line": 277,
+        "line": 73,
         "id": 15
        },
        {
-        "title": "混合表达式的求值：整型提升与通常算术转换",
+        "title": "整型提升与通常算术转换",
         "depth": 1,
-        "line": 313,
+        "line": 79,
         "id": 16
        },
        {
-        "title": "赋值与函数实参处的转换",
+        "title": "赋值与实参",
         "depth": 1,
-        "line": 360,
+        "line": 100,
         "id": 17
        },
        {
-        "title": "位扩展：小位宽到大位宽",
+        "title": "零扩展与符号扩展",
         "depth": 1,
-        "line": 389,
+        "line": 102,
         "id": 18
        },
        {
-        "title": "位截断：大位宽到小位宽",
+        "title": "截断",
         "depth": 1,
-        "line": 429,
+        "line": 106,
         "id": 19
        },
        {
+        "title": "编码与运算算例",
+        "line": 108,
+        "id": 33,
+        "depth": 1
+       },
+       {
+        "title": "16 位的数值重解释",
+        "depth": 1,
+        "line": 110,
+        "id": 34
+       },
+       {
+        "title": "先扩展与先转无符号",
+        "depth": 1,
+        "line": 112,
+        "id": 35
+       },
+       {
         "title": "整数运算",
-        "line": 458,
+        "line": 119,
         "id": 20
        },
        {
-        "title": "数学上的整数加法",
+        "title": "精确的和",
         "depth": 1,
-        "line": 462,
+        "line": 121,
         "id": 21
        },
        {
         "title": "无符号加法",
         "depth": 1,
-        "line": 466,
+        "line": 123,
         "id": 22
        },
        {
-        "title": "无符号加法的代数结构：阿贝尔群",
+        "title": "加法逆元",
         "depth": 1,
-        "line": 487,
+        "line": 125,
         "id": 23
        },
        {
-        "title": "有符号加法",
+        "title": "补码加法",
         "depth": 1,
-        "line": 499,
+        "line": 127,
         "id": 24
        },
        {
-        "title": "有符号加法溢出的判定",
+        "title": "补码溢出的符号判据",
         "depth": 1,
-        "line": 522,
+        "line": 138,
         "id": 25
        },
        {
-        "title": "相反数：取反加一",
+        "title": "减法与相反数",
         "depth": 1,
-        "line": 537,
+        "line": 140,
         "id": 26
        },
        {
         "title": "乘法",
         "depth": 1,
-        "line": 572,
+        "line": 142,
         "id": 27
        },
        {
-        "title": "精确积的范围",
-        "depth": 2,
-        "line": 574,
+        "title": "精确乘积",
+        "depth": 1,
+        "line": 144,
         "id": 28
        },
        {
-        "title": "C 语言中的乘法：丢弃高 $w$ 位",
-        "depth": 2,
-        "line": 584,
+        "title": "低位与符号性",
+        "depth": 1,
+        "line": 146,
         "id": 29
        },
        {
-        "title": "用移位实现乘以 2 的幂",
+        "title": "四位乘法",
         "depth": 1,
-        "line": 605,
-        "id": 30
-       },
-       {
-        "title": "用移位实现除以 2 的幂",
-        "depth": 1,
-        "line": 627,
-        "id": 31
-       },
-       {
-        "title": "小结",
-        "depth": 1,
-        "line": 672,
-        "id": 32
-       },
-       {
-        "title": "数值算例",
-        "line": 686,
-        "id": 33
-       },
-       {
-        "title": "$T2U$ 与 $U2T$：同一段位模式的两个数值",
-        "depth": 1,
-        "line": 690,
-        "id": 34
-       },
-       {
-        "title": "扩展与截断的算例",
-        "depth": 1,
-        "line": 712,
-        "id": 35
-       },
-       {
-        "title": "4 位乘法：精确积与截断结果",
-        "depth": 1,
-        "line": 744,
+        "line": 148,
         "id": 36
        },
        {
-        "title": "除法的取整方向",
+        "title": "乘以 2 的幂",
         "depth": 1,
-        "line": 766,
+        "line": 150,
+        "id": 30
+       },
+       {
+        "title": "除以 2 的幂",
+        "depth": 1,
+        "line": 152,
+        "id": 31
+       },
+       {
+        "title": "除法取整的差异",
+        "depth": 1,
+        "line": 162,
         "id": 37
        },
        {
-        "title": "溢出的语义、硬件与检测",
-        "line": 782,
+        "title": "运算的检查顺序",
+        "depth": 1,
+        "line": 170,
+        "id": 32
+       },
+       {
+        "title": "溢出与边界检查",
+        "line": 172,
         "id": 38
        },
        {
-        "title": "无符号回绕与有符号溢出：语义差异",
+        "title": "回绕与未定义行为",
         "depth": 1,
-        "line": 784,
+        "line": 174,
         "id": 39
        },
        {
-        "title": "硬件视角：一套加法器与两个标志",
+        "title": "进位标志与溢出标志",
         "depth": 1,
-        "line": 806,
+        "line": 176,
         "id": 40
        },
        {
-        "title": "溢出检测的正确写法",
+        "title": "加法与分配大小检查",
         "depth": 1,
-        "line": 845,
+        "line": 178,
         "id": 41
        },
        {
-        "title": "未定义行为与实现定义行为对照",
+        "title": "行为分类",
         "depth": 1,
-        "line": 884,
+        "line": 204,
         "id": 42
        },
        {
-        "title": "其他语言中的整数溢出语义",
+        "title": "不同语言的接口",
         "depth": 1,
-        "line": 905,
+        "line": 213,
         "id": 43
        },
        {
-        "title": "编写整数代码时的隐蔽问题及其机理",
-        "line": 919,
+        "title": "长度与下标",
+        "line": 215,
         "id": 44
        },
        {
-        "title": "何时适合使用无符号数",
+        "title": "选用无符号类型",
         "depth": 1,
-        "line": 921,
+        "line": 217,
         "id": 45
        },
        {
-        "title": "失控的向下计数循环",
+        "title": "无符号倒序",
         "depth": 1,
-        "line": 935,
+        "line": 219,
         "id": 46
        },
        {
-        "title": "长度参数与 length - 1：sum_elements",
+        "title": "半开区间与零长度",
         "depth": 1,
-        "line": 968,
+        "line": 233,
         "id": 47
        },
        {
-        "title": "无符号相减作判据：strlonger",
+        "title": "直接比较长度",
         "depth": 1,
-        "line": 997,
+        "line": 235,
         "id": 48
        },
        {
-        "title": "接口类型不匹配与信息泄漏：copy_from_kernel",
+        "title": "有符号请求长度与缓冲区容量",
         "depth": 1,
-        "line": 1022,
+        "line": 237,
         "id": 49
        },
        {
-        "title": "$TMin$ 相关的问题",
+        "title": "最小负数",
         "depth": 1,
-        "line": 1062,
+        "line": 255,
         "id": 50
        },
        {
-        "title": "其他常见来源",
+        "title": "边界复合表达式",
         "depth": 1,
-        "line": 1073,
+        "line": 257,
         "id": 51
        }
       ],
@@ -12099,272 +12641,272 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/03.浮点数.md",
       "items": [
        {
-        "title": "从有理数到浮点",
-        "line": 6,
+        "title": "从二进制小数到浮点",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "动机：整数算术在哪两个地方失效",
+        "title": "范围与分辨率",
         "depth": 1,
-        "line": 8,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "小数的二进制表示",
+        "title": "二进制小数",
         "depth": 1,
-        "line": 24,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "可表示数字的局限性",
+        "title": "有限表示条件",
         "depth": 1,
-        "line": 43,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "定点与浮点的取舍",
+        "title": "定点与浮点",
         "depth": 1,
-        "line": 58,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "编码有理数：$v = x \\times 2^y$ 与 IEEE 754 的历史",
+        "title": "符号、有效数与指数",
         "depth": 1,
-        "line": 69,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "IEEE 754 编码结构",
-        "line": 92,
+        "title": "IEEE 754 编码",
+        "line": 14,
         "id": 6
        },
        {
-        "title": "通用表示与字段划分",
+        "title": "字段划分",
         "depth": 1,
-        "line": 94,
+        "line": 16,
         "id": 7
        },
        {
-        "title": "三类取值",
+        "title": "指数分支",
         "depth": 1,
-        "line": 142,
+        "line": 18,
         "id": 8
        },
        {
         "title": "规格化数",
         "depth": 1,
-        "line": 154,
+        "line": 26,
         "id": 9
        },
        {
-        "title": "完整编码算例：$15213.0$",
+        "title": "隐含前导位",
         "depth": 1,
-        "line": 187,
-        "id": 10
-       },
-       {
-        "title": "非规格化数",
-        "depth": 1,
-        "line": 208,
-        "id": 11
-       },
-       {
-        "title": "特殊值：$\\pm\\infty$ 与 NaN",
-        "depth": 1,
-        "line": 227,
-        "id": 12
-       },
-       {
-        "title": "四类编码的位域与数轴",
-        "depth": 1,
-        "line": 238,
-        "id": 13
-       },
-       {
-        "title": "IEEE 编码的特殊性质",
-        "depth": 1,
-        "line": 263,
-        "id": 14
-       },
-       {
-        "title": "隐含前导 1 的意义",
-        "depth": 1,
-        "line": 276,
+        "line": 30,
         "id": 15
        },
        {
+        "title": "15213 的 binary32 编码",
+        "depth": 1,
+        "line": 32,
+        "id": 10
+       },
+       {
+        "title": "次正规数",
+        "depth": 1,
+        "line": 53,
+        "id": 11
+       },
+       {
+        "title": "无穷、NaN 与有符号的零",
+        "depth": 1,
+        "line": 57,
+        "id": 12
+       },
+       {
+        "title": "编码与数轴",
+        "depth": 1,
+        "line": 61,
+        "id": 13
+       },
+       {
+        "title": "位模式的顺序",
+        "depth": 1,
+        "line": 63,
+        "id": 14
+       },
+       {
         "title": "数值范围与精度",
-        "line": 295,
+        "line": 65,
         "id": 16
        },
        {
-        "title": "需要关注的数值",
+        "title": "极值公式",
         "depth": 1,
-        "line": 297,
+        "line": 67,
         "id": 17
        },
        {
-        "title": "微型 8 位浮点：动态范围",
+        "title": "8 位简化格式",
         "depth": 1,
-        "line": 314,
+        "line": 73,
         "id": 18
        },
        {
-        "title": "单精度与双精度的完整对照",
+        "title": "单精度与双精度",
         "depth": 1,
-        "line": 363,
+        "line": 75,
         "id": 19
        },
        {
-        "title": "ULP、间距与渐进下溢",
+        "title": "间距与渐进下溢",
         "depth": 1,
-        "line": 378,
+        "line": 87,
         "id": 20
        },
        {
-        "title": "非均匀分布：绝对精度与相对精度",
+        "title": "绝对误差与相对误差",
         "depth": 1,
-        "line": 395,
+        "line": 89,
         "id": 21
        },
        {
         "title": "舍入",
-        "line": 408,
+        "line": 91,
         "id": 22
        },
        {
-        "title": "四种舍入模式",
+        "title": "四种常用舍入方向",
         "depth": 1,
-        "line": 412,
+        "line": 93,
         "id": 23
        },
        {
-        "title": "向偶数舍入",
+        "title": "中点取偶",
         "depth": 1,
-        "line": 423,
+        "line": 95,
         "id": 24
        },
        {
-        "title": "舍入模式的对照",
+        "title": "四种方向的对照",
         "depth": 1,
-        "line": 437,
+        "line": 97,
         "id": 25
        },
        {
-        "title": "向偶数舍入的例子",
+        "title": "二进制舍入",
         "depth": 1,
-        "line": 450,
+        "line": 104,
         "id": 26
        },
        {
-        "title": "为什么默认向偶数舍入",
+        "title": "取偶与累计偏差",
         "depth": 1,
-        "line": 472,
+        "line": 106,
         "id": 27
        },
        {
         "title": "浮点运算",
-        "line": 486,
+        "line": 108,
         "id": 28
        },
        {
-        "title": "基本思想：精确结果一次舍入",
+        "title": "正确舍入与 FMA",
         "depth": 1,
-        "line": 488,
+        "line": 110,
         "id": 29
        },
        {
-        "title": "浮点乘法",
+        "title": "乘法的规格化",
         "depth": 1,
-        "line": 501,
+        "line": 112,
         "id": 30
        },
        {
-        "title": "浮点加法",
+        "title": "加减法与对阶",
         "depth": 1,
-        "line": 515,
+        "line": 114,
         "id": 31
        },
        {
-        "title": "硬件实现：对阶、保护位与一次舍入",
+        "title": "保护位、舍入位和粘滞位",
         "depth": 1,
-        "line": 535,
+        "line": 120,
         "id": 32
        },
        {
         "title": "异常与默认结果",
         "depth": 1,
-        "line": 551,
+        "line": 126,
         "id": 33
        },
        {
         "title": "代数性质",
         "depth": 1,
-        "line": 565,
+        "line": 136,
         "id": 34
        },
        {
-        "title": "结合律与分配律反例的精度依赖性",
+        "title": "结合律与分配律的反例",
         "depth": 1,
-        "line": 600,
+        "line": 138,
         "id": 35
        },
        {
-        "title": "浮点数与整数、其他浮点类型的转换",
-        "line": 633,
+        "title": "类型转换",
+        "line": 144,
         "id": 36
        },
        {
         "title": "转换规则",
         "depth": 1,
-        "line": 635,
+        "line": 146,
         "id": 37
        },
        {
-        "title": "C 语言中的一组判断",
+        "title": "往返转换的边界",
         "depth": 1,
-        "line": 657,
+        "line": 166,
         "id": 38
        },
        {
-        "title": "浮点编程的注意事项",
-        "line": 677,
+        "title": "浮点程序的误差控制",
+        "line": 168,
         "id": 39
        },
        {
-        "title": "0.1 与 0.2 的谜题",
+        "title": "十进制输入与实际存储",
         "depth": 1,
-        "line": 679,
+        "line": 170,
         "id": 40
        },
        {
-        "title": "准度与精度",
+        "title": "表示精度与结果准确度",
         "depth": 1,
-        "line": 710,
+        "line": 172,
         "id": 41
        },
        {
-        "title": "灾难性抵消与误差累积",
+        "title": "消去误差",
         "depth": 1,
-        "line": 738,
+        "line": 174,
         "id": 42
        },
        {
-        "title": "Kahan 补偿求和与成对求和",
+        "title": "Kahan 与成对求和",
         "depth": 1,
-        "line": 744,
+        "line": 176,
         "id": 43
        },
        {
-        "title": "浮点数的比较",
+        "title": "按量纲选择容差",
         "depth": 1,
-        "line": 773,
+        "line": 197,
         "id": 44
        },
        {
-        "title": "常见误解辨析",
+        "title": "相等、近似与排序",
         "depth": 1,
-        "line": 790,
+        "line": 212,
         "id": 45
        }
       ],
@@ -12377,495 +12919,494 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/04.程序的机器级表示.md",
       "items": [
        {
-        "title": "基础知识：x86-64 架构与操作数",
-        "line": 21,
+        "title": "x86-64 的可见状态",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "汇编层：机器语言与汇编语言",
+        "title": "汇编语言与机器语言",
         "depth": 1,
-        "line": 25,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "体系结构（ISA）与微体系结构",
+        "title": "指令集与微体系结构",
         "depth": 1,
-        "line": 58,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "x86 的演进与 64 位之路",
+        "title": "执行模式与 ABI",
         "depth": 1,
-        "line": 83,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "从 C 源文件到可执行文件",
+        "title": "从源码观察指令",
         "depth": 1,
-        "line": 113,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "x86-64 的 16 个整数寄存器",
+        "title": "整数寄存器",
         "depth": 1,
-        "line": 206,
+        "line": 18,
         "id": 5
        },
        {
-        "title": "数据格式与指令后缀",
+        "title": "指令后缀",
         "depth": 1,
-        "line": 267,
+        "line": 32,
         "id": 6
        },
        {
-        "title": "操作数与寻址方式",
+        "title": "操作数与寻址",
         "depth": 1,
-        "line": 308,
+        "line": 34,
         "id": 7
        },
        {
-        "title": "汇编语句的格式",
-        "depth": 2,
-        "line": 310,
+        "title": "AT&T 的书写次序",
+        "depth": 1,
+        "line": 36,
         "id": 8
        },
        {
-        "title": "两种语法流派",
-        "depth": 2,
-        "line": 325,
+        "title": "AT&T 与 Intel",
+        "depth": 1,
+        "line": 38,
         "id": 9
        },
        {
-        "title": "简单的两种寻址模式",
-        "depth": 2,
-        "line": 339,
+        "title": "基址与位移",
+        "depth": 1,
+        "line": 40,
         "id": 10
        },
        {
-        "title": "完整的寻址形式",
-        "depth": 2,
-        "line": 346,
+        "title": "基址、变址与比例",
+        "depth": 1,
+        "line": 42,
         "id": 11
        },
        {
-        "title": "基本操作：数据传送与算术逻辑指令",
-        "line": 388,
+        "title": "传送与运算",
+        "line": 44,
         "id": 12
        },
        {
-        "title": "数据传送指令 mov",
+        "title": "mov 的限制",
         "depth": 1,
-        "line": 392,
+        "line": 46,
         "id": 13
        },
        {
-        "title": "简单寻址的完整例子：swap",
-        "depth": 2,
-        "line": 412,
+        "title": "用寄存器交换两个 long",
+        "depth": 1,
+        "line": 48,
         "id": 14
        },
        {
-        "title": "零扩展与符号扩展传送：movz、movs",
-        "depth": 2,
-        "line": 445,
+        "title": "零扩展与符号扩展",
+        "depth": 1,
+        "line": 63,
         "id": 15
        },
        {
-        "title": "movabsq 与 64 位立即数",
-        "depth": 2,
-        "line": 475,
+        "title": "64 位立即数",
+        "depth": 1,
+        "line": 65,
         "id": 16
        },
        {
-        "title": "栈操作：push 与 pop",
-        "depth": 2,
-        "line": 495,
+        "title": "栈操作",
+        "depth": 1,
+        "line": 67,
         "id": 17
        },
        {
-        "title": "地址计算指令 leaq",
+        "title": "lea 只计算地址",
         "depth": 1,
-        "line": 517,
+        "line": 69,
         "id": 18
        },
        {
-        "title": "算术与逻辑运算指令",
+        "title": "算术与逻辑指令",
         "depth": 1,
-        "line": 550,
+        "line": 71,
         "id": 19
        },
        {
-        "title": "双目运算",
-        "depth": 2,
-        "line": 552,
+        "title": "双操作数运算",
+        "depth": 1,
+        "line": 73,
         "id": 20
        },
        {
-        "title": "单目运算",
-        "depth": 2,
-        "line": 576,
+        "title": "单操作数运算",
+        "depth": 1,
+        "line": 75,
         "id": 21
        },
        {
-        "title": "移位指令",
-        "depth": 2,
-        "line": 587,
+        "title": "移位",
+        "depth": 1,
+        "line": 77,
         "id": 22
        },
        {
-        "title": "特殊算术指令：乘法与除法",
+        "title": "宽乘法与除法",
         "depth": 1,
-        "line": 649,
+        "line": 79,
         "id": 23
        },
        {
-        "title": "乘法的三种形式",
-        "depth": 2,
-        "line": 653,
+        "title": "乘法形式",
+        "depth": 1,
+        "line": 81,
         "id": 24
        },
        {
-        "title": "除法与 cqto",
-        "depth": 2,
-        "line": 671,
+        "title": "有符号与无符号除法",
+        "depth": 1,
+        "line": 85,
         "id": 25
        },
        {
-        "title": "两个完整的例子",
+        "title": "追踪寄存器中的中间值",
         "depth": 1,
-        "line": 698,
+        "line": 97,
         "id": 26
        },
        {
-        "title": "arith：指令顺序、leaq 做算术",
-        "depth": 2,
-        "line": 700,
+        "title": "用 lea 实现乘加",
+        "depth": 1,
+        "line": 99,
         "id": 27
        },
        {
-        "title": "logical：位运算与掩码",
-        "depth": 2,
-        "line": 742,
+        "title": "掩码与位段",
+        "depth": 1,
+        "line": 110,
         "id": 28
        },
        {
-        "title": "控制：条件码、分支、循环与 switch",
-        "line": 772,
+        "title": "控制流",
+        "line": 122,
         "id": 29
        },
        {
-        "title": "条件码",
+        "title": "常用条件码",
         "depth": 1,
-        "line": 784,
+        "line": 124,
         "id": 30
        },
        {
-        "title": "隐式设置：算术运算的副作用",
-        "depth": 2,
-        "line": 799,
+        "title": "算术对标志的影响",
+        "depth": 1,
+        "line": 131,
         "id": 31
        },
        {
-        "title": "显式设置一：cmp",
-        "depth": 2,
-        "line": 814,
+        "title": "cmp 的操作数次序",
+        "depth": 1,
+        "line": 133,
         "id": 32
        },
        {
-        "title": "显式设置二：test",
-        "depth": 2,
-        "line": 827,
+        "title": "test 与掩码",
+        "depth": 1,
+        "line": 135,
         "id": 33
        },
        {
-        "title": "读取条件码：SetX 指令族",
+        "title": "setcc 生成布尔值",
         "depth": 1,
-        "line": 843,
+        "line": 137,
         "id": 34
        },
        {
-        "title": "条件跳转：jcc 全表",
+        "title": "条件跳转与条件后缀",
         "depth": 1,
-        "line": 885,
+        "line": 149,
         "id": 35
        },
        {
-        "title": "跳转指令的编码",
-        "depth": 2,
-        "line": 913,
+        "title": "跳转目标",
+        "depth": 1,
+        "line": 160,
         "id": 36
        },
        {
-        "title": "if-else 的两种翻译",
+        "title": "条件选择",
         "depth": 1,
-        "line": 939,
+        "line": 162,
         "id": 37
        },
        {
-        "title": "形态一：用条件跳转",
-        "depth": 2,
-        "line": 943,
+        "title": "用分支保护求值",
+        "depth": 1,
+        "line": 164,
         "id": 38
        },
        {
-        "title": "形态二：用条件传送（cmov）",
-        "depth": 2,
-        "line": 1007,
+        "title": "用 cmov 选择已有值",
+        "depth": 1,
+        "line": 177,
         "id": 39
        },
        {
-        "title": "循环",
+        "title": "循环控制流",
         "depth": 1,
-        "line": 1062,
+        "line": 188,
         "id": 40
        },
        {
-        "title": "do-while：最贴近汇编的形式",
-        "depth": 2,
-        "line": 1066,
+        "title": "do-while",
+        "depth": 1,
+        "line": 190,
         "id": 41
        },
        {
-        "title": "while 的翻译法 #1：jump-to-middle",
-        "depth": 2,
-        "line": 1124,
+        "title": "先跳到条件处",
+        "depth": 1,
+        "line": 192,
         "id": 42
        },
        {
-        "title": "while 的翻译法 #2：guarded-do",
-        "depth": 2,
-        "line": 1158,
+        "title": "入口预检与尾部回跳",
+        "depth": 1,
+        "line": 210,
         "id": 43
        },
        {
-        "title": "for 循环",
-        "depth": 2,
-        "line": 1191,
+        "title": "for 的更新位置",
+        "depth": 1,
+        "line": 212,
         "id": 44
        },
        {
-        "title": "switch 与跳转表",
-        "depth": 1,
-        "line": 1264,
+        "title": "switch 的实现",
+        "line": 214,
         "id": 45
        },
        {
-        "title": "例子与跳转表的结构",
-        "depth": 2,
-        "line": 1268,
+        "title": "地址表与共享代码",
+        "depth": 1,
+        "line": 216,
         "id": 46
        },
        {
-        "title": "setup：范围检查与间接跳转",
-        "depth": 2,
-        "line": 1322,
+        "title": "范围检查和间接跳转",
+        "depth": 1,
+        "line": 230,
         "id": 47
        },
        {
-        "title": "跳转表本体",
-        "depth": 2,
-        "line": 1342,
+        "title": "表项的实际布局",
+        "depth": 1,
+        "line": 262,
         "id": 48
        },
        {
-        "title": "各代码块与 fall-through",
-        "depth": 2,
-        "line": 1377,
+        "title": "贯穿与合并",
+        "depth": 1,
+        "line": 264,
         "id": 49
        },
        {
-        "title": "case 值不从 0 开始时：归一化",
-        "depth": 2,
-        "line": 1431,
+        "title": "非零下界与空洞",
+        "depth": 1,
+        "line": 266,
         "id": 50
        },
        {
-        "title": "稀疏的 switch：决策树",
-        "depth": 2,
-        "line": 1447,
+        "title": "稀疏选择值",
+        "depth": 1,
+        "line": 268,
         "id": 51
        },
        {
         "title": "跳转表的代价",
-        "depth": 2,
-        "line": 1465,
+        "depth": 1,
+        "line": 270,
         "id": 52
        },
        {
-        "title": "本章小结",
+        "title": "还原控制流",
         "depth": 1,
-        "line": 1474,
+        "line": 272,
         "id": 53
        },
        {
-        "title": "过程：函数调用与栈帧",
-        "line": 1492,
+        "title": "过程与栈帧",
+        "line": 274,
         "id": 54
        },
        {
-        "title": "栈：用\"栈规则\"管理的内存区域",
+        "title": "栈与调用的嵌套",
         "depth": 1,
-        "line": 1494,
+        "line": 276,
         "id": 55
        },
        {
-        "title": "过程调用要同时解决的三件事",
+        "title": "调用协议",
         "depth": 1,
-        "line": 1549,
+        "line": 278,
         "id": 56
        },
        {
-        "title": "控制流：call 与 ret",
+        "title": "call 与 ret",
         "depth": 1,
-        "line": 1566,
+        "line": 280,
         "id": 57
        },
        {
-        "title": "数据传递：参数与返回值",
+        "title": "参数与返回值",
         "depth": 1,
-        "line": 1604,
+        "line": 282,
         "id": 58
        },
        {
-        "title": "栈帧：结构、内容与管理",
+        "title": "栈帧布局",
         "depth": 1,
-        "line": 1627,
+        "line": 284,
         "id": 59
        },
        {
-        "title": "三个示例：incr / call_incr / call_incr2",
+        "title": "谁负责保存寄存器",
         "depth": 1,
-        "line": 1670,
-        "id": 60
-       },
-       {
-        "title": "寄存器使用惯例：调用者保存与被调用者保存",
-        "depth": 1,
-        "line": 1766,
+        "line": 286,
         "id": 61
-       },
-       {
-        "title": "递归：pcount_r",
-        "depth": 1,
-        "line": 1784,
-        "id": 62
        },
        {
         "title": "栈对齐",
         "depth": 1,
-        "line": 1837,
+        "line": 289,
         "id": 63
        },
        {
-        "title": "变长参数",
+        "title": "传址、局部变量与跨调用保存",
         "depth": 1,
-        "line": 1861,
+        "line": 291,
+        "id": 60
+       },
+       {
+        "title": "递归与活跃值",
+        "depth": 1,
+        "line": 330,
+        "id": 62
+       },
+       {
+        "title": "可变参数",
+        "depth": 1,
+        "line": 351,
         "id": 64
        },
        {
-        "title": "为什么是栈帧：与寄存器窗口、红区、叶函数的对比",
+        "title": "叶函数与红区",
         "depth": 1,
-        "line": 1940,
+        "line": 353,
         "id": 65
        },
        {
-        "title": "数据：数组、结构体、联合体与浮点",
-        "line": 1949,
+        "title": "复合数据的布局",
+        "line": 355,
         "id": 66
        },
        {
-        "title": "一维数组：连续分配与地址计算",
+        "title": "一维数组",
         "depth": 1,
-        "line": 1951,
+        "line": 357,
         "id": 67
        },
        {
-        "title": "嵌套（多维）数组",
+        "title": "行主序矩阵",
         "depth": 1,
-        "line": 2009,
+        "line": 359,
         "id": 68
        },
        {
-        "title": "多层数组（指针数组）与\"两次访存\"",
+        "title": "指针数组",
         "depth": 1,
-        "line": 2045,
+        "line": 361,
         "id": 69
        },
        {
-        "title": "定长矩阵与变维矩阵：行步长是否编译期已知",
+        "title": "行跨度",
         "depth": 1,
-        "line": 2089,
+        "line": 363,
         "id": 70
        },
        {
-        "title": "结构体的表示与访问",
+        "title": "结构体字段偏移",
         "depth": 1,
-        "line": 2143,
+        "line": 375,
         "id": 71
        },
        {
-        "title": "结构体的对齐",
+        "title": "对齐规则",
         "depth": 1,
-        "line": 2202,
+        "line": 391,
         "id": 72
        },
        {
-        "title": "位域与手工布局",
+        "title": "位域与外部格式",
         "depth": 1,
-        "line": 2292,
+        "line": 393,
         "id": 73
        },
        {
-        "title": "按值传递与按值返回结构体",
+        "title": "结构体按值传递与返回",
         "depth": 1,
-        "line": 2311,
+        "line": 395,
         "id": 74
        },
        {
-        "title": "联合体与字节序",
+        "title": "联合体与对象表示",
         "depth": 1,
-        "line": 2389,
+        "line": 397,
         "id": 75
        },
        {
-        "title": "浮点机器代码",
+        "title": "标量浮点机器指令",
         "depth": 1,
-        "line": 2455,
+        "line": 399,
         "id": 76
        },
        {
-        "title": "高级话题：内存布局、缓冲区溢出与调试",
-        "line": 2518,
+        "title": "内存边界与调试",
+        "line": 415,
         "id": 77
        },
        {
-        "title": "x86-64/Linux 程序的内存布局",
+        "title": "进程地址空间",
         "depth": 1,
-        "line": 2520,
+        "line": 417,
         "id": 78
        },
        {
-        "title": "缓冲区溢出：漏洞是怎么形成的",
+        "title": "对象边界与越界写",
         "depth": 1,
-        "line": 2591,
+        "line": 419,
         "id": 79
        },
        {
-        "title": "对抗缓冲区溢出攻击",
+        "title": "分层的内存保护",
         "depth": 1,
-        "line": 2715,
+        "line": 435,
         "id": 80
        },
        {
-        "title": "ROP（面向返回编程）",
+        "title": "返回地址与控制流完整性",
         "depth": 1,
-        "line": 2825,
+        "line": 437,
         "id": 81
        },
        {
-        "title": "GDB 的汇编级调试",
+        "title": "汇编级调试",
         "depth": 1,
-        "line": 2890,
+        "line": 439,
         "id": 82
        }
       ],
@@ -12878,283 +13419,285 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/05.处理器体系结构.md",
       "items": [
        {
-        "title": "指令集体系结构（Instruction Set Architecture）",
-        "line": 26,
+        "title": "指令集体系结构",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "ISA 是什么：软硬件之间的接口规范",
+        "title": "状态与转移",
         "depth": 1,
-        "line": 28,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "同一个 ISA，多种微体系结构",
+        "title": "微体系结构",
         "depth": 1,
-        "line": 59,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "x86 的实现细节：CISC 的外壳与 RISC 的内核",
+        "title": "x86 解码与微操作",
         "depth": 1,
-        "line": 68,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "CISC：以 IA32 为例",
+        "title": "复杂指令集",
         "depth": 1,
-        "line": 87,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "RISC：以 MIPS 为例",
+        "title": "载入与存储架构",
         "depth": 1,
-        "line": 103,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "CISC 与 RISC：一场已经结束的争论",
+        "title": "比较实现的尺度",
         "depth": 1,
-        "line": 122,
+        "line": 14,
         "id": 6
        },
        {
-        "title": "顺序执行 CPU 的实现",
-        "line": 150,
+        "title": "顺序数据通路",
+        "line": 16,
         "id": 7
        },
        {
-        "title": "基准设计图：一个顺序执行的 MIPS 处理器",
+        "title": "寄存器、运算器与存储器",
         "depth": 1,
-        "line": 154,
+        "line": 18,
         "id": 8
        },
        {
-        "title": "时序模型：时钟周期由什么决定",
+        "title": "临界路径与时钟周期",
         "depth": 1,
-        "line": 206,
+        "line": 20,
         "id": 9
        },
        {
-        "title": "指令执行的六个阶段",
+        "title": "一条指令的六项工作",
         "depth": 1,
-        "line": 229,
+        "line": 26,
         "id": 10
        },
        {
-        "title": "两个例子：addq 与 movq",
+        "title": "运算与访存指令的差别",
         "depth": 1,
-        "line": 261,
+        "line": 35,
         "id": 11
        },
        {
-        "title": "顺序执行处理器的问题",
+        "title": "单周期的限制",
         "depth": 1,
-        "line": 289,
+        "line": 37,
         "id": 12
        },
        {
-        "title": "Y86-64 指令集：本章的教学 ISA",
-        "line": 304,
+        "title": "Y86-64",
+        "line": 39,
         "id": 13
        },
        {
-        "title": "为什么教学用 Y86-64",
+        "title": "简化模型",
         "depth": 1,
-        "line": 308,
+        "line": 41,
         "id": 14
        },
        {
-        "title": "程序员可见状态",
+        "title": "可见状态",
         "depth": 1,
-        "line": 318,
+        "line": 43,
         "id": 15
        },
        {
-        "title": "指令集与编码",
+        "title": "字段与长度",
         "depth": 1,
-        "line": 336,
+        "line": 47,
         "id": 16
        },
        {
-        "title": "每条指令的六阶段行为",
+        "title": "阶段行为对照",
         "depth": 1,
-        "line": 413,
+        "line": 62,
         "id": 17
        },
        {
-        "title": "语义细节辨析",
+        "title": "有效地址与写回优先级",
         "depth": 1,
-        "line": 435,
+        "line": 79,
         "id": 18
        },
        {
-        "title": "流水线原理（Principle of Pipeline）",
-        "line": 465,
+        "title": "流水线",
+        "line": 81,
         "id": 19
        },
        {
-        "title": "现实世界的流水线：洗车",
+        "title": "不同指令的重叠",
         "depth": 1,
-        "line": 467,
+        "line": 83,
         "id": 20
        },
        {
-        "title": "量化原型：从 3.12 GIPS 到 8.33 GIPS",
+        "title": "周期与吞吐量算例",
         "depth": 1,
-        "line": 490,
+        "line": 85,
         "id": 21
        },
        {
-        "title": "流水线图",
+        "title": "时空图",
         "depth": 1,
-        "line": 528,
+        "line": 94,
         "id": 22
        },
        {
-        "title": "局限性之一：不一致的延迟",
+        "title": "不均衡的代价",
         "depth": 1,
-        "line": 566,
+        "line": 104,
         "id": 23
        },
        {
-        "title": "局限性之二：流水线寄存器的开销",
+        "title": "寄存器开销与深度",
         "depth": 1,
-        "line": 585,
+        "line": 106,
         "id": 24
        },
        {
-        "title": "插入流水线寄存器",
+        "title": "级间寄存器",
         "depth": 1,
-        "line": 601,
+        "line": 108,
         "id": 25
        },
        {
-        "title": "典型的 5 阶段流水线",
+        "title": "五级 PIPE",
         "depth": 1,
-        "line": 633,
+        "line": 110,
         "id": 26
        },
        {
-        "title": "流水线冒险与解决",
-        "line": 665,
+        "title": "流水线冒险",
+        "line": 112,
         "id": 27
        },
        {
-        "title": "数据相关性：写后读（RAW）",
+        "title": "真数据依赖",
         "depth": 1,
-        "line": 675,
+        "line": 114,
         "id": 28
        },
        {
-        "title": "旁路（转发）",
+        "title": "旁路与优先级",
         "depth": 1,
-        "line": 716,
+        "line": 118,
         "id": 29
        },
        {
-        "title": "加载-使用冒险：唯一必须停顿的数据冒险",
+        "title": "加载后立即使用",
         "depth": 1,
-        "line": 763,
+        "line": 120,
         "id": 30
        },
        {
-        "title": "控制相关性",
+        "title": "控制依赖",
         "depth": 1,
-        "line": 802,
+        "line": 137,
         "id": 31
        },
        {
-        "title": "编译器的静态预测：__builtin_expect 与 likely/unlikely",
+        "title": "编译器的分支提示",
         "depth": 1,
-        "line": 852,
+        "line": 141,
         "id": 32
        },
        {
-        "title": "用条件传送消除分支：absdiff",
+        "title": "分支与条件传送",
         "depth": 1,
-        "line": 905,
+        "line": 143,
         "id": 33
        },
        {
-        "title": "真实处理器上的分支预测：rep; ret",
+        "title": "返回地址预测",
         "depth": 1,
-        "line": 940,
+        "line": 145,
         "id": 34
        },
        {
         "title": "结构冒险",
         "depth": 1,
-        "line": 960,
+        "line": 147,
         "id": 35
        },
        {
-        "title": "流水线中的异常与精确异常",
-        "line": 975,
+        "title": "精确异常",
+        "line": 149,
         "id": 36
        },
        {
-        "title": "什么叫\"精确的\"异常",
+        "title": "精确状态",
         "depth": 1,
-        "line": 977,
+        "line": 151,
         "id": 37
        },
        {
-        "title": "状态码的传播与异常优先级",
+        "title": "按指令年龄仲裁",
         "depth": 1,
-        "line": 989,
+        "line": 153,
         "id": 38
        },
        {
-        "title": "保证精确性靠的是状态门控，而不是\"清空流水线\"",
+        "title": "阻止错误路径写入",
         "depth": 1,
-        "line": 999,
+        "line": 155,
         "id": 39
        },
        {
+        "title": "用控制方程表达冒险",
+        "line": 157,
+        "id": 46,
+        "depth": 1
+       },
+       {
         "title": "现代处理器",
-        "line": 1014,
+        "line": 179,
         "id": 40
        },
        {
-        "title": "CPI 与停顿代价",
+        "title": "CPI 与运行时间",
         "depth": 1,
-        "line": 1016,
+        "line": 181,
         "id": 41
        },
        {
         "title": "多发射与超标量",
         "depth": 1,
-        "line": 1033,
+        "line": 186,
         "id": 42
        },
        {
         "title": "乱序执行与寄存器重命名",
         "depth": 1,
-        "line": 1065,
+        "line": 188,
         "id": 43
        },
        {
-        "title": "动态分支预测的演进",
+        "title": "动态分支预测",
         "depth": 1,
-        "line": 1076,
+        "line": 190,
         "id": 44
        },
        {
-        "title": "哪些技术属于流水线，哪些不属于",
+        "title": "并行机制的区别",
         "depth": 1,
-        "line": 1092,
+        "line": 192,
         "id": 45
        },
        {
-        "title": "从 ISA 到微体系结构：HCL 与课程实验",
-        "line": 1109,
-        "id": 46
-       },
-       {
-        "title": "复习提纲（知识结构）",
-        "line": 1125,
-        "id": 47
+        "title": "从依赖定位瓶颈",
+        "line": 194,
+        "id": 47,
+        "depth": 1
        }
       ],
       "summary": "把取指、译码、执行、访存和写回重叠起来能提高吞吐。相邻指令依赖同一份数据时，流水线需要转发或停顿。"
@@ -13166,307 +13709,308 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/06.存储器层次结构.md",
       "items": [
        {
-        "title": "存储技术：半导体存储器",
-        "line": 20,
+        "title": "半导体存储器",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "存储器的抽象与寻址（回顾）",
+        "title": "地址、数据与访问粒度",
         "depth": 1,
-        "line": 22,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "总线与内存读写事务",
+        "title": "读写事务",
         "depth": 1,
-        "line": 35,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "随机访问存储器：SRAM 与 DRAM 的存储单元",
+        "title": "SRAM 与 DRAM 的单元",
         "depth": 1,
-        "line": 81,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "DRAM 芯片的内部组织与行列寻址",
+        "title": "芯片的行列组织",
         "depth": 1,
-        "line": 103,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "内存模块（内存条）",
+        "title": "行命中、行冲突与刷新",
         "depth": 1,
-        "line": 149,
-        "id": 5
-       },
-       {
-        "title": "增强型 DRAM：SDRAM 与 DDR",
-        "depth": 1,
-        "line": 172,
-        "id": 6
-       },
-       {
-        "title": "SRAM 与 DRAM 的对比",
-        "depth": 1,
-        "line": 189,
-        "id": 7
-       },
-       {
-        "title": "非易失存储器",
-        "depth": 1,
-        "line": 212,
-        "id": 8
-       },
-       {
-        "title": "补充：DRAM 为什么慢——三条物理限制",
-        "depth": 1,
-        "line": 233,
+        "line": 18,
         "id": 9
        },
        {
-        "title": "磁盘存储",
-        "line": 243,
+        "title": "内存条、rank 与通道",
+        "depth": 1,
+        "line": 20,
+        "id": 5
+       },
+       {
+        "title": "SDRAM、DDR 与带宽",
+        "depth": 1,
+        "line": 22,
+        "id": 6
+       },
+       {
+        "title": "容量、延迟与成本",
+        "depth": 1,
+        "line": 28,
+        "id": 7
+       },
+       {
+        "title": "非易失存储",
+        "depth": 1,
+        "line": 35,
+        "id": 8
+       },
+       {
+        "title": "机械磁盘",
+        "line": 37,
         "id": 10
        },
        {
-        "title": "磁盘的机械结构",
+        "title": "磁头与盘片",
         "depth": 1,
-        "line": 247,
+        "line": 39,
         "id": 11
        },
        {
-        "title": "几何：盘片、盘面、磁道、扇区、柱面",
+        "title": "磁道、扇区与柱面",
         "depth": 1,
-        "line": 251,
+        "line": 41,
         "id": 12
        },
        {
-        "title": "容量：密度因素、多区记录与计算公式",
+        "title": "容量计算",
         "depth": 1,
-        "line": 288,
+        "line": 43,
         "id": 13
        },
        {
-        "title": "磁盘访问时间",
+        "title": "随机读的延迟分解",
         "depth": 1,
-        "line": 318,
+        "line": 45,
         "id": 14
        },
        {
-        "title": "补充：机械结构的物理极限",
+        "title": "延迟与吞吐量",
         "depth": 1,
-        "line": 348,
+        "line": 57,
         "id": 15
        },
        {
-        "title": "逻辑磁盘块：控制器提供的一层间接",
+        "title": "逻辑块地址",
         "depth": 1,
-        "line": 358,
+        "line": 59,
         "id": 16
        },
        {
-        "title": "固态硬盘（SSD）",
-        "line": 373,
+        "title": "固态硬盘",
+        "line": 61,
         "id": 17
        },
        {
-        "title": "结构与组织",
+        "title": "控制器、通道与闪存",
         "depth": 1,
-        "line": 377,
+        "line": 63,
         "id": 18
        },
        {
-        "title": "读写与擦除的单位、寿命",
+        "title": "页编程与块擦除",
         "depth": 1,
-        "line": 405,
+        "line": 65,
         "id": 19
        },
        {
-        "title": "为什么随机写慢",
+        "title": "随机写与局部更新",
         "depth": 1,
-        "line": 418,
+        "line": 67,
         "id": 20
        },
        {
-        "title": "补充：垃圾回收、写放大与磨损均衡的因果链",
+        "title": "回收、写放大与磨损均衡",
         "depth": 1,
-        "line": 439,
+        "line": 69,
         "id": 21
        },
        {
-        "title": "补充：闪存单元的类型 SLC / MLC / TLC / QLC（课件之外）",
+        "title": "SLC、MLC、TLC 与 QLC",
         "depth": 1,
-        "line": 451,
+        "line": 75,
         "id": 22
        },
        {
-        "title": "与磁盘之间的取舍",
+        "title": "HDD 与 SSD 的负载差异",
         "depth": 1,
-        "line": 464,
+        "line": 77,
         "id": 23
        },
        {
-        "title": "存储系统与 I/O 总线",
-        "line": 480,
+        "title": "I/O 总线与 DMA",
+        "line": 79,
         "id": 24
        },
        {
-        "title": "I/O 总线的组织结构",
+        "title": "控制路径与数据路径",
         "depth": 1,
-        "line": 482,
+        "line": 81,
         "id": 25
        },
        {
-        "title": "读一个磁盘扇区的三步：端口、DMA 与中断",
+        "title": "请求、DMA 与完成通知",
         "depth": 1,
-        "line": 514,
+        "line": 83,
         "id": 26
        },
        {
-        "title": "局部性原理",
-        "line": 533,
+        "title": "局部性",
+        "line": 89,
         "id": 27
        },
        {
-        "title": "问题的提出：内存的访问速度慢",
+        "title": "延迟、带宽与工作集",
         "depth": 1,
-        "line": 535,
+        "line": 91,
         "id": 28
        },
        {
-        "title": "局部性原理",
+        "title": "时间与空间局部性",
         "depth": 1,
-        "line": 549,
+        "line": 93,
         "id": 29
        },
        {
-        "title": "程序中的局部性特征",
+        "title": "指令和数据的局部性",
         "depth": 1,
-        "line": 558,
+        "line": 95,
         "id": 30
        },
        {
-        "title": "局部性的定性分析",
+        "title": "从下标推导步长",
         "depth": 1,
-        "line": 577,
+        "line": 97,
         "id": 31
        },
        {
-        "title": "补充：局部性为什么普遍存在",
+        "title": "复用距离",
         "depth": 1,
-        "line": 615,
+        "line": 114,
         "id": 32
        },
        {
-        "title": "存储器层次结构",
-        "line": 627,
+        "title": "存储器层次",
+        "line": 116,
         "id": 33
        },
        {
-        "title": "三条基本且持久的性质",
+        "title": "构造层次的三个条件",
         "depth": 1,
-        "line": 629,
+        "line": 120,
         "id": 34
        },
        {
-        "title": "存储器层次结构：L0 – L5",
+        "title": "从寄存器到外存",
         "depth": 1,
-        "line": 639,
+        "line": 122,
         "id": 35
        },
        {
-        "title": "缓存（Cache）的一般定义",
+        "title": "缓存的抽象",
         "depth": 1,
-        "line": 672,
+        "line": 124,
         "id": 36
        },
        {
-        "title": "为什么存储器层次结构有效",
+        "title": "为什么少量快存储有效",
         "depth": 1,
-        "line": 682,
+        "line": 126,
         "id": 37
        },
        {
-        "title": "缓存的基本概念：块、命中、未命中、放置与替换",
+        "title": "放置、查找与替换",
         "depth": 1,
-        "line": 692,
+        "line": 128,
         "id": 38
        },
        {
-        "title": "补充：为什么以\"块\"为单位搬运",
+        "title": "传输单位为什么大于请求",
         "depth": 1,
-        "line": 723,
+        "line": 130,
         "id": 39
        },
        {
-        "title": "缓存未命中的三种类型",
+        "title": "三类未命中",
         "depth": 1,
-        "line": 733,
+        "line": 132,
         "id": 40
        },
        {
-        "title": "层次结构中的各种缓存案例",
+        "title": "不同层缓存的对象",
         "depth": 1,
-        "line": 745,
+        "line": 138,
         "id": 41
        },
        {
-        "title": "性能的量化指标（属高速缓存部分）",
+        "title": "平均访问时间",
         "depth": 1,
-        "line": 771,
+        "line": 147,
         "id": 42
        },
        {
-        "title": "存储技术趋势",
-        "line": 793,
+        "title": "存储系统的性能瓶颈",
+        "line": 149,
         "id": 43
        },
        {
-        "title": "三类技术的趋势表（1980–2010）",
+        "title": "容量、带宽与延迟的独立变化",
         "depth": 1,
-        "line": 795,
+        "line": 151,
         "id": 44
        },
        {
-        "title": "CPU 时钟速率与 2003 年的功耗墙",
+        "title": "功耗墙",
         "depth": 1,
-        "line": 830,
+        "line": 153,
         "id": 45
        },
        {
-        "title": "CPU 与内存之间的性能\"鸿沟\"",
+        "title": "内存墙",
         "depth": 1,
-        "line": 848,
+        "line": 155,
         "id": 46
        },
        {
-        "title": "两种\"墙\"的辨析与本章小结",
+        "title": "判断受哪一项限制",
         "depth": 1,
-        "line": 867,
+        "line": 157,
         "id": 47
        },
        {
-        "title": "补充：当代的延续（课件之外）",
+        "title": "多核与 NUMA",
         "depth": 1,
-        "line": 886,
+        "line": 159,
         "id": 48
        },
        {
-        "title": "术语对照与知识点辨析",
-        "line": 894,
-        "id": 49
+        "title": "存储术语",
+        "line": 161,
+        "id": 49,
+        "depth": 1
        },
        {
-        "title": "术语对照",
+        "title": "速率和等待时间",
         "depth": 1,
-        "line": 896,
+        "line": 163,
         "id": 50
        },
        {
-        "title": "几组常见的混淆",
+        "title": "容量与实际流量",
         "depth": 1,
-        "line": 916,
+        "line": 165,
         "id": 51
        }
       ],
@@ -13480,230 +14024,230 @@ const routes = [
       "items": [
        {
         "title": "缓存的组织结构",
-        "line": 6,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "基本概念：以\"块\"为传输单元",
+        "title": "块与缓存行",
         "depth": 1,
-        "line": 8,
+        "line": 6,
         "id": 1
        },
        {
-        "title": "缓存设计要回答的四个问题",
+        "title": "放置、查找、替换与写入",
         "depth": 1,
-        "line": 17,
+        "line": 8,
         "id": 2
        },
        {
-        "title": "通用组织结构（S, E, B）",
+        "title": "组数、路数与块大小",
         "depth": 1,
-        "line": 43,
+        "line": 10,
         "id": 3
        },
        {
-        "title": "地址的划分",
+        "title": "地址拆分",
         "depth": 1,
-        "line": 66,
+        "line": 14,
         "id": 4
        },
        {
-        "title": "为什么用\"中间位\"做组索引",
+        "title": "为什么用块号的低位选组",
         "depth": 1,
-        "line": 85,
+        "line": 23,
         "id": 5
        },
        {
         "title": "三种映射方式",
         "depth": 1,
-        "line": 97,
+        "line": 25,
         "id": 6
        },
        {
-        "title": "直接映射（E = 1）",
-        "depth": 2,
-        "line": 107,
+        "title": "直接映射",
+        "depth": 1,
+        "line": 29,
         "id": 7
        },
        {
-        "title": "直接映射缓存模拟",
-        "depth": 2,
-        "line": 140,
+        "title": "直接映射的访问轨迹",
+        "depth": 1,
+        "line": 31,
         "id": 8
        },
        {
-        "title": "E 路组相联（E > 1）",
-        "depth": 2,
-        "line": 156,
+        "title": "组相联",
+        "depth": 1,
+        "line": 39,
         "id": 9
        },
        {
-        "title": "2 路组相联缓存模拟",
-        "depth": 2,
-        "line": 162,
+        "title": "两路组相联的访问轨迹",
+        "depth": 1,
+        "line": 41,
         "id": 10
        },
        {
-        "title": "全相联（S = 1）",
-        "depth": 2,
-        "line": 176,
+        "title": "全相联",
+        "depth": 1,
+        "line": 43,
         "id": 11
        },
        {
-        "title": "替换策略",
+        "title": "替换策略与模拟",
         "depth": 1,
-        "line": 186,
+        "line": 45,
         "id": 12
        },
        {
         "title": "缓存的读与写",
-        "line": 201,
+        "line": 78,
         "id": 13
        },
        {
-        "title": "读缓存：组选择 → 行匹配 → 字抽取",
+        "title": "读命中与跨行访问",
         "depth": 1,
-        "line": 203,
+        "line": 80,
         "id": 14
        },
        {
-        "title": "写缓存：写命中与写不命中的四种组合",
+        "title": "写命中与写未命中",
         "depth": 1,
-        "line": 223,
+        "line": 82,
         "id": 15
        },
        {
-        "title": "写策略与数据一致性",
+        "title": "副本一致性与伪共享",
         "depth": 1,
-        "line": 250,
+        "line": 93,
         "id": 16
        },
        {
-        "title": "缓存性能的度量",
-        "line": 256,
+        "title": "缓存性能",
+        "line": 95,
         "id": 17
        },
        {
-        "title": "三个基本指标",
+        "title": "指标与分母",
         "depth": 1,
-        "line": 258,
+        "line": 97,
         "id": 18
        },
        {
-        "title": "平均访存时间与\"99% 命中率是 97% 的两倍\"",
+        "title": "平均访问时间",
         "depth": 1,
-        "line": 287,
+        "line": 99,
         "id": 19
        },
        {
-        "title": "影响缓存性能的因素",
+        "title": "时间与并行性",
         "depth": 1,
-        "line": 298,
+        "line": 107,
         "id": 20
        },
        {
-        "title": "三类不命中及其对策",
+        "title": "三类未命中与对策",
         "depth": 1,
-        "line": 308,
+        "line": 109,
         "id": 21
        },
        {
-        "title": "块大小的取舍",
+        "title": "缓存行大小的取舍",
         "depth": 1,
-        "line": 316,
+        "line": 115,
         "id": 22
        },
        {
-        "title": "用局部性写出缓存友好的代码",
-        "line": 329,
+        "title": "面向局部性的代码",
+        "line": 117,
         "id": 23
        },
        {
-        "title": "四条原则",
+        "title": "判断热循环的访问模式",
         "depth": 1,
-        "line": 331,
+        "line": 119,
         "id": 24
        },
        {
-        "title": "C 数组的布局与\"行 / 列\"不命中率",
+        "title": "按行与按列扫描",
         "depth": 1,
-        "line": 342,
+        "line": 121,
         "id": 25
        },
        {
         "title": "矩阵乘法的循环顺序",
         "depth": 1,
-        "line": 353,
+        "line": 123,
         "id": 26
        },
        {
-        "title": "分块（blocking）",
+        "title": "分块代码",
         "depth": 1,
-        "line": 459,
+        "line": 133,
         "id": 27
        },
        {
-        "title": "分块为什么有效：把内在的时间局部性兑现出来",
+        "title": "工作集与块边长",
         "depth": 1,
-        "line": 532,
+        "line": 164,
         "id": 28
        },
        {
-        "title": "循环展开与数据对齐",
+        "title": "循环展开与对齐",
         "depth": 1,
-        "line": 542,
+        "line": 166,
         "id": 29
        },
        {
         "title": "存储器山",
-        "line": 549,
+        "line": 168,
         "id": 30
        },
        {
-        "title": "定义",
+        "title": "两个自变量",
         "depth": 1,
-        "line": 551,
+        "line": 170,
         "id": 31
        },
        {
-        "title": "测量方法",
+        "title": "测量内核",
         "depth": 1,
-        "line": 555,
+        "line": 172,
         "id": 32
        },
        {
-        "title": "图的读法",
+        "title": "如何读图",
         "depth": 1,
-        "line": 587,
+        "line": 187,
         "id": 33
        },
        {
-        "title": "从存储器山得到的工程结论",
+        "title": "从测量回到代码",
         "depth": 1,
-        "line": 630,
+        "line": 189,
         "id": 34
        },
        {
-        "title": "真实处理器的缓存层次：以酷睿 i7 为例",
-        "line": 638,
+        "title": "多级缓存实例",
+        "line": 191,
         "id": 35
        },
        {
-        "title": "参数",
+        "title": "容量与组数",
         "depth": 1,
-        "line": 640,
+        "line": 193,
         "id": 36
        },
        {
-        "title": "L1 / L2 / L3 的分工",
+        "title": "各级分工",
         "depth": 1,
-        "line": 664,
+        "line": 201,
         "id": 37
        },
        {
-        "title": "这些数字在程序上的投影",
+        "title": "从配置推到访问行为",
         "depth": 1,
-        "line": 672,
+        "line": 203,
         "id": 38
        }
       ],
@@ -13720,331 +14264,332 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/08.链接.md",
       "items": [
        {
-        "title": "链接器的作用与编译器驱动程序",
-        "line": 19,
+        "title": "链接器与编译器驱动",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "贯穿全章的示例程序",
+        "title": "贯穿示例",
         "depth": 1,
-        "line": 21,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "编译器驱动程序：四个阶段",
+        "title": "分离编译与最终链接",
         "depth": 1,
-        "line": 58,
+        "line": 39,
         "id": 2
        },
        {
-        "title": "链接时实际拼进来的东西：启动代码与 -lc",
+        "title": "启动代码与标准库",
         "depth": 1,
-        "line": 82,
+        "line": 49,
         "id": 3
        },
        {
-        "title": "为什么需要链接",
+        "title": "两项核心工作",
         "depth": 1,
-        "line": 110,
+        "line": 51,
         "id": 4
        },
        {
-        "title": "分离编译为什么可行：三个工具的分工",
+        "title": "翻译单元的边界",
         "depth": 1,
-        "line": 117,
+        "line": 54,
         "id": 5
        },
        {
         "title": "目标文件与 ELF",
-        "line": 131,
+        "line": 56,
         "id": 6
        },
        {
-        "title": "三种目标文件",
+        "title": "三类文件",
         "depth": 1,
-        "line": 133,
+        "line": 58,
         "id": 7
        },
        {
-        "title": "ELF 的两套视图：节与段",
+        "title": "节与段",
         "depth": 1,
-        "line": 143,
+        "line": 66,
         "id": 8
        },
        {
-        "title": "各个节的作用",
+        "title": "常见节",
         "depth": 1,
-        "line": 171,
+        "line": 68,
         "id": 9
        },
        {
-        "title": "符号、符号表与三类符号",
+        "title": "局部、全局与未定义引用",
         "depth": 1,
-        "line": 189,
+        "line": 80,
         "id": 10
        },
        {
-        "title": "符号表结构 Elf64_Symbol 与 readelf 输出",
+        "title": "读懂符号表",
         "depth": 1,
-        "line": 207,
+        "line": 82,
         "id": 11
        },
        {
         "title": "符号解析",
-        "line": 258,
+        "line": 84,
         "id": 12
        },
        {
-        "title": "强符号与弱符号",
+        "title": "强、弱与局部绑定",
         "depth": 1,
-        "line": 262,
+        "line": 86,
         "id": 13
        },
        {
-        "title": "链接器的三条规则",
+        "title": "解析规则",
         "depth": 1,
-        "line": 277,
+        "line": 88,
         "id": 14
        },
        {
-        "title": "链接器谜题",
+        "title": "同名不保证类型一致",
         "depth": 1,
-        "line": 285,
+        "line": 90,
         "id": 15
        },
        {
-        "title": "COMMON 符号与 -fcommon / -fno-common",
+        "title": "暂定定义与 COMMON",
         "depth": 1,
-        "line": 303,
+        "line": 92,
         "id": 16
        },
        {
-        "title": "头文件与预处理",
+        "title": "头文件保护的作用域",
         "depth": 1,
-        "line": 326,
+        "line": 94,
         "id": 17
        },
        {
-        "title": "使用全局变量的建议",
+        "title": "缩小导出范围",
         "depth": 1,
-        "line": 367,
+        "line": 96,
         "id": 18
        },
        {
-        "title": "静态库：带索引的归档",
+        "title": "静态库归档",
         "depth": 1,
-        "line": 374,
+        "line": 98,
         "id": 19
        },
        {
-        "title": "解析外部符号的算法与库的顺序",
+        "title": "顺序扫描与循环依赖",
         "depth": 1,
-        "line": 398,
+        "line": 109,
         "id": 20
        },
        {
-        "title": "查看符号与重定位信息的工具",
+        "title": "定位未解决符号",
         "depth": 1,
-        "line": 429,
+        "line": 113,
         "id": 21
        },
        {
         "title": "重定位",
-        "line": 467,
+        "line": 115,
         "id": 22
        },
        {
-        "title": "重定位的两步",
+        "title": "布局与修补",
         "depth": 1,
-        "line": 471,
+        "line": 117,
         "id": 23
        },
        {
-        "title": "重定位条目 Elf64_Rela",
+        "title": "Elf64_Rela 字段",
         "depth": 1,
-        "line": 489,
+        "line": 119,
         "id": 24
        },
        {
-        "title": "重定位类型：零扩展、符号扩展与 64 位绝对地址",
+        "title": "x86-64 常见重定位",
         "depth": 1,
-        "line": 507,
+        "line": 121,
         "id": 25
        },
        {
-        "title": "算例一：.text 中的相对引用",
+        "title": "相对调用算例",
         "depth": 1,
-        "line": 530,
+        "line": 129,
         "id": 26
        },
        {
-        "title": "\"相对于下一条指令\"与 $S+A-P$ 的等价",
+        "title": "为什么加数是负四",
         "depth": 1,
-        "line": 579,
+        "line": 135,
         "id": 27
        },
        {
-        "title": "算例二：.data 与绝对引用",
+        "title": "绝对引用算例",
         "depth": 1,
-        "line": 597,
+        "line": 137,
         "id": 28
        },
        {
-        "title": "可执行目标文件与加载",
-        "line": 622,
+        "title": "装载",
+        "line": 139,
         "id": 29
        },
        {
-        "title": "可执行文件内的布局",
+        "title": "可执行文件的布局",
         "depth": 1,
-        "line": 624,
+        "line": 141,
         "id": 30
        },
        {
-        "title": "运行时的内存映像",
+        "title": "进程的运行时视图",
         "depth": 1,
-        "line": 643,
+        "line": 143,
         "id": 31
        },
        {
-        "title": "加载器的工作",
+        "title": "execve 与加载器",
         "depth": 1,
-        "line": 671,
+        "line": 145,
         "id": 32
        },
        {
-        "title": "位置无关代码与地址空间布局随机化",
+        "title": "PIC、PIE 与随机化",
         "depth": 1,
-        "line": 687,
+        "line": 147,
         "id": 33
        },
        {
         "title": "共享库与动态链接",
-        "line": 695,
+        "line": 149,
         "id": 34
        },
        {
-        "title": "静态库的缺点",
+        "title": "从归档到共享对象",
         "depth": 1,
-        "line": 697,
+        "line": 151,
         "id": 35
        },
        {
-        "title": "构造与使用共享库",
+        "title": "构建与使用共享库",
         "depth": 1,
-        "line": 708,
+        "line": 153,
         "id": 36
        },
        {
-        "title": "加载期动态链接",
+        "title": "装载期解析",
         "depth": 1,
-        "line": 724,
+        "line": 165,
         "id": 37
        },
        {
-        "title": "运行期动态链接：dlopen",
+        "title": "运行期选择实现",
         "depth": 1,
-        "line": 740,
+        "line": 167,
         "id": 38
        },
        {
-        "title": "为什么共享库必须是 PIC",
+        "title": "位置无关寻址",
         "depth": 1,
-        "line": 787,
+        "line": 201,
         "id": 39
        },
        {
-        "title": "PIC 的数据引用：全局偏移表（GOT）",
+        "title": "GOT 与数据引用",
         "depth": 1,
-        "line": 796,
+        "line": 205,
         "id": 40
        },
        {
-        "title": "PIC 的函数调用：PLT 与延迟绑定",
+        "title": "PLT 与延迟绑定",
         "depth": 1,
-        "line": 818,
+        "line": 207,
         "id": 41
        },
        {
-        "title": "延迟绑定的现代形态：RELRO 与 -z now",
+        "title": "立即绑定与 RELRO",
         "depth": 1,
-        "line": 872,
+        "line": 209,
         "id": 42
        },
        {
-        "title": "静态库与共享库的权衡",
+        "title": "选择链接方式",
         "depth": 1,
-        "line": 890,
+        "line": 211,
         "id": 43
        },
        {
-        "title": "符号介入与链接安全",
+        "title": "符号可见性与接口",
         "depth": 1,
-        "line": 905,
+        "line": 217,
         "id": 44
        },
        {
-        "title": "库打桩",
-        "line": 927,
+        "title": "测试替身与调用观测",
+        "line": 219,
         "id": 45
        },
        {
-        "title": "示例程序",
+        "title": "观测目标",
         "depth": 1,
-        "line": 936,
+        "line": 221,
         "id": 46
        },
        {
-        "title": "编译期打桩：用 C 预处理器",
+        "title": "编译期替换",
         "depth": 1,
-        "line": 956,
+        "line": 223,
         "id": 47
        },
        {
-        "title": "链接期打桩：链接器的 --wrap",
+        "title": "链接期包装",
         "depth": 1,
-        "line": 1005,
+        "line": 225,
         "id": 48
        },
        {
-        "title": "加载/运行期打桩：LD_PRELOAD",
+        "title": "装载期解析与限制",
         "depth": 1,
-        "line": 1053,
+        "line": 242,
         "id": 49
        },
        {
-        "title": "三种打桩方式的对比",
+        "title": "替换边界",
         "depth": 1,
-        "line": 1108,
+        "line": 244,
         "id": 50
        },
        {
-        "title": "链接相关的工具与实践",
-        "line": 1120,
+        "title": "构建排错",
+        "line": 246,
         "id": 51
        },
        {
-        "title": "工具箱",
+        "title": "检查对象与依赖",
         "depth": 1,
-        "line": 1122,
+        "line": 248,
         "id": 52
        },
        {
-        "title": "gcc 常用选项与库的命名规则",
+        "title": "选项各自的阶段",
         "depth": 1,
-        "line": 1137,
+        "line": 257,
         "id": 53
        },
        {
-        "title": "Makefile：把编译与链接规则写下来",
+        "title": "Makefile 的依赖图",
         "depth": 1,
-        "line": 1166,
+        "line": 259,
         "id": 54
        },
        {
-        "title": "小结",
-        "line": 1198,
-        "id": 55
+        "title": "声明、定义、装载和调用",
+        "line": 273,
+        "id": 55,
+        "depth": 1
        }
       ],
       "summary": "链接先确定每个符号引用指向哪一定义，再按最终布局修正地址。声明可让编译通过，缺少定义仍会在链接阶段暴露。"
@@ -14061,441 +14606,441 @@ const routes = [
         "id": 0
        },
        {
-        "title": "为什么需要异常控制流",
+        "title": "事件驱动的控制转移",
         "depth": 1,
-        "line": 17,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "为什么硬件不干脆用\"轮询\"",
-        "depth": 2,
-        "line": 27,
+        "title": "轮询和中断",
+        "depth": 1,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "异常",
-        "line": 43,
-        "id": 3
+        "title": "异常的类型",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "异常的定义与三种去向",
+        "title": "保存的执行位置",
         "depth": 1,
-        "line": 45,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "异常表、异常号与处理程序",
+        "title": "同步性与返回语义",
         "depth": 1,
-        "line": 67,
-        "id": 5
-       },
-       {
-        "title": "异常的分类",
-        "depth": 1,
-        "line": 87,
+        "line": 12,
         "id": 6
        },
        {
-        "title": "x86-64 上被点名的异常",
+        "title": "异常向量与 IDT",
         "depth": 1,
-        "line": 104,
+        "line": 19,
+        "id": 5
+       },
+       {
+        "title": "x86 异常与 Linux 信号",
+        "depth": 1,
+        "line": 21,
         "id": 7
        },
        {
-        "title": "系统调用的精确说明",
+        "title": "缺页重试与非法访问",
         "depth": 1,
-        "line": 125,
-        "id": 8
-       },
-       {
-        "title": "从 __open 看系统调用的实现",
-        "depth": 2,
-        "line": 146,
-        "id": 9
-       },
-       {
-        "title": "故障的两个范例：可修复的缺页与不可修复的非法访问",
-        "depth": 1,
-        "line": 163,
+        "line": 28,
         "id": 10
        },
        {
-        "title": "#GP 与 #PF 的分工（一个容易写错的地方）",
-        "depth": 2,
-        "line": 199,
+        "title": "一般保护与分页保护",
+        "depth": 1,
+        "line": 30,
         "id": 11
        },
        {
-        "title": "异常 → 信号 → shell 报告的完整链路",
+        "title": "从硬件到父进程的状态",
         "depth": 1,
-        "line": 212,
+        "line": 32,
         "id": 12
        },
        {
-        "title": "异常与中断的历史演变",
+        "title": "系统调用与函数调用",
         "depth": 1,
-        "line": 228,
+        "line": 34,
+        "id": 8
+       },
+       {
+        "title": "从软件中断到专用入口",
+        "depth": 1,
+        "line": 36,
         "id": 13
        },
        {
-        "title": "进程",
-        "line": 237,
-        "id": 14
-       },
-       {
-        "title": "进程的定义与两个关键抽象",
+        "title": "从 open 到内核入口",
         "depth": 1,
-        "line": 239,
-        "id": 15
+        "line": 38,
+        "id": 9
        },
        {
-        "title": "并发与顺序",
+        "title": "错误返回与 errno",
         "depth": 1,
-        "line": 259,
-        "id": 16
-       },
-       {
-        "title": "用户模式与内核模式",
-        "depth": 1,
-        "line": 276,
-        "id": 17
-       },
-       {
-        "title": "硬件视角：特权级环",
-        "depth": 2,
-        "line": 306,
-        "id": 18
-       },
-       {
-        "title": "上下文切换",
-        "depth": 1,
-        "line": 321,
-        "id": 19
-       },
-       {
-        "title": "进程的状态与终止",
-        "depth": 1,
-        "line": 346,
-        "id": 20
-       },
-       {
-        "title": "进程层次与进程树",
-        "depth": 1,
-        "line": 365,
-        "id": 21
-       },
-       {
-        "title": "处理系统调用的错误",
-        "depth": 1,
-        "line": 379,
+        "line": 40,
         "id": 22
        },
        {
-        "title": "fork：调用一次，返回两次",
+        "title": "进程与执行上下文",
+        "line": 42,
+        "id": 14
+       },
+       {
+        "title": "地址空间与执行流",
         "depth": 1,
-        "line": 417,
+        "line": 44,
+        "id": 15
+       },
+       {
+        "title": "并发与并行",
+        "depth": 1,
+        "line": 46,
+        "id": 16
+       },
+       {
+        "title": "用户态与内核态",
+        "depth": 1,
+        "line": 48,
+        "id": 17
+       },
+       {
+        "title": "特权级与受控入口",
+        "depth": 1,
+        "line": 50,
+        "id": 18
+       },
+       {
+        "title": "切换运行中的线程",
+        "depth": 1,
+        "line": 52,
+        "id": 19
+       },
+       {
+        "title": "直接与间接开销",
+        "depth": 1,
+        "line": 54,
+        "id": 33
+       },
+       {
+        "title": "运行、等待与退出",
+        "depth": 1,
+        "line": 56,
+        "id": 20
+       },
+       {
+        "title": "父子关系与 PID",
+        "depth": 1,
+        "line": 63,
+        "id": 21
+       },
+       {
+        "title": "fork 的两条返回路径",
+        "line": 65,
         "id": 23
        },
        {
-        "title": "进程图与拓扑排序",
+        "title": "地址空间、缓冲区与描述符",
         "depth": 1,
-        "line": 467,
+        "line": 69,
+        "id": 70
+       },
+       {
+        "title": "进程图与偏序",
+        "depth": 1,
+        "line": 78,
         "id": 24
        },
        {
-        "title": "三组嵌套 fork 示例",
+        "title": "分支与进程数",
         "depth": 1,
-        "line": 489,
+        "line": 82,
         "id": 25
        },
        {
-        "title": "回收子进程：wait 与 waitpid",
+        "title": "execve 替换程序映像",
         "depth": 1,
-        "line": 551,
+        "line": 84,
+        "id": 29
+       },
+       {
+        "title": "新程序的初始用户栈",
+        "depth": 1,
+        "line": 88,
+        "id": 30
+       },
+       {
+        "title": "waitpid 与状态字",
+        "depth": 1,
+        "line": 90,
         "id": 26
+       },
+       {
+        "title": "区分停止、退出与信号终止",
+        "depth": 1,
+        "line": 102,
+        "id": 71
        },
        {
         "title": "僵尸与孤儿",
         "depth": 1,
-        "line": 681,
+        "line": 104,
         "id": 27
        },
        {
-        "title": "休眠：sleep 与 pause",
+        "title": "启动子进程并取得状态",
         "depth": 1,
-        "line": 735,
-        "id": 28
-       },
-       {
-        "title": "execve：加载并运行程序",
-        "depth": 1,
-        "line": 746,
-        "id": 29
-       },
-       {
-        "title": "新程序启动时栈的结构",
-        "depth": 2,
-        "line": 764,
-        "id": 30
-       },
-       {
-        "title": "示例：用当前环境执行 /bin/ls -lt /usr/include",
-        "depth": 2,
-        "line": 791,
+        "line": 106,
         "id": 31
        },
        {
-        "title": "进程控制 API 一览",
+        "title": "子进程启动失败与程序退出",
         "depth": 1,
-        "line": 806,
+        "line": 136,
+        "id": 72
+       },
+       {
+        "title": "进程控制接口的边界",
+        "depth": 1,
+        "line": 138,
         "id": 32
        },
        {
-        "title": "上下文切换的真实成本",
-        "depth": 1,
-        "line": 828,
-        "id": 33
-       },
-       {
-        "title": "命令解释器（shell）与作业控制",
-        "line": 843,
+        "title": "命令解释器与作业控制",
+        "line": 140,
         "id": 34
        },
        {
-        "title": "shell 与进程层次",
+        "title": "作业和进程的关系",
         "depth": 1,
-        "line": 845,
+        "line": 142,
         "id": 35
        },
        {
-        "title": "一个简单 shell 的实现",
+        "title": "管道命令的执行顺序",
         "depth": 1,
-        "line": 867,
+        "line": 144,
         "id": 36
        },
        {
-        "title": "后台作业的僵尸问题：为什么需要信号",
+        "title": "后台作业的回收",
         "depth": 1,
-        "line": 969,
+        "line": 146,
         "id": 37
        },
        {
-        "title": "进程组",
+        "title": "进程组、会话与控制终端",
         "depth": 1,
-        "line": 987,
+        "line": 148,
         "id": 38
        },
        {
-        "title": "从键盘发送信号",
+        "title": "键盘控制字符",
         "depth": 1,
-        "line": 1009,
+        "line": 150,
         "id": 39
        },
        {
-        "title": "作业控制",
+        "title": "前台、后台和恢复执行",
         "depth": 1,
-        "line": 1017,
+        "line": 152,
         "id": 40
        },
        {
-        "title": "向进程组发送信号",
+        "title": "按进程组发信号",
         "depth": 1,
-        "line": 1057,
+        "line": 154,
         "id": 41
        },
        {
-        "title": "终端与后台作业：SIGTTIN / SIGTTOU",
-        "depth": 2,
-        "line": 1085,
+        "title": "后台终端访问",
+        "depth": 1,
+        "line": 156,
         "id": 42
        },
        {
         "title": "信号",
-        "line": 1096,
+        "line": 158,
         "id": 43
        },
        {
-        "title": "信号的定义与性质",
+        "title": "产生、挂起与递送",
         "depth": 1,
-        "line": 1098,
+        "line": 160,
         "id": 44
        },
        {
-        "title": "发送、接收、挂起与阻塞",
+        "title": "处置与屏蔽字",
         "depth": 1,
-        "line": 1108,
+        "line": 162,
         "id": 45
        },
        {
-        "title": "递交算法：内核在何时、以什么顺序递送信号",
+        "title": "进入与退出处理程序",
         "depth": 1,
-        "line": 1157,
+        "line": 164,
         "id": 46
        },
        {
-        "title": "信号编号与默认动作",
+        "title": "默认动作与不可拦截的信号",
         "depth": 1,
-        "line": 1175,
+        "line": 166,
         "id": 47
        },
        {
-        "title": "安装处理程序：signal 与 sigaction",
+        "title": "普通信号与实时信号",
         "depth": 1,
-        "line": 1217,
-        "id": 48
-       },
-       {
-        "title": "信号 API 一览",
-        "depth": 1,
-        "line": 1240,
-        "id": 49
-       },
-       {
-        "title": "处理程序的语义与嵌套",
-        "depth": 1,
-        "line": 1278,
-        "id": 50
-       },
-       {
-        "title": "阻塞与解除阻塞信号",
-        "depth": 1,
-        "line": 1316,
-        "id": 51
-       },
-       {
-        "title": "编写安全的信号处理程序",
-        "depth": 1,
-        "line": 1336,
-        "id": 52
-       },
-       {
-        "title": "异步信号安全与 SIO 库",
-        "depth": 1,
-        "line": 1358,
-        "id": 53
-       },
-       {
-        "title": "处理程序示例：sigint.c 与 sigintsafe.c",
-        "depth": 1,
-        "line": 1375,
-        "id": 54
-       },
-       {
-        "title": "被信号打断的系统调用",
-        "depth": 1,
-        "line": 1416,
-        "id": 55
-       },
-       {
-        "title": "不能用信号计数：fork14 的错误示例",
-        "depth": 1,
-        "line": 1434,
-        "id": 56
-       },
-       {
-        "title": "显式等待信号：忙等 → pause 竞态 → sigsuspend",
-        "depth": 1,
-        "line": 1494,
-        "id": 57
-       },
-       {
-        "title": "作业表竞态：addjob 与 deletejob",
-        "depth": 1,
-        "line": 1584,
-        "id": 58
-       },
-       {
-        "title": "可移植性与 Signal 包装",
-        "depth": 1,
-        "line": 1659,
-        "id": 59
-       },
-       {
-        "title": "为什么信号是\"软中断\"，以及为什么不排队",
-        "depth": 1,
-        "line": 1681,
+        "line": 175,
         "id": 60
        },
        {
-        "title": "非本地跳转",
-        "line": 1696,
-        "id": 61
-       },
-       {
-        "title": "setjmp / longjmp 的语义与实现",
+        "title": "安装处理程序",
         "depth": 1,
-        "line": 1698,
-        "id": 62
+        "line": 177,
+        "id": 48
        },
        {
-        "title": "标准示例：把错误码从深层调用中直接抛回",
+        "title": "信号集与屏蔽接口",
         "depth": 1,
-        "line": 1733,
-        "id": 63
+        "line": 179,
+        "id": 49
        },
        {
-        "title": "限制：只能在栈规则内有效",
+        "title": "处理期间的屏蔽",
         "depth": 1,
-        "line": 1780,
-        "id": 64
+        "line": 181,
+        "id": 50
        },
        {
-        "title": "volatile 与\"值不确定\"",
+        "title": "异步信号安全",
         "depth": 1,
-        "line": 1815,
-        "id": 65
+        "line": 183,
+        "id": 52
        },
        {
-        "title": "处理程序中的 longjmp：sigsetjmp / siglongjmp",
+        "title": "在处理程序内调用函数",
         "depth": 1,
-        "line": 1845,
-        "id": 66
+        "line": 185,
+        "id": 53
        },
        {
-        "title": "综合示例：按下 Ctrl-C 就重启自己的程序",
+        "title": "最小通知处理程序",
         "depth": 1,
-        "line": 1885,
-        "id": 67
+        "line": 187,
+        "id": 54
        },
        {
-        "title": "非本地跳转在真实系统里的位置",
+        "title": "EINTR 与系统调用重启",
         "depth": 1,
-        "line": 1931,
-        "id": 68
+        "line": 204,
+        "id": 55
        },
        {
-        "title": "容易混淆之处及其机理",
-        "line": 1948,
-        "id": 69
-       },
-       {
-        "title": "fork 与 stdio 缓冲区",
+        "title": "可移植的处置设置",
         "depth": 1,
-        "line": 1950,
-        "id": 70
+        "line": 206,
+        "id": 59
        },
        {
-        "title": "\"停止\"、\"终止\"、\"僵尸\"与\"忽略\"是四件不同的事",
+        "title": "合并通知与批量回收",
         "depth": 1,
-        "line": 1963,
-        "id": 71
+        "line": 208,
+        "id": 56
        },
        {
-        "title": "过程与进程控制中的常见混淆",
+        "title": "pause 的丢失唤醒",
         "depth": 1,
-        "line": 1983,
-        "id": 72
+        "line": 224,
+        "id": 28
        },
        {
-        "title": "信号与异步处理中的常见混淆",
+        "title": "先阻塞再检查",
         "depth": 1,
-        "line": 1999,
+        "line": 228,
+        "id": 51
+       },
+       {
+        "title": "sigsuspend 的原子等待",
+        "depth": 1,
+        "line": 230,
+        "id": 57
+       },
+       {
+        "title": "作业登记与退出的竞态",
+        "depth": 1,
+        "line": 253,
+        "id": 58
+       },
+       {
+        "title": "屏蔽不等于计数",
+        "depth": 1,
+        "line": 255,
         "id": 73
        },
        {
-        "title": "一句话回顾",
+        "title": "非局部跳转",
+        "line": 257,
+        "id": 61
+       },
+       {
+        "title": "setjmp 与 longjmp",
         "depth": 1,
-        "line": 2017,
+        "line": 259,
+        "id": 62
+       },
+       {
+        "title": "局部错误恢复点",
+        "depth": 1,
+        "line": 261,
+        "id": 63
+       },
+       {
+        "title": "栈帧和线程边界",
+        "depth": 1,
+        "line": 276,
+        "id": 64
+       },
+       {
+        "title": "跳转后局部变量的有效性",
+        "depth": 1,
+        "line": 278,
+        "id": 65
+       },
+       {
+        "title": "sigsetjmp 与信号屏蔽字",
+        "depth": 1,
+        "line": 280,
+        "id": 66
+       },
+       {
+        "title": "取消操作与正常清理",
+        "depth": 1,
+        "line": 282,
+        "id": 67
+       },
+       {
+        "title": "适用范围",
+        "depth": 1,
+        "line": 284,
+        "id": 68
+       },
+       {
+        "title": "一个进程的执行轨迹",
+        "line": 286,
+        "id": 69
+       },
+       {
+        "title": "事件、处理者与恢复点",
+        "depth": 1,
+        "line": 288,
         "id": 74
        }
       ],
@@ -14508,601 +15053,602 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/10.虚拟存储器.md",
       "items": [
        {
-        "title": "虚拟存储器基础",
-        "line": 8,
+        "title": "虚拟地址与物理页",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "为什么需要虚拟存储器：一个间接层",
+        "title": "地址间接层",
         "depth": 1,
-        "line": 10,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "地址空间：数据与它的属性要分开",
+        "title": "地址、对象与权限",
         "depth": 1,
-        "line": 30,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "把虚拟存储器当作缓存的工具",
+        "title": "页的后备来源",
         "depth": 1,
-        "line": 61,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "虚拟存储器就是\"磁盘上的一个大数组\"",
-        "depth": 2,
-        "line": 63,
+        "title": "文件页、匿名页和交换空间",
+        "depth": 1,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "DRAM 缓存的组织：一切由巨大的未命中代价决定",
-        "depth": 2,
-        "line": 77,
-        "id": 5
-       },
-       {
-        "title": "页表与 PTE",
-        "depth": 2,
-        "line": 94,
+        "title": "页表与页表项",
+        "depth": 1,
+        "line": 12,
         "id": 6
        },
        {
-        "title": "页命中与缺页",
-        "depth": 2,
-        "line": 122,
+        "title": "命中与故障",
+        "depth": 1,
+        "line": 14,
         "id": 7
        },
        {
-        "title": "虚拟页的三个状态与\"按需清零\"",
-        "depth": 2,
-        "line": 147,
+        "title": "延迟分配与清零",
+        "depth": 1,
+        "line": 21,
         "id": 8
        },
        {
-        "title": "局部性、工作集与抖动",
-        "depth": 2,
-        "line": 157,
+        "title": "页替换的成本",
+        "depth": 1,
+        "line": 23,
+        "id": 5
+       },
+       {
+        "title": "工作集与抖动",
+        "depth": 1,
+        "line": 25,
         "id": 9
        },
        {
-        "title": "把虚拟存储器当作内存管理的工具",
+        "title": "管理、共享与保护",
         "depth": 1,
-        "line": 167,
+        "line": 27,
         "id": 10
        },
        {
-        "title": "简化分配与共享",
-        "depth": 2,
-        "line": 171,
+        "title": "连续地址与共享页",
+        "depth": 1,
+        "line": 29,
         "id": 11
        },
        {
-        "title": "\"能不能搬移\"的问题：搬的是块，不是页",
-        "depth": 2,
-        "line": 176,
+        "title": "物理迁移与对象搬移",
+        "depth": 1,
+        "line": 30,
         "id": 12
        },
        {
-        "title": "简化链接与加载",
-        "depth": 2,
-        "line": 184,
+        "title": "可执行文件装载",
+        "depth": 1,
+        "line": 31,
         "id": 13
        },
        {
-        "title": "把虚拟存储器当作内存保护的工具",
+        "title": "访问保护",
         "depth": 1,
-        "line": 206,
+        "line": 33,
         "id": 14
        },
        {
-        "title": "虚拟存储器小结",
+        "title": "地址空间的独立性",
         "depth": 1,
-        "line": 219,
+        "line": 35,
         "id": 15
        },
        {
         "title": "地址翻译",
-        "line": 228,
+        "line": 37,
         "id": 16
        },
        {
-        "title": "翻译的形式化定义",
+        "title": "页号替换与偏移不变",
         "depth": 1,
-        "line": 230,
+        "line": 39,
         "id": 17
        },
        {
-        "title": "用页表翻译地址：基本过程",
+        "title": "单级页表的寻址",
         "depth": 1,
-        "line": 241,
+        "line": 46,
         "id": 18
        },
        {
-        "title": "TLB：翻译后备缓冲器",
+        "title": "TLB",
         "depth": 1,
-        "line": 270,
+        "line": 48,
         "id": 19
        },
        {
-        "title": "动机",
-        "depth": 2,
-        "line": 272,
+        "title": "缓存地址翻译",
+        "depth": 1,
+        "line": 50,
         "id": 20
        },
        {
-        "title": "访问 TLB",
-        "depth": 2,
-        "line": 282,
+        "title": "组相联 TLB",
+        "depth": 1,
+        "line": 52,
         "id": 21
        },
        {
-        "title": "命中与不命中",
-        "depth": 2,
-        "line": 318,
+        "title": "TLB 未命中与缺页",
+        "depth": 1,
+        "line": 54,
         "id": 22
+       },
+       {
+        "title": "四种访问路径",
+        "depth": 1,
+        "line": 56,
+        "id": 32
        },
        {
         "title": "多级页表",
         "depth": 1,
-        "line": 322,
+        "line": 63,
         "id": 23
        },
        {
-        "title": "单级页表的规模问题",
-        "depth": 2,
-        "line": 324,
+        "title": "单级页表大小",
+        "depth": 1,
+        "line": 65,
         "id": 24
        },
        {
-        "title": "两级页表",
-        "depth": 2,
-        "line": 337,
+        "title": "两级页表与稀疏性",
+        "depth": 1,
+        "line": 67,
         "id": 25
        },
        {
-        "title": "k 级页表的一般形式",
-        "depth": 2,
-        "line": 362,
+        "title": "k 级页表与扇出",
+        "depth": 1,
+        "line": 69,
         "id": 26
        },
        {
-        "title": "硬件与操作系统各自做什么",
+        "title": "x86-64 的四级页表",
         "depth": 1,
-        "line": 387,
-        "id": 27
-       },
-       {
-        "title": "案例研究：简单内存系统与 Intel Core i7 / Linux",
-        "line": 404,
-        "id": 28
-       },
-       {
-        "title": "课件完整算例：简单内存系统",
-        "depth": 1,
-        "line": 406,
-        "id": 29
-       },
-       {
-        "title": "Core i7 的硬件参数",
-        "depth": 1,
-        "line": 481,
+        "line": 71,
         "id": 30
        },
        {
-        "title": "端到端地址翻译流程",
+        "title": "页表项与大页",
         "depth": 1,
-        "line": 500,
-        "id": 31
-       },
-       {
-        "title": "四种组合场景",
-        "depth": 1,
-        "line": 535,
-        "id": 32
-       },
-       {
-        "title": "加速 L1 访问的技巧：虚拟索引、物理标记",
-        "depth": 1,
-        "line": 548,
-        "id": 33
-       },
-       {
-        "title": "i7 的页表项位格式",
-        "depth": 1,
-        "line": 565,
+        "line": 73,
         "id": 34
        },
        {
-        "title": "Linux 侧：地址空间、VMA 与三类缺页",
+        "title": "内核与硬件的分工",
         "depth": 1,
-        "line": 606,
+        "line": 75,
+        "id": 27
+       },
+       {
+        "title": "端到端地址翻译",
+        "line": 77,
+        "id": 28,
+        "depth": 1
+       },
+       {
+        "title": "VPN、TLBI 与 Cache 字段",
+        "depth": 1,
+        "line": 79,
+        "id": 29
+       },
+       {
+        "title": "查表与拼接过程",
+        "depth": 1,
+        "line": 81,
+        "id": 31
+       },
+       {
+        "title": "由容量推位宽",
+        "line": 93,
+        "id": 96,
+        "depth": 1
+       },
+       {
+        "title": "偏移与索引的位宽",
+        "depth": 1,
+        "line": 95,
+        "id": 97
+       },
+       {
+        "title": "多级页表索引",
+        "depth": 1,
+        "line": 97,
+        "id": 99
+       },
+       {
+        "title": "从物理地址定位数据",
+        "depth": 1,
+        "line": 99,
+        "id": 98
+       },
+       {
+        "title": "VIPT 的并行条件",
+        "depth": 1,
+        "line": 101,
+        "id": 33
+       },
+       {
+        "title": "VMA 与缺页处理",
+        "line": 103,
         "id": 35
        },
        {
-        "title": "内存映射与写时复制",
-        "line": 629,
-        "id": 36
+        "title": "文件映射与匿名映射",
+        "line": 111,
+        "id": 36,
+        "depth": 1
        },
        {
-        "title": "什么是内存映射：两种初始化方式",
+        "title": "内容来自哪里",
         "depth": 1,
-        "line": 631,
+        "line": 113,
         "id": 37
        },
        {
-        "title": "共享对象",
+        "title": "MAP_SHARED",
         "depth": 1,
-        "line": 642,
+        "line": 115,
         "id": 38
        },
        {
-        "title": "私有对象与写时复制",
+        "title": "MAP_PRIVATE 与 COW",
         "depth": 1,
-        "line": 655,
+        "line": 116,
         "id": 39
        },
        {
-        "title": "再看 fork 与 execve",
+        "title": "fork 与 exec 的映射变化",
         "depth": 1,
-        "line": 668,
+        "line": 118,
         "id": 40
        },
        {
-        "title": "用户级内存映射接口",
+        "title": "mmap 与 munmap",
         "depth": 1,
-        "line": 691,
+        "line": 120,
         "id": 41
        },
        {
-        "title": "内存映射与 malloc、文件、共享库的关系",
+        "title": "映射与显式读写的选择",
         "depth": 1,
-        "line": 753,
+        "line": 159,
         "id": 42
        },
        {
         "title": "动态内存分配",
-        "line": 766,
+        "line": 161,
         "id": 43
        },
        {
-        "title": "分配器的角色与类型",
+        "title": "页与堆块",
         "depth": 1,
-        "line": 768,
+        "line": 163,
         "id": 44
        },
        {
-        "title": "malloc 与 free 的接口语义",
+        "title": "malloc、calloc、realloc 与 free",
         "depth": 1,
-        "line": 796,
+        "line": 165,
         "id": 45
        },
        {
-        "title": "两套口径：课件的\"字模型\"与教材/本笔记的\"字节模型\"",
+        "title": "利用率与吞吐率",
         "depth": 1,
-        "line": 856,
-        "id": 46
-       },
-       {
-        "title": "分配器的约束与性能指标",
-        "depth": 1,
-        "line": 880,
+        "line": 185,
         "id": 47
        },
        {
-        "title": "碎片",
+        "title": "内部与外部碎片",
         "depth": 1,
-        "line": 908,
+        "line": 187,
         "id": 48
        },
        {
-        "title": "内部碎片（internal fragmentation）",
-        "depth": 2,
-        "line": 912,
+        "title": "内部碎片",
+        "depth": 1,
+        "line": 189,
         "id": 49
        },
        {
-        "title": "外部碎片（external fragmentation）",
-        "depth": 2,
-        "line": 934,
+        "title": "外部碎片",
+        "depth": 1,
+        "line": 191,
         "id": 50
        },
        {
-        "title": "分配器实现要回答的五个问题",
-        "depth": 2,
-        "line": 940,
+        "title": "块的组织方式",
+        "depth": 1,
+        "line": 193,
         "id": 51
        },
        {
-        "title": "跟踪空闲块的四种方法",
+        "title": "字节、对齐与最小块",
         "depth": 1,
-        "line": 947,
+        "line": 195,
+        "id": 46
+       },
+       {
+        "title": "头部与块长",
+        "depth": 1,
+        "line": 202,
+        "id": 54
+       },
+       {
+        "title": "低位标志",
+        "depth": 1,
+        "line": 204,
+        "id": 55
+       },
+       {
+        "title": "块布局",
+        "depth": 1,
+        "line": 206,
+        "id": 56
+       },
+       {
+        "title": "首次、下次与最佳适配",
+        "depth": 1,
+        "line": 213,
+        "id": 57
+       },
+       {
+        "title": "切分的阈值",
+        "depth": 1,
+        "line": 215,
+        "id": 58
+       },
+       {
+        "title": "相邻合并",
+        "depth": 1,
+        "line": 217,
+        "id": 59
+       },
+       {
+        "title": "边界标记的四种情况",
+        "depth": 1,
+        "line": 219,
+        "id": 60
+       },
+       {
+        "title": "四种空闲空间索引",
+        "depth": 1,
+        "line": 226,
         "id": 52
        },
        {
         "title": "隐式空闲链表",
         "depth": 1,
-        "line": 960,
+        "line": 228,
         "id": 53
-       },
-       {
-        "title": "如何知道要释放多少内存：头部",
-        "depth": 2,
-        "line": 962,
-        "id": 54
-       },
-       {
-        "title": "块格式：用最低位存分配标志",
-        "depth": 2,
-        "line": 975,
-        "id": 55
-       },
-       {
-        "title": "堆的实现细节示例",
-        "depth": 2,
-        "line": 993,
-        "id": 56
-       },
-       {
-        "title": "放置策略：如何在空闲块中挑一个",
-        "depth": 2,
-        "line": 1014,
-        "id": 57
-       },
-       {
-        "title": "分割空闲块",
-        "depth": 2,
-        "line": 1030,
-        "id": 58
-       },
-       {
-        "title": "释放与\"假碎片\"：为什么必须合并",
-        "depth": 2,
-        "line": 1044,
-        "id": 59
-       },
-       {
-        "title": "双向合并与边界标记",
-        "depth": 2,
-        "line": 1061,
-        "id": 60
-       },
-       {
-        "title": "分配器策略小结",
-        "depth": 2,
-        "line": 1098,
-        "id": 61
-       },
-       {
-        "title": "隐式空闲链表小结",
-        "depth": 2,
-        "line": 1108,
-        "id": 62
        },
        {
         "title": "显式空闲链表",
         "depth": 1,
-        "line": 1117,
+        "line": 229,
         "id": 63
        },
        {
-        "title": "组织方式",
-        "depth": 2,
-        "line": 1119,
-        "id": 64
-       },
-       {
-        "title": "插入策略：LIFO 还是按地址顺序",
-        "depth": 2,
-        "line": 1138,
-        "id": 65
-       },
-       {
-        "title": "用 LIFO 策略释放的四种情况",
-        "depth": 2,
-        "line": 1153,
-        "id": 66
-       },
-       {
-        "title": "显式空闲链表小结",
-        "depth": 2,
-        "line": 1166,
-        "id": 67
-       },
-       {
-        "title": "分离的空闲链表",
-        "depth": 2,
-        "line": 1173,
+        "title": "分离空闲链表",
+        "depth": 1,
+        "line": 230,
         "id": 68
        },
        {
-        "title": "一个完整的分配器实现（教材 mm.c）",
+        "title": "按地址或大小建立索引",
         "depth": 1,
-        "line": 1198,
+        "line": 231,
+        "id": 64
+       },
+       {
+        "title": "LIFO 与地址序",
+        "depth": 1,
+        "line": 233,
+        "id": 65
+       },
+       {
+        "title": "显式链表合并顺序",
+        "depth": 1,
+        "line": 235,
+        "id": 66
+       },
+       {
+        "title": "大小类与最小块",
+        "depth": 1,
+        "line": 237,
+        "id": 67
+       },
+       {
+        "title": "性能取舍",
+        "depth": 1,
+        "line": 239,
+        "id": 61
+       },
+       {
+        "title": "固定区域分配器",
+        "depth": 1,
+        "line": 241,
         "id": 69
        },
        {
-        "title": "模拟的\"堆\"与 mem_sbrk",
-        "depth": 2,
-        "line": 1236,
+        "title": "分配器的接口约定",
+        "depth": 1,
+        "line": 243,
         "id": 70
        },
        {
-        "title": "初始化：序言块与结尾块",
-        "depth": 2,
-        "line": 1266,
+        "title": "两端哨兵与初始化",
+        "depth": 1,
+        "line": 245,
         "id": 71
        },
        {
-        "title": "扩展堆与合并",
-        "depth": 2,
-        "line": 1286,
-        "id": 72
-       },
-       {
-        "title": "分配与释放",
-        "depth": 2,
-        "line": 1332,
+        "title": "首次适配与块切分",
+        "depth": 1,
+        "line": 275,
         "id": 73
        },
        {
-        "title": "垃圾收集",
+        "title": "常数时间合并",
         "depth": 1,
-        "line": 1403,
+        "line": 297,
+        "id": 72
+       },
+       {
+        "title": "分配器的不变量",
+        "depth": 1,
+        "line": 314,
+        "id": 62
+       },
+       {
+        "title": "垃圾收集",
+        "line": 316,
         "id": 74
        },
        {
-        "title": "前提假设：什么才可以被回收",
-        "depth": 2,
-        "line": 1413,
+        "title": "可达性与存活",
+        "depth": 1,
+        "line": 318,
         "id": 75
        },
        {
-        "title": "用有向图表示内存",
-        "depth": 2,
-        "line": 1422,
+        "title": "对象图与环",
+        "depth": 1,
+        "line": 320,
         "id": 76
        },
        {
-        "title": "四种经典的垃圾收集算法",
-        "depth": 2,
-        "line": 1440,
+        "title": "回收策略",
+        "depth": 1,
+        "line": 322,
         "id": 77
        },
        {
-        "title": "Mark & Sweep 收集器",
-        "depth": 2,
-        "line": 1451,
+        "title": "标记清扫的工作队列",
+        "depth": 1,
+        "line": 329,
         "id": 78
        },
        {
-        "title": "在 C 中实现保守的 Mark & Sweep",
-        "depth": 2,
-        "line": 1484,
+        "title": "保守扫描与分代",
+        "depth": 1,
+        "line": 331,
         "id": 79
        },
        {
-        "title": "与内存相关的错误",
-        "depth": 1,
-        "line": 1506,
+        "title": "内存错误诊断",
+        "line": 333,
         "id": 80
        },
        {
-        "title": "前置知识：C 的运算符优先级",
-        "depth": 2,
-        "line": 1508,
+        "title": "运算符与地址移动",
+        "depth": 1,
+        "line": 335,
         "id": 81
        },
        {
-        "title": "前置知识：C 指针声明的读法",
-        "depth": 2,
-        "line": 1529,
+        "title": "指针声明与容量",
+        "depth": 1,
+        "line": 337,
         "id": 82
        },
        {
-        "title": "七类经典的内存错误",
-        "depth": 2,
-        "line": 1542,
+        "title": "错误类型与原因",
+        "depth": 1,
+        "line": 339,
         "id": 83
        },
        {
-        "title": "定位内存错误的手段",
-        "depth": 2,
-        "line": 1652,
+        "title": "诊断工具",
+        "depth": 1,
+        "line": 348,
         "id": 84
        },
        {
-        "title": "传统内存管理机制：内存分段管理",
-        "line": 1664,
+        "title": "分段与分页",
+        "line": 350,
         "id": 85
        },
        {
-        "title": "分段的思想：一个进程有多个地址空间",
+        "title": "段与段内偏移",
         "depth": 1,
-        "line": 1668,
+        "line": 352,
         "id": 86
        },
        {
         "title": "段寄存器",
         "depth": 1,
-        "line": 1681,
+        "line": 354,
         "id": 87
        },
        {
-        "title": "段描述符表：GDT / LDT / IDT",
+        "title": "GDT、LDT 与 IDT",
         "depth": 1,
-        "line": 1692,
+        "line": 356,
         "id": 88
        },
        {
-        "title": "地址翻译：段选择符 + 段描述符 + 段内偏移",
+        "title": "从逻辑地址到线性地址",
         "depth": 1,
-        "line": 1712,
+        "line": 358,
         "id": 89
        },
        {
-        "title": "IA-32 的保护机制",
+        "title": "特权检查",
         "depth": 1,
-        "line": 1771,
+        "line": 360,
         "id": 90
        },
        {
-        "title": "页式与段式的对照",
+        "title": "长模式下的分段",
         "depth": 1,
-        "line": 1789,
+        "line": 362,
         "id": 91
        },
        {
-        "title": "虚拟存储器的意义与 Linux 的组织",
-        "line": 1804,
-        "id": 92
+        "title": "Linux 地址空间观测",
+        "line": 364,
+        "id": 92,
+        "depth": 1
        },
        {
-        "title": "三大意义",
+        "title": "三个可独立变化的量",
         "depth": 1,
-        "line": 1806,
+        "line": 366,
         "id": 93
        },
        {
-        "title": "Linux 如何组织虚拟内存",
+        "title": "VMA 与进程视图",
         "depth": 1,
-        "line": 1813,
+        "line": 368,
         "id": 94
        },
        {
-        "title": "教学模型与真实 Linux 的四点差别",
+        "title": "堆、栈、共享库与随机化",
         "depth": 1,
-        "line": 1845,
+        "line": 370,
         "id": 95
        },
        {
-        "title": "位宽与地址划分的计算方法",
-        "line": 1857,
-        "id": 96
-       },
-       {
-        "title": "基本换算关系",
+        "title": "跨页访问的边界",
         "depth": 1,
-        "line": 1859,
-        "id": 97
-       },
-       {
-        "title": "从虚拟地址到数据的完整流程",
-        "depth": 1,
-        "line": 1886,
-        "id": 98
-       },
-       {
-        "title": "完整算例",
-        "depth": 1,
-        "line": 1897,
-        "id": 99
-       },
-       {
-        "title": "容易混淆之处",
-        "depth": 1,
-        "line": 1934,
+        "line": 372,
         "id": 100
        }
       ],
@@ -15115,254 +15661,249 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/11.系统级IO.md",
       "items": [
        {
-        "title": "系统级 I/O（用户空间 I/O）",
-        "line": 0,
+        "title": "系统级 I/O",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "Unix I/O 的抽象",
+        "title": "Unix I/O 的共同接口",
         "depth": 1,
-        "line": 6,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "文件是 $m$ 个字节的序列",
-        "depth": 2,
-        "line": 8,
+        "title": "普通文件与字节偏移",
+        "depth": 1,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "\"一切皆文件\"：统一接口及其代价",
-        "depth": 2,
-        "line": 30,
-        "id": 3
-       },
-       {
-        "title": "文件类型",
-        "depth": 2,
-        "line": 51,
+        "title": "对象类型",
+        "depth": 1,
+        "line": 8,
         "id": 4
        },
        {
-        "title": "普通文件：文本、二进制与行结束符",
-        "depth": 2,
-        "line": 72,
+        "title": "共同接口的边界",
+        "depth": 1,
+        "line": 17,
+        "id": 3
+       },
+       {
+        "title": "字节、文本与行",
+        "depth": 1,
+        "line": 19,
         "id": 5
        },
        {
-        "title": "目录、目录层次与路径名",
-        "depth": 2,
-        "line": 100,
+        "title": "路径与目录项",
+        "depth": 1,
+        "line": 21,
         "id": 6
        },
        {
-        "title": "文件描述符",
-        "depth": 2,
-        "line": 131,
+        "title": "描述符、打开文件描述与 inode",
+        "depth": 1,
+        "line": 23,
         "id": 7
        },
        {
-        "title": "内核中如何表示已打开的文件：三层结构",
-        "depth": 2,
-        "line": 164,
+        "title": "每层保存什么",
+        "depth": 1,
+        "line": 25,
         "id": 8
        },
        {
-        "title": "共享文件的几种情形",
-        "depth": 2,
-        "line": 205,
+        "title": "独立打开与复制描述符",
+        "depth": 1,
+        "line": 31,
         "id": 9
        },
        {
-        "title": "核心系统调用",
-        "depth": 1,
-        "line": 238,
+        "title": "基本调用",
+        "line": 42,
         "id": 10
        },
        {
-        "title": "原型与语义",
-        "depth": 2,
-        "line": 240,
+        "title": "打开、定位、关闭",
+        "depth": 1,
+        "line": 44,
         "id": 11
        },
        {
-        "title": "为什么 read/write 的返回值必须检查",
-        "depth": 2,
-        "line": 269,
+        "title": "为什么返回值要用 ssize_t",
+        "depth": 1,
+        "line": 55,
         "id": 12
        },
        {
-        "title": "不足值（short count）",
-        "depth": 2,
-        "line": 278,
+        "title": "短读、短写与零进度",
+        "depth": 1,
+        "line": 59,
         "id": 13
        },
        {
-        "title": "EINTR：被信号中断的系统调用",
-        "depth": 2,
-        "line": 322,
+        "title": "信号与部分完成",
+        "depth": 1,
+        "line": 68,
         "id": 14
        },
        {
-        "title": "dup2 与 I/O 重定向",
-        "depth": 2,
-        "line": 354,
+        "title": "管道与重定向",
+        "line": 70,
         "id": 15
        },
        {
-        "title": "RIO 包",
-        "depth": 1,
-        "line": 407,
+        "title": "可靠传输循环",
+        "line": 111,
         "id": 16
        },
        {
-        "title": "设计动机与两套函数",
-        "depth": 2,
-        "line": 409,
+        "title": "RIO 的两类接口",
+        "depth": 1,
+        "line": 113,
         "id": 17
        },
        {
-        "title": "rio_t 与用户态缓冲区",
-        "depth": 2,
-        "line": 428,
-        "id": 18
-       },
-       {
-        "title": "无缓冲版本：rio_readn 与 rio_writen",
-        "depth": 2,
-        "line": 461,
+        "title": "保留已传输字节数",
+        "depth": 1,
+        "line": 115,
         "id": 19
        },
        {
-        "title": "带缓冲版本：核心 rio_read",
-        "depth": 2,
-        "line": 510,
+        "title": "缓冲区的读写边界",
+        "depth": 1,
+        "line": 151,
+        "id": 18
+       },
+       {
+        "title": "缓冲读行实现",
+        "depth": 1,
+        "line": 155,
         "id": 20
        },
        {
-        "title": "使用示例与交错规则",
-        "depth": 2,
-        "line": 596,
+        "title": "预读与混用风险",
+        "depth": 1,
+        "line": 187,
         "id": 21
        },
        {
         "title": "文件元数据与目录",
-        "depth": 1,
-        "line": 622,
+        "line": 189,
         "id": 22
        },
        {
-        "title": "struct stat",
-        "depth": 2,
-        "line": 624,
+        "title": "stat 系列接口",
+        "depth": 1,
+        "line": 191,
         "id": 23
        },
        {
-        "title": "st_mode：类型与权限",
-        "depth": 2,
-        "line": 647,
+        "title": "st_mode 的类型和权限",
+        "depth": 1,
+        "line": 193,
         "id": 24
        },
        {
-        "title": "st_size 的适用范围",
-        "depth": 2,
-        "line": 679,
+        "title": "逻辑长度与物理占用",
+        "depth": 1,
+        "line": 195,
         "id": 25
        },
        {
-        "title": "示例：statcheck.c",
-        "depth": 2,
-        "line": 693,
+        "title": "按描述符检查对象",
+        "depth": 1,
+        "line": 197,
         "id": 26
        },
        {
-        "title": "读取目录",
-        "depth": 2,
-        "line": 733,
+        "title": "readdir 的结束与错误",
+        "depth": 1,
+        "line": 207,
         "id": 27
        },
        {
-        "title": "标准 I/O 与系统级 I/O",
-        "depth": 1,
-        "line": 755,
+        "title": "标准 I/O 与系统调用",
+        "line": 227,
         "id": 28
        },
        {
-        "title": "流：描述符 + 缓冲区的抽象",
-        "depth": 2,
-        "line": 757,
+        "title": "FILE 流",
+        "depth": 1,
+        "line": 229,
         "id": 29
        },
        {
-        "title": "为什么要缓冲：系统调用的开销",
-        "depth": 2,
-        "line": 778,
+        "title": "缓冲减少系统调用",
+        "depth": 1,
+        "line": 231,
         "id": 30
        },
        {
-        "title": "缓冲区的刷新时机",
-        "depth": 2,
-        "line": 797,
-        "id": 31
-       },
-       {
-        "title": "stdout 与 stderr 的缓冲差异",
-        "depth": 2,
-        "line": 816,
+        "title": "终端与文件重定向",
+        "depth": 1,
+        "line": 233,
         "id": 32
        },
        {
-        "title": "用 strace 观察缓冲机制",
-        "depth": 2,
-        "line": 846,
-        "id": 33
+        "title": "正常退出与刷新",
+        "depth": 1,
+        "line": 235,
+        "id": 31
        },
        {
-        "title": "printf 的调用路径：从用户态到内核态",
-        "depth": 2,
-        "line": 874,
+        "title": "一次 printf 的可能路径",
+        "depth": 1,
+        "line": 237,
         "id": 34
        },
        {
-        "title": "一次 I/O 经过的几层缓冲",
-        "depth": 2,
-        "line": 902,
+        "title": "fflush、write 与 fsync",
+        "depth": 1,
+        "line": 239,
         "id": 35
        },
        {
-        "title": "混用标准 I/O 与系统级 I/O 的陷阱",
-        "depth": 2,
-        "line": 918,
+        "title": "两套缓冲不能独立消费同一输入",
+        "depth": 1,
+        "line": 244,
         "id": 36
        },
        {
-        "title": "对比与选择",
-        "depth": 2,
-        "line": 933,
+        "title": "用 strace 观察实际写入",
+        "depth": 1,
+        "line": 246,
+        "id": 33
+       },
+       {
+        "title": "接口选择",
+        "depth": 1,
+        "line": 248,
         "id": 37
        },
        {
-        "title": "套接字也是文件",
+        "title": "套接字上的 I/O",
         "depth": 1,
-        "line": 980,
+        "line": 250,
         "id": 38
        },
        {
-        "title": "套接字就是一个文件描述符",
-        "depth": 2,
-        "line": 982,
+        "title": "字节流没有消息边界",
+        "depth": 1,
+        "line": 252,
         "id": 39
        },
        {
-        "title": "为什么不能在套接字上使用标准 I/O",
-        "depth": 2,
-        "line": 991,
+        "title": "fdopen 与双向协议",
+        "depth": 1,
+        "line": 254,
         "id": 40
        },
        {
-        "title": "容易混淆之处",
+        "title": "故障定位",
         "depth": 1,
-        "line": 1010,
+        "line": 256,
         "id": 41
        }
       ],
@@ -15378,471 +15919,473 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/12.网络编程.md",
       "items": [
        {
-        "title": "客户端-服务器模型与网络基础",
-        "line": 6,
+        "title": "网络与应用进程",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "客户端-服务器模型",
+        "title": "客户端与服务器",
         "depth": 1,
-        "line": 8,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "网络是 I/O 设备：从硬件到\"一切皆文件\"",
+        "title": "协议分层",
         "depth": 1,
-        "line": 31,
-        "id": 2
-       },
-       {
-        "title": "网络的地理分层：SAN、LAN、WAN 与 internet",
-        "depth": 1,
-        "line": 91,
-        "id": 3
-       },
-       {
-        "title": "以太网段：MAC 地址、帧与集线器",
-        "depth": 1,
-        "line": 105,
-        "id": 4
-       },
-       {
-        "title": "桥接以太网段与局域网",
-        "depth": 1,
-        "line": 126,
-        "id": 5
-       },
-       {
-        "title": "互联网：用路由器连接不兼容的网络",
-        "depth": 1,
-        "line": 150,
-        "id": 6
-       },
-       {
-        "title": "协议软件与协议的功能",
-        "depth": 1,
-        "line": 170,
+        "line": 6,
         "id": 7
        },
        {
-        "title": "封装与解封装：一个数据包的旅程",
+        "title": "用户程序与网卡",
         "depth": 1,
-        "line": 184,
+        "line": 13,
+        "id": 2
+       },
+       {
+        "title": "局域网与广域互连",
+        "depth": 1,
+        "line": 15,
+        "id": 3
+       },
+       {
+        "title": "以太网与下一跳",
+        "depth": 1,
+        "line": 17,
+        "id": 4
+       },
+       {
+        "title": "交换机的转发表",
+        "depth": 1,
+        "line": 19,
+        "id": 5
+       },
+       {
+        "title": "路由器与转发",
+        "depth": 1,
+        "line": 21,
+        "id": 6
+       },
+       {
+        "title": "封装与拆分",
+        "depth": 1,
+        "line": 23,
         "id": 8
        },
        {
-        "title": "被忽略的问题与 TCP/IP 协议族",
+        "title": "TCP 与 UDP",
         "depth": 1,
-        "line": 229,
+        "line": 30,
         "id": 9
        },
        {
-        "title": "因特网的基本结构",
+        "title": "可靠字节流的保证范围",
         "depth": 1,
-        "line": 248,
-        "id": 10
-       },
-       {
-        "title": "程序员视角：IP 地址与网络字节序",
-        "depth": 1,
-        "line": 270,
-        "id": 11
-       },
-       {
-        "title": "IP 地址的结构：分类、网络 ID 与私有地址",
-        "depth": 1,
-        "line": 301,
-        "id": 12
-       },
-       {
-        "title": "域名：命名的层次结构",
-        "depth": 1,
-        "line": 324,
-        "id": 13
-       },
-       {
-        "title": "DNS：域名到 IP 的分布式映射",
-        "depth": 1,
-        "line": 342,
-        "id": 14
-       },
-       {
-        "title": "互联网连接：三条性质与可靠传输的直觉",
-        "depth": 1,
-        "line": 381,
+        "line": 32,
         "id": 15
        },
        {
-        "title": "端口、知名端口与套接字对",
+        "title": "收发缓冲区",
         "depth": 1,
-        "line": 400,
-        "id": 16
-       },
-       {
-        "title": "一次 write 到一次 read 之间：四层缓冲",
-        "depth": 1,
-        "line": 449,
+        "line": 34,
         "id": 17
        },
        {
-        "title": "因特网的演化：动态地址与防火墙",
+        "title": "地址与端口",
+        "line": 36,
+        "id": 10
+       },
+       {
+        "title": "地址的二进制表示",
         "depth": 1,
-        "line": 452,
+        "line": 38,
+        "id": 11
+       },
+       {
+        "title": "CIDR 与子网",
+        "depth": 1,
+        "line": 40,
+        "id": 12
+       },
+       {
+        "title": "域名与记录",
+        "depth": 1,
+        "line": 42,
+        "id": 13
+       },
+       {
+        "title": "名称解析与本机配置",
+        "depth": 1,
+        "line": 44,
+        "id": 14
+       },
+       {
+        "title": "连接的标识",
+        "depth": 1,
+        "line": 46,
+        "id": 16
+       },
+       {
+        "title": "地址变化与可达性",
+        "depth": 1,
+        "line": 48,
         "id": 18
        },
        {
         "title": "套接字接口",
-        "line": 488,
+        "line": 50,
         "id": 19
        },
        {
-        "title": "套接字是什么",
+        "title": "套接字与描述符",
         "depth": 1,
-        "line": 490,
+        "line": 52,
         "id": 20
        },
        {
-        "title": "接口总览",
+        "title": "调用关系",
         "depth": 1,
-        "line": 501,
+        "line": 54,
         "id": 21
        },
        {
-        "title": "一次会话的五个阶段",
+        "title": "连接建立与取出连接",
         "depth": 1,
-        "line": 541,
+        "line": 64,
         "id": 22
        },
        {
-        "title": "socket：创建套接字",
+        "title": "创建端点",
         "depth": 1,
-        "line": 564,
+        "line": 66,
         "id": 23
        },
        {
-        "title": "connect：建立连接（客户端）",
+        "title": "主动连接",
         "depth": 1,
-        "line": 586,
+        "line": 67,
         "id": 24
        },
        {
-        "title": "bind：把地址绑定到描述符（服务器）",
+        "title": "本地绑定",
         "depth": 1,
-        "line": 619,
+        "line": 68,
         "id": 25
        },
        {
-        "title": "listen：把主动套接字变为监听套接字",
+        "title": "监听与 backlog",
         "depth": 1,
-        "line": 613,
+        "line": 69,
         "id": 26
        },
        {
-        "title": "accept：接受连接（服务器）",
+        "title": "接受连接",
         "depth": 1,
-        "line": 622,
+        "line": 70,
         "id": 27
        },
        {
-        "title": "监听描述符与已连接描述符",
+        "title": "连接与监听的独立生命周期",
         "depth": 1,
-        "line": 672,
+        "line": 72,
         "id": 28
        },
        {
-        "title": "套接字地址结构体",
+        "title": "套接字地址结构",
         "depth": 1,
-        "line": 687,
+        "line": 74,
         "id": 29
        },
        {
-        "title": "字节序与转换函数",
+        "title": "主机序与网络序",
         "depth": 1,
-        "line": 707,
+        "line": 78,
         "id": 30
        },
        {
-        "title": "inet_pton 与 inet_ntop",
+        "title": "文本与二进制 IP",
         "depth": 1,
-        "line": 718,
+        "line": 80,
         "id": 31
        },
        {
-        "title": "getaddrinfo 与 freeaddrinfo",
+        "title": "地址候选链表",
         "depth": 1,
-        "line": 731,
+        "line": 82,
         "id": 32
        },
        {
-        "title": "getnameinfo 与主机信息函数",
+        "title": "对端地址的显示",
         "depth": 1,
-        "line": 796,
+        "line": 86,
         "id": 33
        },
        {
-        "title": "open_clientfd 与 open_listenfd",
+        "title": "两套错误通道",
         "depth": 1,
-        "line": 861,
-        "id": 34
-       },
-       {
-        "title": "一个完整的例子：echo 服务器与客户端",
-        "line": 989,
-        "id": 35
-       },
-       {
-        "title": "echo 客户端",
-        "depth": 1,
-        "line": 980,
-        "id": 36
-       },
-       {
-        "title": "echo 服务器",
-        "depth": 1,
-        "line": 1045,
-        "id": 37
-       },
-       {
-        "title": "编译、运行与用 telnet 测试",
-        "depth": 1,
-        "line": 1083,
-        "id": 38
-       },
-       {
-        "title": "迭代式服务器的局限",
-        "depth": 1,
-        "line": 1123,
-        "id": 39
-       },
-       {
-        "title": "并发服务器的三种方案",
-        "depth": 1,
-        "line": 1130,
-        "id": 40
-       },
-       {
-        "title": "fork 之后的描述符共享",
-        "depth": 1,
-        "line": 1142,
-        "id": 41
-       },
-       {
-        "title": "Web 服务器",
-        "line": 1142,
-        "id": 42
-       },
-       {
-        "title": "Web 服务与 HTTP",
-        "depth": 1,
-        "line": 1143,
-        "id": 43
-       },
-       {
-        "title": "Web 内容与 MIME 类型",
-        "depth": 1,
-        "line": 1175,
-        "id": 44
-       },
-       {
-        "title": "静态内容与动态内容",
-        "depth": 1,
-        "line": 1188,
-        "id": 45
-       },
-       {
-        "title": "URL：客户端看前缀，服务器看后缀",
-        "depth": 1,
-        "line": 1199,
-        "id": 46
-       },
-       {
-        "title": "HTTP 请求",
-        "depth": 1,
-        "line": 1220,
-        "id": 47
-       },
-       {
-        "title": "HTTP 响应",
-        "depth": 1,
-        "line": 1249,
-        "id": 48
-       },
-       {
-        "title": "一次完整的 HTTP 事务",
-        "depth": 1,
-        "line": 1278,
-        "id": 49
-       },
-       {
-        "title": "代理服务器",
-        "depth": 1,
-        "line": 1327,
-        "id": 50
-       },
-       {
-        "title": "HTTP 的无状态与连接管理",
-        "depth": 1,
-        "line": 1323,
-        "id": 51
-       },
-       {
-        "title": "Tiny 概貌与已知缺陷",
-        "depth": 1,
-        "line": 1336,
-        "id": 52
-       },
-       {
-        "title": "Tiny 的处理流程",
-        "depth": 1,
-        "line": 1356,
-        "id": 53
-       },
-       {
-        "title": "Tiny 的函数分工",
-        "depth": 1,
-        "line": 1417,
-        "id": 54
-       },
-       {
-        "title": "parse_uri：把 URI 变成文件名与 CGI 参数",
-        "depth": 1,
-        "line": 1396,
-        "id": 55
-       },
-       {
-        "title": "serve_static 与 get_filetype",
-        "depth": 1,
-        "line": 1464,
-        "id": 56
-       },
-       {
-        "title": "clienterror：返回错误响应",
-        "depth": 1,
-        "line": 1487,
-        "id": 57
-       },
-       {
-        "title": "CGI：动态内容服务的机制",
-        "depth": 1,
-        "line": 1512,
-        "id": 58
-       },
-       {
-        "title": "adder：一个完整的 CGI 例子",
-        "depth": 1,
-        "line": 1594,
-        "id": 59
-       },
-       {
-        "title": "CGI 实现中的两个细节与 CGI 的演进",
-        "depth": 1,
-        "line": 1667,
-        "id": 60
-       },
-       {
-        "title": "容易混淆之处",
-        "line": 1686,
-        "id": 61
-       },
-       {
-        "title": "accept 返回的是什么",
-        "depth": 1,
-        "line": 1688,
-        "id": 62
-       },
-       {
-        "title": "accept 的第三个参数是值-结果参数",
-        "depth": 1,
-        "line": 1692,
-        "id": 63
-       },
-       {
-        "title": "为什么 fork 之后父子都要 close",
-        "depth": 1,
-        "line": 1695,
-        "id": 64
-       },
-       {
-        "title": "对端关闭后继续 write：SIGPIPE 与 EPIPE",
-        "depth": 1,
-        "line": 1699,
-        "id": 65
-       },
-       {
-        "title": "僵尸进程与 SIGCHLD",
-        "depth": 1,
-        "line": 1709,
-        "id": 66
-       },
-       {
-        "title": "\"服务器重启就 Address already in use\"",
-        "depth": 1,
-        "line": 1739,
-        "id": 67
-       },
-       {
-        "title": "getaddrinfo 的错误码与 errno",
-        "depth": 1,
-        "line": 1743,
+        "line": 88,
         "id": 68
        },
        {
-        "title": "一次 write 不等于一次 read",
+        "title": "建立连接或监听的函数",
         "depth": 1,
-        "line": 1747,
-        "id": 69
+        "line": 90,
+        "id": 34
        },
        {
-        "title": "fflush 与 exit：什么时候\"不刷新真的会丢\"",
+        "title": "一个名称与多个地址",
         "depth": 1,
-        "line": 1747,
-        "id": 70
-       },
-       {
-        "title": "套接字也是文件，但是\"有边界的文件\"",
-        "depth": 1,
-        "line": 1747,
-        "id": 71
-       },
-       {
-        "title": "MIME 表与 Tiny 的实际行为",
-        "depth": 1,
-        "line": 1743,
-        "id": 72
-       },
-       {
-        "title": "cgi-bin 的两种匹配方式",
-        "depth": 1,
-        "line": 1747,
-        "id": 73
-       },
-       {
-        "title": "CGI 响应头为什么分成两组",
-        "depth": 1,
-        "line": 1747,
-        "id": 74
-       },
-       {
-        "title": "并发服务器三种方案的取舍",
-        "depth": 1,
-        "line": 1747,
-        "id": 75
-       },
-       {
-        "title": "域名到 IP 不是函数",
-        "depth": 1,
-        "line": 1747,
+        "line": 133,
         "id": 76
        },
        {
-        "title": "Tiny 的\"顺序执行\"与 239 行",
+        "title": "地址占用与复用",
         "depth": 1,
-        "line": 1747,
+        "line": 135,
+        "id": 67
+       },
+       {
+        "title": "回显协议",
+        "line": 137,
+        "id": 35
+       },
+       {
+        "title": "流的拆分与合并",
+        "depth": 1,
+        "line": 139,
+        "id": 69
+       },
+       {
+        "title": "固定帧头与可变正文",
+        "depth": 1,
+        "line": 141,
+        "id": 71
+       },
+       {
+        "title": "部分发送与 SIGPIPE",
+        "depth": 1,
+        "line": 143,
+        "id": 65
+       },
+       {
+        "title": "accept 的返回对象",
+        "depth": 1,
+        "line": 198,
+        "id": 62
+       },
+       {
+        "title": "地址长度是输入输出参数",
+        "depth": 1,
+        "line": 202,
+        "id": 63
+       },
+       {
+        "title": "回显会话实现",
+        "depth": 1,
+        "line": 204,
+        "id": 37
+       },
+       {
+        "title": "客户端与半关闭",
+        "depth": 1,
+        "line": 232,
+        "id": 36
+       },
+       {
+        "title": "本机联调入口",
+        "depth": 1,
+        "line": 251,
+        "id": 38
+       },
+       {
+        "title": "阻塞调用的局限",
+        "depth": 1,
+        "line": 275,
+        "id": 39
+       },
+       {
+        "title": "并发的三种组织方式",
+        "depth": 1,
+        "line": 277,
+        "id": 40
+       },
+       {
+        "title": "fork 后的套接字引用",
+        "depth": 1,
+        "line": 279,
+        "id": 41
+       },
+       {
+        "title": "关闭各自不用的引用",
+        "depth": 1,
+        "line": 281,
+        "id": 64
+       },
+       {
+        "title": "子进程退出与回收",
+        "depth": 1,
+        "line": 283,
+        "id": 66
+       },
+       {
+        "title": "HTTP 与 Web 服务器",
+        "line": 285,
+        "id": 42
+       },
+       {
+        "title": "HTTP 请求响应",
+        "depth": 1,
+        "line": 287,
+        "id": 43
+       },
+       {
+        "title": "URL 到请求目标",
+        "depth": 1,
+        "line": 289,
+        "id": 46
+       },
+       {
+        "title": "HTTP/1.1 请求格式",
+        "depth": 1,
+        "line": 291,
+        "id": 47
+       },
+       {
+        "title": "状态行、首部与内容",
+        "depth": 1,
+        "line": 300,
+        "id": 48
+       },
+       {
+        "title": "消息长度的判定顺序",
+        "depth": 1,
+        "line": 308,
+        "id": 49
+       },
+       {
+        "title": "内容类型",
+        "depth": 1,
+        "line": 315,
+        "id": 44
+       },
+       {
+        "title": "无状态语义与长连接",
+        "depth": 1,
+        "line": 317,
+        "id": 51
+       },
+       {
+        "title": "代理与缓存",
+        "depth": 1,
+        "line": 319,
+        "id": 50
+       },
+       {
+        "title": "从简易服务器到请求处理管线",
+        "depth": 1,
+        "line": 321,
+        "id": 52
+       },
+       {
+        "title": "资源来源",
+        "depth": 1,
+        "line": 323,
+        "id": 45
+       },
+       {
+        "title": "处理顺序",
+        "depth": 1,
+        "line": 325,
+        "id": 53
+       },
+       {
+        "title": "解析器与响应生成器的职责",
+        "depth": 1,
+        "line": 327,
+        "id": 54
+       },
+       {
+        "title": "路径和查询分离",
+        "depth": 1,
+        "line": 334,
+        "id": 55
+       },
+       {
+        "title": "静态文件的长度与读取",
+        "depth": 1,
+        "line": 336,
+        "id": 56
+       },
+       {
+        "title": "类型映射与正文长度",
+        "depth": 1,
+        "line": 338,
+        "id": 72
+       },
+       {
+        "title": "错误响应与连接复用",
+        "depth": 1,
+        "line": 340,
+        "id": 57
+       },
+       {
+        "title": "CGI 的进程接口",
+        "depth": 1,
+        "line": 342,
+        "id": 58
+       },
+       {
+        "title": "一次动态响应",
+        "depth": 1,
+        "line": 346,
+        "id": 59
+       },
+       {
+        "title": "动态路由的匹配条件",
+        "depth": 1,
+        "line": 348,
+        "id": 73
+       },
+       {
+        "title": "CGI 字段与 HTTP 字段",
+        "depth": 1,
+        "line": 350,
+        "id": 74
+       },
+       {
+        "title": "退出与输出缓冲",
+        "depth": 1,
+        "line": 352,
+        "id": 70
+       },
+       {
+        "title": "常驻工作进程",
+        "depth": 1,
+        "line": 354,
+        "id": 60
+       },
+       {
+        "title": "工程边界",
+        "line": 356,
+        "id": 61,
+        "depth": 1
+       },
+       {
+        "title": "迭代服务器的阻塞点",
+        "depth": 1,
+        "line": 358,
         "id": 77
        },
        {
-        "title": "参考资料",
-        "id": 78
+        "title": "选择并发模型",
+        "depth": 1,
+        "line": 360,
+        "id": 75
+       },
+       {
+        "title": "非阻塞 I/O 的衔接",
+        "id": 78,
+        "line": 362,
+        "depth": 1
        }
       ],
       "summary": "套接字让应用通过描述符收发数据。TCP 提供有序字节流，消息边界需要由应用的长度字段、分隔符或其他协议规则给出。",
@@ -15858,442 +16401,446 @@ const routes = [
       "path": "Documents/Structured Notes/02.计算机基础/计算机系统基础/13.并发编程.md",
       "items": [
        {
-        "title": "并发的三种基本方法",
-        "line": 8,
+        "title": "并发服务模型",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "并发为什么困难",
+        "title": "并发的两个问题",
         "depth": 1,
-        "line": 10,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "迭代式服务器：同一时刻只处理一个请求",
+        "title": "迭代式服务器",
         "depth": 1,
-        "line": 22,
+        "line": 6,
         "id": 2
        },
        {
-        "title": "第二个客户端在什么地方被阻塞",
-        "depth": 2,
-        "line": 42,
+        "title": "第二条连接的等待位置",
+        "depth": 1,
+        "line": 8,
         "id": 3
        },
        {
-        "title": "缺陷与解法",
-        "depth": 2,
-        "line": 51,
+        "title": "把等待与工作分开",
+        "depth": 1,
+        "line": 10,
         "id": 4
        },
        {
-        "title": "三种基本方法",
+        "title": "进程、线程与事件",
         "depth": 1,
-        "line": 54,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "基于进程的并发服务",
-        "line": 65,
-        "id": 6
+        "title": "进程式并发",
+        "line": 18,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "为每个客户端派生一个进程",
+        "title": "每连接派生子进程",
         "depth": 1,
-        "line": 67,
+        "line": 20,
         "id": 7
        },
        {
-        "title": "accept 的三步说明",
+        "title": "accept、fork 和关闭次序",
         "depth": 1,
-        "line": 104,
+        "line": 22,
         "id": 8
        },
        {
-        "title": "执行模型：两个 close 分别为什么必要",
+        "title": "两个 close 的含义",
         "depth": 1,
-        "line": 122,
+        "line": 28,
         "id": 9
        },
        {
-        "title": "实现时需要注意的问题与优缺点",
+        "title": "失败路径与回收",
         "depth": 1,
-        "line": 137,
+        "line": 30,
         "id": 10
        },
        {
-        "title": "基于事件的并发服务（I/O 多路复用）",
-        "line": 154,
+        "title": "I/O 多路复用",
+        "line": 32,
         "id": 11
        },
        {
-        "title": "设计",
+        "title": "就绪通知的含义",
         "depth": 1,
-        "line": 156,
+        "line": 34,
         "id": 12
        },
        {
-        "title": "select 函数",
+        "title": "select 的输入与输出集合",
         "depth": 1,
-        "line": 166,
+        "line": 36,
         "id": 13
        },
        {
-        "title": "pool 结构与客户端池管理",
+        "title": "返回计数的口径",
         "depth": 1,
-        "line": 199,
-        "id": 14
-       },
-       {
-        "title": "服务器主循环",
-        "depth": 1,
-        "line": 244,
-        "id": 15
-       },
-       {
-        "title": "nready：两条路径各消费一次事件",
-        "depth": 1,
-        "line": 326,
+        "line": 38,
         "id": 16
        },
        {
-        "title": "带缓冲读与 select 之间的\"可见性缺口\"",
+        "title": "select、poll 与 epoll",
         "depth": 1,
-        "line": 335,
-        "id": 17
-       },
-       {
-        "title": "【补充·课件之外】状态机、非阻塞 I/O 与 select/poll/epoll",
-        "depth": 1,
-        "line": 353,
+        "line": 40,
         "id": 18
        },
        {
-        "title": "事件驱动服务器的优缺点",
+        "title": "每条连接保存的状态",
         "depth": 1,
-        "line": 385,
+        "line": 48,
+        "id": 14
+       },
+       {
+        "title": "非阻塞回显的单步处理",
+        "depth": 1,
+        "line": 52,
+        "id": 15
+       },
+       {
+        "title": "用户态预读与内核就绪",
+        "depth": 1,
+        "line": 101,
+        "id": 17
+       },
+       {
+        "title": "事件循环的阻塞边界",
+        "depth": 1,
+        "line": 103,
         "id": 19
        },
        {
-        "title": "基于线程的并发服务",
-        "line": 396,
+        "title": "线程式并发",
+        "line": 105,
         "id": 20
        },
        {
-        "title": "每连接一个线程（thread-per-connection）",
+        "title": "进程与线程的职责",
         "depth": 1,
-        "line": 398,
-        "id": 21
-       },
-       {
-        "title": "执行模型",
-        "depth": 1,
-        "line": 441,
-        "id": 22
-       },
-       {
-        "title": "实现时需要注意的问题",
-        "depth": 1,
-        "line": 455,
-        "id": 23
-       },
-       {
-        "title": "基于线程服务的优缺点",
-        "depth": 1,
-        "line": 466,
-        "id": 24
-       },
-       {
-        "title": "三种方法的横向对比",
-        "depth": 1,
-        "line": 473,
-        "id": 25
-       },
-       {
-        "title": "线程与线程内存模型",
-        "line": 489,
-        "id": 26
-       },
-       {
-        "title": "从进程视角到线程视角",
-        "depth": 1,
-        "line": 491,
+        "line": 107,
         "id": 27
        },
        {
         "title": "线程内存模型",
+        "line": 109,
+        "id": 26,
+        "depth": 1
+       },
+       {
+        "title": "资源归属",
         "depth": 1,
-        "line": 539,
+        "line": 111,
         "id": 28
        },
        {
-        "title": "并发线程与执行",
+        "title": "判断共享的三个问题",
         "depth": 1,
-        "line": 550,
-        "id": 29
-       },
-       {
-        "title": "线程与进程的异同",
-        "depth": 1,
-        "line": 556,
-        "id": 30
-       },
-       {
-        "title": "Pthreads 接口",
-        "depth": 1,
-        "line": 573,
-        "id": 31
-       },
-       {
-        "title": "可结合线程与可分离线程",
-        "depth": 1,
-        "line": 663,
-        "id": 32
-       },
-       {
-        "title": "共享变量的判定",
-        "depth": 1,
-        "line": 680,
+        "line": 119,
         "id": 33
        },
        {
-        "title": "【补充·课件之外】线程参数的传递：传值还是传地址",
+        "title": "进程与线程的资源释放",
         "depth": 1,
-        "line": 749,
+        "line": 121,
+        "id": 30
+       },
+       {
+        "title": "Pthreads 入口与返回值",
+        "depth": 1,
+        "line": 123,
+        "id": 31
+       },
+       {
+        "title": "join 与 detach",
+        "depth": 1,
+        "line": 127,
+        "id": 32
+       },
+       {
+        "title": "参数对象的生命周期",
+        "depth": 1,
+        "line": 129,
         "id": 34
        },
        {
-        "title": "共享变量与同步：竞争、进度图与信号量",
-        "line": 761,
+        "title": "每连接一个线程",
+        "depth": 1,
+        "line": 164,
+        "id": 21
+       },
+       {
+        "title": "调度与共享写入",
+        "depth": 1,
+        "line": 166,
+        "id": 22
+       },
+       {
+        "title": "创建顺序与执行顺序",
+        "depth": 1,
+        "line": 166,
+        "id": 29
+       },
+       {
+        "title": "线程数与资源上限",
+        "depth": 1,
+        "line": 168,
+        "id": 23
+       },
+       {
+        "title": "线程式并发的适用范围",
+        "depth": 1,
+        "line": 170,
+        "id": 24
+       },
+       {
+        "title": "三种模型的状态所有者",
+        "depth": 1,
+        "line": 172,
+        "id": 25
+       },
+       {
+        "title": "共享变量与同步",
+        "line": 174,
         "id": 35
        },
        {
-        "title": "一个不安全的计数器：badcnt",
+        "title": "非原子计数器",
         "depth": 1,
-        "line": 763,
+        "line": 176,
         "id": 36
        },
        {
-        "title": "汇编层面的分解：H / L / U / S / T",
+        "title": "读、改、写三个步骤",
         "depth": 1,
-        "line": 810,
+        "line": 178,
         "id": 37
        },
        {
-        "title": "两种交错顺序：可行与出错",
+        "title": "丢失更新的交错",
         "depth": 1,
-        "line": 841,
+        "line": 180,
         "id": 38
        },
        {
-        "title": "进度图：并发执行的状态空间",
+        "title": "进度图与交错",
         "depth": 1,
-        "line": 881,
+        "line": 187,
         "id": 39
        },
        {
-        "title": "临界区与不安全区",
+        "title": "临界区保护的不变量",
         "depth": 1,
-        "line": 893,
+        "line": 189,
         "id": 40
        },
        {
-        "title": "强制互斥与信号量",
+        "title": "互斥与可见性",
         "depth": 1,
-        "line": 930,
+        "line": 191,
         "id": 41
        },
        {
-        "title": "名词：二进制信号量、互斥锁与计数信号量",
+        "title": "两种安全的自增",
         "depth": 1,
-        "line": 980,
-        "id": 42
-       },
-       {
-        "title": "用互斥锁修正 badcnt：goodcnt",
-        "depth": 1,
-        "line": 996,
+        "line": 193,
         "id": 43
        },
        {
-        "title": "为什么互斥锁可以有效工作：禁止区包围不安全区",
+        "title": "解锁与后续加锁",
         "depth": 1,
-        "line": 1014,
+        "line": 211,
         "id": 44
        },
        {
-        "title": "用信号量协调线程：经典同步问题",
-        "line": 1050,
+        "title": "互斥锁与信号量",
+        "depth": 1,
+        "line": 213,
+        "id": 42
+       },
+       {
+        "title": "协调多个线程",
+        "line": 215,
         "id": 45
        },
        {
-        "title": "总纲：信号量不只是锁",
+        "title": "可用槽位与已就绪元素",
         "depth": 1,
-        "line": 1052,
+        "line": 217,
         "id": 46
        },
        {
-        "title": "生产者-消费者问题（有界缓冲区）",
+        "title": "生产者与消费者",
         "depth": 1,
-        "line": 1062,
+        "line": 219,
         "id": 47
        },
        {
-        "title": "读者-写者问题",
+        "title": "信号量与条件变量",
         "depth": 1,
-        "line": 1167,
-        "id": 48
+        "line": 221,
+        "id": 71
        },
        {
-        "title": "【补充·课件之外】屏障（barrier / rendezvous）",
+        "title": "有界任务队列和关闭协议",
         "depth": 1,
-        "line": 1227,
-        "id": 49
-       },
-       {
-        "title": "基于预线程化的并发服务器",
-        "depth": 1,
-        "line": 1263,
+        "line": 223,
         "id": 50
        },
        {
-        "title": "为什么 printf 需要额外的锁",
+        "title": "读者与写者",
         "depth": 1,
-        "line": 1350,
+        "line": 296,
+        "id": 48
+       },
+       {
+        "title": "阶段屏障",
+        "depth": 1,
+        "line": 300,
+        "id": 49
+       },
+       {
+        "title": "多行日志的完整性",
+        "depth": 1,
+        "line": 302,
         "id": 51
        },
        {
-        "title": "线程安全与可重入性",
-        "line": 1363,
+        "title": "线程安全与可重入",
+        "line": 304,
         "id": 52
        },
        {
-        "title": "定义",
+        "title": "三种安全性",
         "depth": 1,
-        "line": 1365,
+        "line": 306,
         "id": 53
        },
        {
-        "title": "四类线程不安全的函数",
+        "title": "常见的共享状态来源",
         "depth": 1,
-        "line": 1369,
+        "line": 312,
         "id": 54
        },
        {
-        "title": "可重入函数",
+        "title": "可重入与加锁",
         "depth": 1,
-        "line": 1460,
+        "line": 314,
         "id": 55
        },
        {
-        "title": "标准 C 库、系统调用与异步信号安全",
+        "title": "异步信号安全的边界",
         "depth": 1,
-        "line": 1493,
+        "line": 316,
         "id": 56
        },
        {
-        "title": "errno 与线程局部存储",
+        "title": "errno 与线程局部状态",
         "depth": 1,
-        "line": 1512,
+        "line": 318,
         "id": 57
        },
        {
-        "title": "竞争与死锁",
-        "line": 1518,
-        "id": 58
+        "title": "竞争条件与死锁",
+        "line": 320,
+        "id": 58,
+        "depth": 1
        },
        {
-        "title": "竞争条件",
+        "title": "检查与执行之间的竞态",
         "depth": 1,
-        "line": 1520,
+        "line": 322,
         "id": 59
        },
        {
-        "title": "死锁",
+        "title": "锁顺序与等待环",
         "depth": 1,
-        "line": 1614,
+        "line": 339,
         "id": 60
        },
        {
-        "title": "【补充·课件之外】死锁的四个必要条件与一般性避免方法",
+        "title": "死锁、活锁与饥饿",
         "depth": 1,
-        "line": 1697,
+        "line": 341,
         "id": 61
        },
        {
-        "title": "性能：并发、并行与 Amdahl 定律",
-        "line": 1725,
+        "title": "原子操作与内存序",
+        "line": 343,
+        "id": 68
+       },
+       {
+        "title": "原子性、可见性与顺序",
+        "depth": 1,
+        "line": 345,
+        "id": 69
+       },
+       {
+        "title": "发布与获取",
+        "depth": 1,
+        "line": 347,
+        "id": 70
+       },
+       {
+        "title": "无锁进展与回收",
+        "depth": 1,
+        "line": 366,
+        "id": 72
+       },
+       {
+        "title": "并发性能",
+        "line": 368,
         "id": 62
        },
        {
         "title": "并发与并行",
         "depth": 1,
-        "line": 1727,
+        "line": 370,
         "id": 63
        },
        {
-        "title": "同步的代价：把并行变成串行",
+        "title": "Amdahl 定律",
         "depth": 1,
-        "line": 1736,
-        "id": 64
-       },
-       {
-        "title": "【补充·课件之外】Amdahl 定律",
-        "depth": 1,
-        "line": 1746,
+        "line": 372,
         "id": 65
        },
        {
-        "title": "线程数、上下文切换与线程池",
+        "title": "锁竞争与伪共享",
         "depth": 1,
-        "line": 1772,
+        "line": 380,
+        "id": 64
+       },
+       {
+        "title": "线程池规模与队列长度",
+        "depth": 1,
+        "line": 382,
         "id": 66
        },
        {
-        "title": "三种方法的性能与适用场景",
+        "title": "模型选择与性能测量",
         "depth": 1,
-        "line": 1783,
+        "line": 384,
         "id": 67
        },
        {
-        "title": "【补充·课件之外】进一步话题",
-        "line": 1796,
-        "id": 68
-       },
-       {
-        "title": "共享内存并发的三个本质困难",
+        "title": "协程与异步执行",
         "depth": 1,
-        "line": 1800,
-        "id": 69
-       },
-       {
-        "title": "volatile 与内存序",
-        "depth": 1,
-        "line": 1810,
-        "id": 70
-       },
-       {
-        "title": "信号量 vs 互斥锁 + 条件变量",
-        "depth": 1,
-        "line": 1824,
-        "id": 71
-       },
-       {
-        "title": "无锁编程的直觉",
-        "depth": 1,
-        "line": 1838,
-        "id": 72
-       },
-       {
-        "title": "从每连接一进程到协程：并发模型的谱系",
-        "depth": 1,
-        "line": 1851,
+        "line": 386,
         "id": 73
        },
        {
-        "title": "容易混淆之处及其机理",
-        "line": 1867,
-        "id": 74
+        "title": "关闭与资源所有权",
+        "line": 388,
+        "id": 74,
+        "depth": 1
        }
       ],
       "summary": "并发执行可能在共享数据上交错读写。要先找出必须作为整体完成的状态转换，再选择锁、信号量或消息传递来保护它。",
@@ -16495,12 +17042,12 @@ const routes = [
         "id": 1
        },
        {
-        "title": "CPU vs GPU 架构对比（面试第一题）",
+        "title": "CPU 与 GPU 的架构差异",
         "line": 15,
         "id": 2
        },
        {
-        "title": "Flynn 分类法（笔试概念题）",
+        "title": "Flynn 分类法",
         "line": 29,
         "id": 3
        },
@@ -16515,13 +17062,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "异构任务的盈亏条件",
         "line": 64,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 71,
+        "line": 68,
         "id": 7
        }
       ],
@@ -16544,7 +17091,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "SIMT 执行模型（核心考点）",
+        "title": "SIMT 执行模型",
         "line": 18,
         "id": 2
        },
@@ -16569,13 +17116,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "占用率与有效工作量",
         "line": 68,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 76,
+        "line": 72,
         "id": 8
        }
       ],
@@ -16598,7 +17145,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "线程层次：grid → block → thread（必考）",
+        "title": "线程层次：grid → block → thread",
         "line": 30,
         "id": 2
        },
@@ -16618,13 +17165,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "线程索引与块内屏障",
         "line": 78,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 86,
+        "line": 82,
         "id": 7
        }
       ],
@@ -16667,13 +17214,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "连续访问与分块转置",
         "line": 62,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 70,
+        "line": 66,
         "id": 7
        }
       ],
@@ -16721,13 +17268,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "流水传输中的缓冲区复用",
         "line": 64,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 72,
+        "line": 68,
         "id": 8
        }
       ],
@@ -16750,7 +17297,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "CUDA 生态的护城河（面试必答）",
+        "title": "CUDA 的工具链与库",
         "line": 17,
         "id": 2
        },
@@ -16770,13 +17317,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "跨后端移植的边界",
         "line": 54,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 61,
+        "line": 58,
         "id": 7
        }
       ],
@@ -16829,13 +17376,13 @@ const routes = [
         "id": 7
        },
        {
-        "title": "面试高频",
+        "title": "读取 GPU 结果的时机",
         "line": 66,
         "id": 8
        },
        {
         "title": "延伸",
-        "line": 74,
+        "line": 70,
         "id": 9
        }
       ],
@@ -16883,13 +17430,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "用算术强度判断推理瓶颈",
         "line": 67,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 75,
+        "line": 71,
         "id": 8
        }
       ],
@@ -17272,47 +17819,47 @@ const routes = [
        },
        {
         "title": "一、为什么需要流水线",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、三种冒险",
-        "line": 24,
+        "line": 23,
         "id": 2
        },
        {
         "title": "1. 结构冒险（Structural）",
-        "line": 26,
+        "line": 25,
         "id": 3
        },
        {
         "title": "2. 数据冒险（Data）",
-        "line": 29,
+        "line": 28,
         "id": 4
        },
        {
         "title": "3. 控制冒险（Control）",
-        "line": 50,
+        "line": 49,
         "id": 5
        },
        {
         "title": "三、依赖链：ILP 的天花板",
-        "line": 53,
+        "line": 52,
         "id": 6
        },
        {
         "title": "四、深化流水线的教训：频率墙",
-        "line": 70,
+        "line": 69,
         "id": 7
        },
        {
         "title": "五、引擎优化关联",
-        "line": 77,
+        "line": 76,
         "id": 8
        },
        {
         "title": "相关",
-        "line": 85,
+        "line": 84,
         "id": 9
        }
       ],
@@ -17331,42 +17878,42 @@ const routes = [
        },
        {
         "title": "一、分支是流水线的天敌",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、静态预测：不记历史",
-        "line": 14,
+        "line": 13,
         "id": 2
        },
        {
         "title": "三、动态预测：2-bit 饱和计数器",
-        "line": 20,
+        "line": 19,
         "id": 3
        },
        {
         "title": "混叠（Aliasing）",
-        "line": 37,
+        "line": 36,
         "id": 4
        },
        {
         "title": "四、预测「跳去哪」：BTB 与 RAS",
-        "line": 40,
+        "line": 39,
         "id": 5
        },
        {
         "title": "五、现代预测器一瞥",
-        "line": 48,
+        "line": 47,
         "id": 6
        },
        {
         "title": "六、引擎优化关联",
-        "line": 55,
+        "line": 54,
         "id": 7
        },
        {
         "title": "相关",
-        "line": 63,
+        "line": 62,
         "id": 8
        }
       ],
@@ -17385,37 +17932,37 @@ const routes = [
        },
        {
         "title": "一、顺序执行的浪费",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、寄存器重命名：消灭假依赖",
-        "line": 10,
+        "line": 9,
         "id": 2
        },
        {
         "title": "三、乱序执行核心：Tomasulo 思想的现代形态",
-        "line": 30,
+        "line": 29,
         "id": 3
        },
        {
         "title": "访存的特殊性",
-        "line": 47,
+        "line": 46,
         "id": 4
        },
        {
         "title": "四、可观测的微架构参数",
-        "line": 53,
+        "line": 52,
         "id": 5
        },
        {
         "title": "五、引擎优化关联",
-        "line": 64,
+        "line": 63,
         "id": 6
        },
        {
         "title": "相关",
-        "line": 72,
+        "line": 71,
         "id": 7
        }
       ],
@@ -17434,37 +17981,37 @@ const routes = [
        },
        {
         "title": "一、从单核缓存到多核困境",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、写传播的两个基本法",
-        "line": 13,
+        "line": 12,
         "id": 2
        },
        {
         "title": "三、MESI：四状态机",
-        "line": 20,
+        "line": 19,
         "id": 3
        },
        {
         "title": "伪共享：一致性税的典型形态",
-        "line": 47,
+        "line": 46,
         "id": 4
        },
        {
         "title": "四、一致性的性能画像",
-        "line": 55,
+        "line": 54,
         "id": 5
        },
        {
         "title": "五、引擎优化关联",
-        "line": 61,
+        "line": 60,
         "id": 6
        },
        {
         "title": "相关",
-        "line": 69,
+        "line": 68,
         "id": 7
        }
       ],
@@ -17483,32 +18030,32 @@ const routes = [
        },
        {
         "title": "一、一致性 ≠ 顺序：问题所在",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、模型光谱",
-        "line": 19,
+        "line": 18,
         "id": 2
        },
        {
         "title": "三、屏障与 C++ 内存序",
-        "line": 30,
+        "line": 29,
         "id": 3
        },
        {
         "title": "四、与硬件乱序的关系（打通前三篇）",
-        "line": 54,
+        "line": 53,
         "id": 4
        },
        {
         "title": "五、引擎优化关联",
-        "line": 60,
+        "line": 59,
         "id": 5
        },
        {
         "title": "相关",
-        "line": 68,
+        "line": 67,
         "id": 6
        }
       ],
@@ -17527,32 +18074,32 @@ const routes = [
        },
        {
         "title": "一、从频率墙到多核",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、互连拓扑的演进",
-        "line": 15,
+        "line": 14,
         "id": 2
        },
        {
         "title": "三、NUMA：离得远就慢",
-        "line": 35,
+        "line": 34,
         "id": 3
        },
        {
         "title": "四、多核下的同步成本地图",
-        "line": 42,
+        "line": 41,
         "id": 4
        },
        {
         "title": "五、引擎优化关联",
-        "line": 53,
+        "line": 52,
         "id": 5
        },
        {
         "title": "相关",
-        "line": 61,
+        "line": 60,
         "id": 6
        }
       ],
@@ -17571,42 +18118,42 @@ const routes = [
        },
        {
         "title": "一、CPU 与 GPU：一对对偶",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、SIMT 执行模型",
-        "line": 20,
+        "line": 19,
         "id": 2
        },
        {
         "title": "三、发散与带宽：SIMT 的两个命门",
-        "line": 33,
+        "line": 32,
         "id": 3
        },
        {
         "title": "1. 分支发散（Divergence）",
-        "line": 35,
+        "line": 34,
         "id": 4
        },
        {
         "title": "2. 合并访存（Coalescing）",
-        "line": 45,
+        "line": 44,
         "id": 5
        },
        {
         "title": "四、图形管线的 SIMT 视角",
-        "line": 51,
+        "line": 50,
         "id": 6
        },
        {
         "title": "五、引擎优化关联",
-        "line": 68,
+        "line": 67,
         "id": 7
        },
        {
         "title": "相关",
-        "line": 76,
+        "line": 75,
         "id": 8
        }
       ],
@@ -17625,32 +18172,32 @@ const routes = [
        },
        {
         "title": "一、一条主线：硬件的糖与税",
-        "line": 6,
+        "line": 5,
         "id": 1
        },
        {
         "title": "二、面向数据设计（DOD）：把内存当一等人",
-        "line": 21,
+        "line": 20,
         "id": 2
        },
        {
         "title": "三、SIMD：一次喂四/八个数据",
-        "line": 43,
+        "line": 42,
         "id": 3
        },
        {
         "title": "四、把七篇串成一份引擎检查单",
-        "line": 57,
+        "line": 56,
         "id": 4
        },
        {
         "title": "五、心智模型总结",
-        "line": 81,
+        "line": 80,
         "id": 5
        },
        {
         "title": "相关",
-        "line": 87,
+        "line": 86,
         "id": 6
        }
       ],
@@ -17687,38 +18234,38 @@ const routes = [
         "id": 0
        },
        {
-        "title": "内核的三重身份（先立框架再谈细节）",
-        "line": 4,
+        "title": "内核管理什么",
+        "line": 2,
         "id": 1
        },
        {
-        "title": "内核结构谱系（对比题）",
-        "line": 14,
+        "title": "内核结构与隔离边界",
+        "line": 8,
         "id": 2
        },
        {
-        "title": "内核子系统全景（一张表背下来）",
-        "line": 26,
+        "title": "Linux 子系统与数据流",
+        "line": 18,
         "id": 3
        },
        {
-        "title": "从按下电源到登录界面（启动流程）",
-        "line": 38,
+        "title": "从固件到用户进程",
+        "line": 30,
         "id": 4
        },
        {
-        "title": "内核模块与热更新（工程现实）",
-        "line": 58,
+        "title": "内核模块与热补丁",
+        "line": 40,
         "id": 5
        },
        {
-        "title": "面试高频",
-        "line": 67,
+        "title": "启动时的根文件系统",
+        "line": 46,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 75,
+        "line": 50,
         "id": 7
        }
       ],
@@ -17766,13 +18313,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "特权级切换与调度",
         "line": 60,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 70,
+        "line": 64,
         "id": 8
        }
       ],
@@ -17790,7 +18337,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "核心区别（面试第一题，答全）",
+        "title": "进程与线程的资源边界",
         "line": 4,
         "id": 1
        },
@@ -17800,7 +18347,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "上下文切换的成本账（面试量化）",
+        "title": "上下文切换的代价",
         "line": 31,
         "id": 3
        },
@@ -17820,13 +18367,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "任务寿命与资源回收",
         "line": 65,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 74,
+        "line": 69,
         "id": 8
        }
       ],
@@ -17874,13 +18421,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "创建、替换和回收",
         "line": 87,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 96,
+        "line": 91,
         "id": 8
        }
       ],
@@ -17937,33 +18484,33 @@ const routes = [
         "id": 2
        },
        {
-        "title": "实时调度（主机/车载/工控）",
-        "line": 27,
+        "title": "实时调度的可行性",
+        "line": 26,
         "id": 3
        },
        {
-        "title": "Linux 的实现（EEVDF，2024 后的正确说法）",
-        "line": 36,
+        "title": "Linux 公平调度与 EEVDF",
+        "line": 33,
         "id": 4
        },
        {
-        "title": "Windows 的调度（对比视角，主机/PC 开发会问）",
-        "line": 52,
+        "title": "Windows 的线程优先级",
+        "line": 39,
         "id": 5
        },
        {
         "title": "游戏服务器视角",
-        "line": 64,
+        "line": 45,
         "id": 6
        },
        {
-        "title": "面试高频",
-        "line": 70,
+        "title": "响应时间的组成",
+        "line": 49,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 79,
+        "line": 53,
         "id": 8
        }
       ],
@@ -17986,7 +18533,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "选型逻辑（面试口述）",
+        "title": "根据通信语义选择 IPC",
         "line": 17,
         "id": 2
        },
@@ -18011,13 +18558,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "通信的数据边界",
         "line": 63,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 71,
+        "line": 67,
         "id": 8
        }
       ],
@@ -18041,32 +18588,32 @@ const routes = [
        },
        {
         "title": "信号量（Semaphore）——P/V 原语",
-        "line": 17,
+        "line": 15,
         "id": 2
        },
        {
         "title": "互斥锁 / 读写锁 / 条件变量",
-        "line": 29,
+        "line": 27,
         "id": 3
        },
        {
         "title": "管程（Monitor）",
-        "line": 45,
+        "line": 43,
         "id": 4
        },
        {
         "title": "锁的工程实践（引擎视角）",
-        "line": 50,
+        "line": 48,
         "id": 5
        },
        {
-        "title": "面试高频",
-        "line": 62,
+        "title": "条件变量的谓词",
+        "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 70,
+        "line": 64,
         "id": 7
        }
       ],
@@ -18109,7 +18656,7 @@ const routes = [
         "id": 5
        },
        {
-        "title": "无锁编程的现实（面试要能说\"什么时候别用\"）",
+        "title": "无锁结构的适用条件",
         "line": 60,
         "id": 6
        },
@@ -18119,13 +18666,13 @@ const routes = [
         "id": 7
        },
        {
-        "title": "面试高频",
+        "title": "原子更新与对象寿命",
         "line": 84,
         "id": 8
        },
        {
         "title": "延伸",
-        "line": 94,
+        "line": 88,
         "id": 9
        }
       ],
@@ -18143,7 +18690,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "四个必要条件（缺一不可，面试必背）",
+        "title": "死锁的四个必要条件",
         "line": 6,
         "id": 1
        },
@@ -18153,7 +18700,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "银行家算法（笔试题）",
+        "title": "银行家算法",
         "line": 24,
         "id": 3
        },
@@ -18168,18 +18715,18 @@ const routes = [
         "id": 5
        },
        {
-        "title": "活锁与饥饿（辨析题）",
+        "title": "活锁与饥饿",
         "line": 81,
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "等待环的判定条件",
         "line": 89,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 97,
+        "line": 93,
         "id": 8
        }
       ],
@@ -18226,17 +18773,17 @@ const routes = [
         "id": 1
        },
        {
-        "title": "为什么需要虚拟内存（四点背诵）",
+        "title": "虚拟地址空间的作用",
         "line": 20,
         "id": 2
        },
        {
-        "title": "页面置换算法（笔试常考）",
+        "title": "页面置换算法",
         "line": 27,
         "id": 3
        },
        {
-        "title": "现代内核的虚拟内存（面试加分项）",
+        "title": "页表、回收与大页",
         "line": 43,
         "id": 4
        },
@@ -18251,13 +18798,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "地址翻译与缺页代价",
         "line": 72,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 82,
+        "line": 76,
         "id": 8
        }
       ],
@@ -18290,13 +18837,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试高频",
+        "title": "释放后驻留内存为何不降",
         "line": 59,
         "id": 4
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 63,
         "id": 5
        }
       ],
@@ -18353,13 +18900,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试高频",
+        "title": "可见范围、资源配额与内核边界",
         "line": 60,
         "id": 4
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 64,
         "id": 5
        }
       ],
@@ -18387,7 +18934,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "select / poll / epoll（必考三连）",
+        "title": "select、poll 与 epoll",
         "line": 27,
         "id": 3
        },
@@ -18417,18 +18964,18 @@ const routes = [
         "id": 8
        },
        {
-        "title": "面试高频",
+        "title": "就绪、完成与背压",
         "line": 86,
         "id": 9
        },
        {
         "title": "延伸",
-        "line": 95,
+        "line": 90,
         "id": 10
        }
       ],
-      "summary": "阻塞/非阻塞/同步/异步、select/poll/epoll、io_uring——服务器岗必考",
-      "goal": "完成示例，解释边界条件与失败原因。"
+      "summary": "区分阻塞与非阻塞、就绪通知与完成通知，比较 select、poll、epoll 和 io_uring 的状态管理。",
+      "goal": "判断何时需要重试非阻塞读写，分清就绪事件和操作完成。"
      },
      {
       "id": "note/Documents/Structured Notes/02.计算机基础/操作系统/零拷贝与高性能IO",
@@ -18456,7 +19003,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "什么时候零拷贝没用（面试反问点）",
+        "title": "零拷贝的收益边界",
         "line": 40,
         "id": 4
        },
@@ -18466,13 +19013,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "减少拷贝后的所有权",
         "line": 57,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 61,
         "id": 7
        }
       ],
@@ -18495,7 +19042,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "inode（面试高频）",
+        "title": "inode",
         "line": 15,
         "id": 2
        },
@@ -18515,18 +19062,18 @@ const routes = [
         "id": 5
        },
        {
-        "title": "游戏存档系统设计（综合应用题）",
+        "title": "游戏存档系统设计",
         "line": 60,
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "文件替换的可见性与持久性",
         "line": 71,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 80,
+        "line": 75,
         "id": 8
        }
       ],
@@ -18568,7 +19115,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "磁盘访问时间（笔试爱算）",
+        "title": "磁盘访问时间",
         "line": 6,
         "id": 1
        },
@@ -18588,13 +19135,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "用请求大小解释吞吐量",
         "line": 61,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 70,
+        "line": 65,
         "id": 6
        }
       ],
@@ -18632,13 +19179,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "周期任务的漂移",
         "line": 59,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 63,
         "id": 6
        }
       ],
@@ -18686,13 +19233,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "定位偶发长尾",
         "line": 77,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 86,
+        "line": 81,
         "id": 8
        }
       ],
@@ -18730,7 +19277,7 @@ const routes = [
         "id": 4
        },
        {
-        "title": "反作弊：内核驱动的收益与代价（面试可聊的开放题）",
+        "title": "内核驱动的权限与隔离代价",
         "line": 53,
         "id": 5
        },
@@ -18740,13 +19287,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "按资源划分权限",
         "line": 79,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 88,
+        "line": 83,
         "id": 8
        }
       ],
@@ -19129,7 +19676,7 @@ const routes = [
         "id": 4
        },
        {
-        "title": "常用端口汇总（必背）",
+        "title": "常用端口汇总",
         "line": 53,
         "id": 5
        },
@@ -19494,7 +20041,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "SQL 语句分类（必背）",
+        "title": "SQL 语句分类",
         "line": 6,
         "id": 1
        },
@@ -19637,7 +20184,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "JOIN 家族（面试必考）",
+        "title": "JOIN 家族",
         "line": 10,
         "id": 1
        },
@@ -19652,7 +20199,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "ON 条件 vs WHERE 条件（外连接经典考点）",
+        "title": "外连接中的 ON 与 WHERE",
         "line": 57,
         "id": 4
        },
@@ -19662,7 +20209,7 @@ const routes = [
         "id": 5
        },
        {
-        "title": "NOT IN 遇上 NULL 的天坑（必背）",
+        "title": "NULL 对 NOT IN 的影响",
         "line": 93,
         "id": 6
        },
@@ -19751,7 +20298,7 @@ const routes = [
         "id": 8
        },
        {
-        "title": "经典套路（面试 / 刷题高频）",
+        "title": "排名、分组取值与累计计算",
         "line": 124,
         "id": 9
        },
@@ -19849,7 +20396,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "自增主键的方言（必背）",
+        "title": "自增主键的方言",
         "line": 60,
         "id": 4
        },
@@ -19948,7 +20495,7 @@ const routes = [
         "id": 12
        },
        {
-        "title": "MySQL 隐式转换的坑（面试高频）",
+        "title": "MySQL 的隐式转换",
         "line": 153,
         "id": 13
        },
@@ -20026,7 +20573,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "并发三大读现象（面试必背）",
+        "title": "并发三大读现象",
         "line": 33,
         "id": 3
        },
@@ -20036,7 +20583,7 @@ const routes = [
         "id": 4
        },
        {
-        "title": "默认隔离级别（差异必背）",
+        "title": "不同数据库的默认隔离级别",
         "line": 54,
         "id": 5
        },
@@ -20105,7 +20652,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "索引失效的常见场景（必背）",
+        "title": "影响索引使用的条件",
         "line": 67,
         "id": 4
        },
@@ -20154,7 +20701,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "三种联系转表的规则（考试必考）",
+        "title": "三种联系转表的规则",
         "line": 4,
         "id": 1
        },
@@ -20252,13 +20799,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试高频",
+        "title": "从产物划分编译阶段",
         "line": 40,
         "id": 4
        },
        {
         "title": "延伸",
-        "line": 47,
+        "line": 44,
         "id": 5
        }
       ],
@@ -20301,13 +20848,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "最长匹配需要记录接受位置",
         "line": 57,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 64,
+        "line": 61,
         "id": 7
        }
       ],
@@ -20344,7 +20891,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "基本概念（背诵）",
+        "title": "基本概念",
         "line": 4,
         "id": 1
        },
@@ -20354,7 +20901,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "FIRST / FOLLOW / LL(1) 判定（手算题）",
+        "title": "FIRST / FOLLOW / LL(1) 判定",
         "line": 22,
         "id": 3
        },
@@ -20369,18 +20916,18 @@ const routes = [
         "id": 5
        },
        {
-        "title": "LL vs LR 的定位（先立框架）",
+        "title": "LL vs LR 的定位",
         "line": 59,
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "预测分析表的冲突",
         "line": 68,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 76,
+        "line": 72,
         "id": 8
        }
       ],
@@ -20437,28 +20984,28 @@ const routes = [
         "id": 3
        },
        {
-        "title": "LR(1) 与 LALR(1)：向前搜索符（检索资料的核心考点）",
+        "title": "LR(1) 与 LALR(1) 的向前看符号",
         "line": 34,
         "id": 4
        },
        {
-        "title": "冲突与消解（笔试题）",
+        "title": "冲突与消解",
         "line": 45,
         "id": 5
        },
        {
-        "title": "LR 与 LL 的再对比（总表背诵）",
+        "title": "LR 与 LL 的比较",
         "line": 54,
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "向前看符号限制归约",
         "line": 65,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 72,
+        "line": 69,
         "id": 8
        }
       ],
@@ -20505,7 +21052,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "常见语句的翻译模式（笔试手译题）",
+        "title": "常见语句的翻译模式",
         "line": 29,
         "id": 3
        },
@@ -20520,13 +21067,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "短路表达式的控制流",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 60,
         "id": 7
        }
       ],
@@ -20578,7 +21125,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "必须能举例的核心优化（笔试）",
+        "title": "常用优化与适用条件",
         "line": 26,
         "id": 3
        },
@@ -20593,13 +21140,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "循环不变量外提的条件",
         "line": 58,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 62,
         "id": 7
        }
       ],
@@ -20661,23 +21208,23 @@ const routes = [
         "id": 3
        },
        {
-        "title": "线性扫描分配（JIT 的现实选择）",
+        "title": "线性扫描分配",
         "line": 34,
         "id": 4
        },
        {
         "title": "溢出与调用约定",
-        "line": 44,
+        "line": 40,
         "id": 5
        },
        {
-        "title": "面试高频",
-        "line": 54,
+        "title": "寄存器压力与溢出选择",
+        "line": 44,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 61,
+        "line": 48,
         "id": 7
        }
       ],
@@ -20705,7 +21252,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "静态 vs 动态（取舍表背诵）",
+        "title": "静态链接和动态链接的取舍",
         "line": 26,
         "id": 3
        },
@@ -20720,13 +21267,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "按阶段定位符号错误",
         "line": 53,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 61,
+        "line": 57,
         "id": 7
        }
       ],
@@ -20764,13 +21311,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "着色器变体与缓存键",
         "line": 50,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 57,
+        "line": 54,
         "id": 6
        }
       ],
@@ -20925,6 +21472,954 @@ const routes = [
    }
   ],
   "intro": "Documents/Structured Notes/02.计算机基础/计算理论/_目录.md"
+ },
+ {
+  "id": "oop",
+  "title": "面向对象程序设计",
+  "name": "面向对象程序设计",
+  "category": "02 · 计算机基础",
+  "icon": "cube",
+  "guide": "参考郑莉等《C++语言程序设计》第 5 版。以类、对象和接口为基础，讨论封装、继承、多态、泛型与对象协作。示例采用 C++17。",
+  "branches": [
+   "Documents/Structured Notes/02.计算机基础/面向对象程序设计/"
+  ],
+  "groups": [
+   {
+    "name": "类与对象",
+    "chapters": [
+     {
+      "id": "oop/01.对象与抽象",
+      "title": "对象与抽象",
+      "summary": "类描述一组对象共有的结构和行为。抽象给出可观察的操作和约束，封装把表示细节限制在实现内部。",
+      "goal": "区分对象、值与引用，分别写出一个抽象数据类型的前置条件、后置条件和不变量。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/01.对象与抽象.md",
+      "items": [
+       {
+        "title": "面向对象程序设计的基本思想",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "对象、类和实例",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "数据抽象与抽象数据类型",
+        "line": 37,
+        "id": 2
+       },
+       {
+        "title": "封装与信息隐藏",
+        "line": 52,
+        "id": 3
+       },
+       {
+        "title": "继承、多态和对象协作",
+        "line": 62,
+        "id": 4
+       },
+       {
+        "title": "教材",
+        "line": 68,
+        "id": 5
+       }
+      ]
+     },
+     {
+      "id": "oop/02.类的接口与封装",
+      "title": "类的接口与封装",
+      "summary": "访问控制决定哪些代码可以使用成员。用一个有界计数器说明成员函数怎样维持不变量。",
+      "goal": "区分对象和类的成员，判断 const、this、静态成员和友元各自能访问什么。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/02.类的接口与封装.md",
+      "items": [
+       {
+        "title": "类的定义与成员",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "有界计数器",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "访问控制与 this",
+        "line": 56,
+        "id": 2
+       },
+       {
+        "title": "const 究竟限制谁",
+        "line": 70,
+        "id": 3
+       },
+       {
+        "title": "静态成员、友元和文件组织",
+        "line": 76,
+        "id": 4
+       },
+       {
+        "title": "返回增量的接口",
+        "line": 84,
+        "id": 5
+       }
+      ]
+     },
+     {
+      "id": "oop/03.构造析构与对象组合",
+      "title": "构造析构与对象组合",
+      "summary": "成员初始化顺序由声明决定。构造失败只销毁已完成的子对象，正常析构按相反顺序释放。",
+      "goal": "根据声明顺序写出成员的构造与析构次序，解释普通构造函数抛出异常时的行为。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/03.构造析构与对象组合.md",
+      "items": [
+       {
+        "title": "构造函数与析构函数",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "组合对象的正常构造与异常退出",
+        "line": 10,
+        "id": 1
+       },
+       {
+        "title": "顺序由谁决定",
+        "line": 48,
+        "id": 2
+       },
+       {
+        "title": "默认、委托与显式构造",
+        "line": 66,
+        "id": 3
+       },
+       {
+        "title": "谁先消失",
+        "line": 73,
+        "id": 4
+       },
+       {
+        "title": "提前返回",
+        "line": 83,
+        "id": 5
+       }
+      ]
+     },
+     {
+      "id": "oop/04.拷贝移动与资源管理",
+      "title": "拷贝移动与资源管理",
+      "summary": "比较独立副本、独占资源和共享资源的语义，用 RAII 分析赋值失败和提前返回。",
+      "goal": "画出拷贝与移动前后的所有权，解释为什么复制一个裸指针会导致两次释放。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/04.拷贝移动与资源管理.md",
+      "items": [
+       {
+        "title": "拷贝语义与移动语义",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "构造和赋值是两件事",
+        "line": 24,
+        "id": 1
+       },
+       {
+        "title": "RAII 与异常路径",
+        "line": 54,
+        "id": 2
+       },
+       {
+        "title": "赋值时怎样保住旧值",
+        "line": 71,
+        "id": 3
+       },
+       {
+        "title": "循环引用",
+        "line": 88,
+        "id": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "继承与多态",
+    "chapters": [
+     {
+      "id": "oop/05.继承与派生",
+      "title": "继承与派生",
+      "summary": "用替换关系判断公有继承是否成立，追踪基类子对象、名字隐藏、切片和菱形继承。",
+      "goal": "画出菱形继承中基类子对象的数目，并把不满足替换关系的继承改为组合。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/05.继承与派生.md",
+      "items": [
+       {
+        "title": "基类与派生类",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "公有继承与替换关系",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "公有、保护与私有继承",
+        "line": 14,
+        "id": 2
+       },
+       {
+        "title": "隐藏、重载和切片",
+        "line": 28,
+        "id": 3
+       },
+       {
+        "title": "菱形继承与虚基类",
+        "line": 61,
+        "id": 4
+       },
+       {
+        "title": "虚继承和虚函数",
+        "line": 84,
+        "id": 5
+       }
+      ]
+     },
+     {
+      "id": "oop/06.虚函数与动态多态",
+      "title": "虚函数与动态多态",
+      "summary": "静态类型参与重载决议和默认实参选择，动态类型决定虚调用的最终覆盖函数。",
+      "goal": "预测虚调用的结果，说明抽象基类为何能通过引用使用，以及何时需要虚析构。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/06.虚函数与动态多态.md",
+      "items": [
+       {
+        "title": "静态联编与动态联编",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "虚调用与默认实参",
+        "line": 10,
+        "id": 1
+       },
+       {
+        "title": "编译期做什么，运行期做什么",
+        "line": 50,
+        "id": 2
+       },
+       {
+        "title": "抽象类与虚析构",
+        "line": 64,
+        "id": 3
+       },
+       {
+        "title": "一次虚调用在机器上怎样实现",
+        "line": 70,
+        "id": 4
+       },
+       {
+        "title": "函数是否能被覆盖",
+        "line": 82,
+        "id": 5
+       }
+      ]
+     },
+     {
+      "id": "oop/07.运算符重载与类型转换",
+      "title": "运算符重载与类型转换",
+      "summary": "运算符函数保留原来的语法规则。比较成员与非成员写法，分析复合赋值和类型转换的返回语义。",
+      "goal": "写出 a++、++a 和 a += b 的表达式结果，辨别隐式转换导致的二义性。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/07.运算符重载与类型转换.md",
+      "items": [
+       {
+        "title": "运算符函数",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "操作的语义",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "从复合赋值推导二元运算",
+        "line": 18,
+        "id": 2
+       },
+       {
+        "title": "从表达式还原函数",
+        "line": 61,
+        "id": 3
+       },
+       {
+        "title": "转换方向",
+        "line": 73,
+        "id": 4
+       },
+       {
+        "title": "比较运算的约束",
+        "line": 79,
+        "id": 5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "泛型、容器与输入输出",
+    "chapters": [
+     {
+      "id": "oop/08.模板与泛型程序设计",
+      "title": "模板与泛型程序设计",
+      "summary": "模板把类型或常量参数化。函数模板通过实参推导参与重载，类模板由参数确定具体类型。",
+      "goal": "解释模板实例化的时机，判断泛型函数对实参类型有哪些隐含要求。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/08.模板与泛型程序设计.md",
+      "items": [
+       {
+        "title": "函数模板与实参推导",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "类模板与非类型模板参数",
+        "line": 32,
+        "id": 1
+       },
+       {
+        "title": "实例化与约束",
+        "line": 73,
+        "id": 2
+       },
+       {
+        "title": "静态多态和动态多态",
+        "line": 79,
+        "id": 3
+       },
+       {
+        "title": "重载与特化",
+        "line": 89,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "oop/09.群体数据与标准模板库",
+      "title": "群体数据与标准模板库",
+      "summary": "容器保存元素，迭代器定义访问区间，算法通过迭代器处理元素。容器结构决定操作代价和失效条件。",
+      "goal": "推导顺序容器批量删除的复杂度，解释逻辑末尾、实际末尾和迭代器失效。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/09.群体数据与标准模板库.md",
+      "items": [
+       {
+        "title": "群体与容器",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "区间删除与稳定排序",
+        "line": 21,
+        "id": 1
+       },
+       {
+        "title": "查找和插入的边界",
+        "line": 55,
+        "id": 2
+       },
+       {
+        "title": "地址、位置和元素身份",
+        "line": 59,
+        "id": 3
+       },
+       {
+        "title": "选择最大元素",
+        "line": 65,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "oop/10.输入输出流与异常处理",
+      "title": "输入输出流与异常处理",
+      "summary": "流状态反映提取是否成功，异常在调用栈上寻求匹配的处理程序，局部对象在栈展开时依次清理。",
+      "goal": "区分 EOF 和格式错误，说明如何让按行读取的操作提供强异常保证。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/10.输入输出流与异常处理.md",
+      "items": [
+       {
+        "title": "流的抽象",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "异常的抛出与捕获",
+        "line": 10,
+        "id": 1
+       },
+       {
+        "title": "按行读取记录",
+        "line": 14,
+        "id": 2
+       },
+       {
+        "title": "先校验整张表，再提交",
+        "line": 25,
+        "id": 3
+       },
+       {
+        "title": "流状态和末尾换行",
+        "line": 77,
+        "id": 4
+       },
+       {
+        "title": "异常安全的三个层次",
+        "line": 89,
+        "id": 5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "面向对象设计",
+    "chapters": [
+     {
+      "id": "oop/11.对象关系与面向对象设计",
+      "title": "对象关系与面向对象设计",
+      "summary": "区分依赖、关联、聚合、组合和泛化，用多重性、所有权和接口契约描述对象协作。",
+      "goal": "读懂类图中的方向和多重性，判断一个关系是否要求共同生存期，并为变化的行为划分接口。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/11.对象关系与面向对象设计.md",
+      "items": [
+       {
+        "title": "分析、设计和实现",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "类图中的关系",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "对象关系如何落到代码",
+        "line": 30,
+        "id": 2
+       },
+       {
+        "title": "内聚、耦合与变化",
+        "line": 55,
+        "id": 3
+       },
+       {
+        "title": "静态结构与运行时协作",
+        "line": 65,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "oop/12.课程设计与技能系统",
+      "title": "课程设计与技能系统",
+      "summary": "从状态归属和失败契约出发，把只读规则、实例状态和可替换操作组织成一个可测试的小程序。",
+      "goal": "验证两个实例互不影响，时间刚好到期时可用，余额不足时不发生部分修改。",
+      "path": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/12.课程设计与技能系统.md",
+      "items": [
+       {
+        "title": "设计目标与边界",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "状态归属",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "C++17 实现",
+        "line": 21,
+        "id": 2
+       },
+       {
+        "title": "对照执行轨迹",
+        "line": 105,
+        "id": 3
+       },
+       {
+        "title": "设计检查",
+        "line": 117,
+        "id": 4
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "intro": "Documents/Structured Notes/02.计算机基础/面向对象程序设计/_目录.md"
+ },
+ {
+  "id": "parallel",
+  "title": "并行计算",
+  "name": "并行计算",
+  "category": "02 · 计算机基础",
+  "icon": "cpu",
+  "guide": "参考陈国良《并行计算——结构·算法·编程》第 3 版。理解体系结构和性能模型，分析并行算法，学习 OpenMP、MPI 与 CUDA。",
+  "branches": [
+   "Documents/Structured Notes/02.计算机基础/并行计算/"
+  ],
+  "groups": [
+   {
+    "name": "并行结构与性能",
+    "chapters": [
+     {
+      "id": "parallel/01.并行性与并行计算机结构",
+      "title": "并行性与并行计算机结构",
+      "summary": "从指令流、数据流和地址空间三个角度区分并行结构，解释共享存储、分布存储与混合系统。",
+      "goal": "判断一段计算允许哪些操作同时进行，区分 SIMD、MIMD、SPMD 和共享地址空间。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/01.并行性与并行计算机结构.md",
+      "items": [
+       {
+        "title": "并行性的含义",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "流水线的理想时间",
+        "line": 17,
+        "id": 1
+       },
+       {
+        "title": "Flynn 分类",
+        "line": 28,
+        "id": 2
+       },
+       {
+        "title": "存储结构",
+        "line": 41,
+        "id": 3
+       },
+       {
+        "title": "数据并行与任务并行",
+        "line": 57,
+        "id": 4
+       },
+       {
+        "title": "教材",
+        "line": 63,
+        "id": 5
+       }
+      ]
+     },
+     {
+      "id": "parallel/02.互连网络与通信开销",
+      "title": "互连网络与通信开销",
+      "summary": "用度、直径、对剖带宽和启动时间衡量通信，比较点到点、广播、归约及全互换。",
+      "goal": "计算网格与超立方体的直径，并在给定通信假设下推导树形广播的时间。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/02.互连网络与通信开销.md",
+      "items": [
+       {
+        "title": "互连网络的表示",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "常用静态拓扑",
+        "line": 11,
+        "id": 1
+       },
+       {
+        "title": "消息启动与传输",
+        "line": 28,
+        "id": 2
+       },
+       {
+        "title": "集合通信",
+        "line": 40,
+        "id": 3
+       },
+       {
+        "title": "广播的两种实现",
+        "line": 51,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/03.加速比与可扩放性",
+      "title": "加速比与可扩放性",
+      "summary": "从串行基准和处理器时间推导加速比、效率、开销与等效率函数，区分强扩展和弱扩展。",
+      "goal": "在固定规模和扩大规模两种假设下分别推导 Amdahl 与 Gustafson 公式。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/03.加速比与可扩放性.md",
+      "items": [
+       {
+        "title": "运行时间、加速比与效率",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "Amdahl 定律与强扩展",
+        "line": 21,
+        "id": 1
+       },
+       {
+        "title": "Gustafson 定律与弱扩展",
+        "line": 34,
+        "id": 2
+       },
+       {
+        "title": "等效率函数",
+        "line": 46,
+        "id": 3
+       },
+       {
+        "title": "超线性加速",
+        "line": 56,
+        "id": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "并行算法设计",
+    "chapters": [
+     {
+      "id": "parallel/04.并行计算模型与算法设计",
+      "title": "并行计算模型与算法设计",
+      "summary": "用 PRAM、BSP 和工作量与跨度模型区分计算成本、通信成本与依赖下界，按数据相关性划分任务。",
+      "goal": "从任务图求工作量和最长路径，判断循环能否并行，并选择合适的划分与映射方式。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/04.并行计算模型与算法设计.md",
+      "items": [
+       {
+        "title": "PRAM 模型",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "BSP 模型",
+        "line": 17,
+        "id": 1
+       },
+       {
+        "title": "工作量与跨度",
+        "line": 27,
+        "id": 2
+       },
+       {
+        "title": "数据相关与循环并行化",
+        "line": 46,
+        "id": 3
+       },
+       {
+        "title": "PCAM 设计方法",
+        "line": 58,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/05.归约与并行前缀和",
+      "title": "归约与并行前缀和",
+      "summary": "用结合律重排表达式树，比较逐轮倍增和上下扫描的工作量、跨度及空间开销。",
+      "goal": "对非二次幂长度的输入手算排他扫描，解释下扫时左右孩子分别继承什么值。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/05.归约与并行前缀和.md",
+      "items": [
+       {
+        "title": "归约的定义",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "包含式与排他式扫描",
+        "line": 23,
+        "id": 1
+       },
+       {
+        "title": "Hillis–Steele 倍增",
+        "line": 33,
+        "id": 2
+       },
+       {
+        "title": "Blelloch 上扫与下扫",
+        "line": 39,
+        "id": 3
+       },
+       {
+        "title": "从前缀和得到写入位置",
+        "line": 77,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/06.并行排序与图遍历",
+      "title": "并行排序与图遍历",
+      "summary": "比较排序网络、采样划分和按层图遍历，分析比较次数、通信轮数、负载不均与并发发现。",
+      "goal": "写出双调排序的配对规则，解释样本排序遇到大量重复键时如何划桶，以及并行 BFS 为什么要按层同步。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/06.并行排序与图遍历.md",
+      "items": [
+       {
+        "title": "比较交换与排序网络",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "双调排序",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "正则采样排序",
+        "line": 54,
+        "id": 2
+       },
+       {
+        "title": "分层并行的广度优先搜索",
+        "line": 65,
+        "id": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "并行数值算法",
+    "chapters": [
+     {
+      "id": "parallel/07.矩阵运算与线性方程组",
+      "title": "矩阵运算与线性方程组",
+      "summary": "从输出元素的依赖推导矩阵乘法的一维与二维划分，分析消元、Jacobi 迭代和稀疏矩阵向量乘。",
+      "goal": "比较行划分和二维分块的通信量，说明消元和迭代法每一步必须等待哪些数据。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/07.矩阵运算与线性方程组.md",
+      "items": [
+       {
+        "title": "矩阵向量乘与划分方向",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "矩阵乘法与数据复用",
+        "line": 22,
+        "id": 1
+       },
+       {
+        "title": "二维分块与通信量",
+        "line": 51,
+        "id": 2
+       },
+       {
+        "title": "高斯消元与主元依赖",
+        "line": 69,
+        "id": 3
+       },
+       {
+        "title": "Jacobi 迭代",
+        "line": 79,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/08.快速傅里叶变换的并行算法",
+      "title": "快速傅里叶变换的并行算法",
+      "summary": "从离散傅里叶变换的奇偶分解推导基二蝶形、位逆序和跨处理器数据交换。",
+      "goal": "计算四点变换，画出同一层蝶形的读写位置，推导工作量、跨度和通信层数。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/08.快速傅里叶变换的并行算法.md",
+      "items": [
+       {
+        "title": "离散傅里叶变换",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "奇偶分解与蝶形",
+        "line": 13,
+        "id": 1
+       },
+       {
+        "title": "位逆序与分层计算",
+        "line": 30,
+        "id": 2
+       },
+       {
+        "title": "一层蝶形的并行实现",
+        "line": 46,
+        "id": 3
+       },
+       {
+        "title": "运算量与跨节点交换",
+        "line": 81,
+        "id": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "并行程序设计与优化",
+    "chapters": [
+     {
+      "id": "parallel/09.共享存储与线程同步",
+      "title": "共享存储与线程同步",
+      "summary": "区分数据竞争、原子性、可见性与执行顺序，分析互斥、条件等待、屏障和伪共享。",
+      "goal": "判断冲突访问是否有先发生关系，说明怎样用局部累加减少共享写入。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/09.共享存储与线程同步.md",
+      "items": [
+       {
+        "title": "共享地址空间与数据竞争",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "同步原语",
+        "line": 16,
+        "id": 1
+       },
+       {
+        "title": "一次发布和一次读取",
+        "line": 28,
+        "id": 2
+       },
+       {
+        "title": "数据划分与局部归约",
+        "line": 56,
+        "id": 3
+       },
+       {
+        "title": "真共享与伪共享",
+        "line": 67,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/10.OpenMP 并行程序设计",
+      "title": "OpenMP 并行程序设计",
+      "summary": "从线程组、数据环境和工作共享出发，解释循环调度、归约、任务和隐式屏障的语义。",
+      "goal": "给串行循环划分共享量和私有量，推导归约结果并判断能否移除循环末尾的屏障。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/10.OpenMP 并行程序设计.md",
+      "items": [
+       {
+        "title": "并行域与工作共享",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "数据环境",
+        "line": 14,
+        "id": 1
+       },
+       {
+        "title": "带归约的并行循环",
+        "line": 27,
+        "id": 2
+       },
+       {
+        "title": "调度策略与粒度",
+        "line": 56,
+        "id": 3
+       },
+       {
+        "title": "同步构造与显式任务",
+        "line": 65,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/11.MPI 消息传递程序设计",
+      "title": "MPI 消息传递程序设计",
+      "summary": "进程通过通信器、进程编号和消息标签建立通信，点对点操作与集合操作有不同的匹配和完成规则。",
+      "goal": "给不能整除的输入划分区间，用归约合并结果，并说明发送完成后何时可以复用缓冲区。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/11.MPI 消息传递程序设计.md",
+      "items": [
+       {
+        "title": "进程、通信器和编号",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "点到点消息的匹配",
+        "line": 10,
+        "id": 1
+       },
+       {
+        "title": "环形交换与边界数据",
+        "line": 24,
+        "id": 2
+       },
+       {
+        "title": "集合通信与归约",
+        "line": 45,
+        "id": 3
+       }
+      ]
+     },
+     {
+      "id": "parallel/12.GPU 并行计算与 CUDA",
+      "title": "GPU 并行计算与 CUDA",
+      "summary": "从线程块独立性推导全局下标、访存合并、共享存储和块内归约，区分块内同步与全局阶段边界。",
+      "goal": "推导一维线程编号，解释尾块线程如何安全参与屏障，区分局部归约与完整归约。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/12.GPU 并行计算与 CUDA.md",
+      "items": [
+       {
+        "title": "线程层次与执行模型",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "索引与覆盖范围",
+        "line": 15,
+        "id": 1
+       },
+       {
+        "title": "存储层次与访问模式",
+        "line": 29,
+        "id": 2
+       },
+       {
+        "title": "块内归约与同步",
+        "line": 37,
+        "id": 3
+       },
+       {
+        "title": "主机与设备之间的时间",
+        "line": 61,
+        "id": 4
+       }
+      ]
+     },
+     {
+      "id": "parallel/13.性能测量与并行优化",
+      "title": "性能测量与并行优化",
+      "summary": "用运行时间、算术强度和带宽上界定位瓶颈，分开评估额外工作、等待、访存与数值误差。",
+      "goal": "计算一个循环的算术强度和性能上界，设计具有串行基准、正确性校验和重复测量的实验。",
+      "path": "Documents/Structured Notes/02.计算机基础/并行计算/13.性能测量与并行优化.md",
+      "items": [
+       {
+        "title": "计时范围与串行基准",
+        "line": 2,
+        "id": 0
+       },
+       {
+        "title": "Roofline 模型",
+        "line": 17,
+        "id": 1
+       },
+       {
+        "title": "负载不平衡",
+        "line": 30,
+        "id": 2
+       },
+       {
+        "title": "可重复的计时实验",
+        "line": 40,
+        "id": 3
+       },
+       {
+        "title": "数值正确性与可重复性",
+        "line": 77,
+        "id": 4
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "intro": "Documents/Structured Notes/02.计算机基础/并行计算/_目录.md"
  },
  {
   "id": "cpp",
@@ -21178,24 +22673,31 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/02.生命周期与所有权/01.运算符重载.md",
       "items": [
        {
-        "title": "成员与非成员选择",
-        "id": 0
-       },
-       {
-        "title": "前置与后置自增",
-        "id": 1
+        "title": "成员与非成员",
+        "id": 0,
+        "line": 2,
+        "depth": 1
        },
        {
         "title": "复合赋值与二元运算",
-        "id": 2
+        "id": 2,
+        "line": 4
        },
        {
-        "title": "流插入与返回引用",
-        "id": 3
+        "title": "流插入",
+        "id": 3,
+        "line": 27,
+        "depth": 1
        },
        {
-        "title": "三路比较",
-        "id": 4
+        "title": "前置与后置自增",
+        "id": 1,
+        "line": 29
+       },
+       {
+        "title": "比较与三路比较",
+        "id": 4,
+        "line": 45
        }
       ],
       "summary": "重载可以给用户类型赋予自然的操作语义，但不会改变运算符的优先级和结合性。成对实现比较和算术操作时要保持行为一致。"
@@ -21550,21 +23052,26 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/05.queue.md",
       "items": [
        {
-        "title": "FIFO 与判空",
-        "id": 0
+        "title": "先进先出与判空",
+        "id": 0,
+        "line": 2
        },
        {
-        "title": "front、back 与 pop",
-        "line": 0,
-        "id": 1
+        "title": "读取并移除队首",
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "priority_queue 比较器",
-        "id": 2
+        "title": "比较器与优先级",
+        "id": 2,
+        "line": 23
        },
        {
-        "title": "堆操作复杂度",
-        "id": 3
+        "title": "建堆与动态更新",
+        "id": 3,
+        "line": 46,
+        "depth": 1
        }
       ],
       "summary": "队列从尾端加入、从前端移除，适合维护按到达顺序处理的任务。优先队列另按比较规则选择下一项。"
@@ -21577,20 +23084,25 @@ const routes = [
       "items": [
        {
         "title": "适配器与底层容器",
-        "id": 0
+        "id": 0,
+        "line": 2,
+        "depth": 1
        },
        {
-        "title": "push、top 与 pop",
-        "line": 7,
+        "title": "读取与删除",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "空栈前提",
-        "id": 2
+        "title": "空栈、引用与异常",
+        "id": 2,
+        "line": 22,
+        "depth": 1
        },
        {
-        "title": "单调栈实战",
-        "id": 3
+        "title": "单调栈的存储选择",
+        "id": 3,
+        "line": 24
        }
       ],
       "summary": "栈适配器只暴露后进先出的接口。top 用于观察栈顶，pop 负责移除，读取前要先确认栈非空。"
@@ -21628,24 +23140,32 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/08.tuple.md",
       "items": [
        {
-        "title": "构造与 make_tuple",
-        "id": 0
+        "title": "构造与类型推导",
+        "id": 0,
+        "line": 2,
+        "depth": 1
        },
        {
-        "title": "get 与 tuple_size",
-        "id": 1
+        "title": "get 与编译期长度",
+        "id": 1,
+        "line": 4
        },
        {
         "title": "tie 与结构化绑定",
-        "id": 2
+        "id": 2,
+        "line": 8,
+        "depth": 1
        },
        {
-        "title": "apply 与索引序列",
-        "id": 3
+        "title": "apply 与参数展开",
+        "id": 3,
+        "line": 25
        },
        {
-        "title": "引用元组的悬垂风险",
-        "id": 4
+        "title": "引用寿命",
+        "id": 4,
+        "line": 37,
+        "depth": 1
        }
       ],
       "summary": "tuple 在编译期确定各位置的类型。结构化绑定便于拆开多返回值，字段含义复杂时具名结构通常更清楚。"
@@ -21657,33 +23177,36 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/09.map.md",
       "items": [
        {
-        "title": "注意事项",
-        "line": 79,
-        "id": 0
-       },
-       {
-        "title": "multimap",
-        "line": 94,
-        "id": 1
-       },
-       {
-        "title": "注意事项",
-        "depth": 1,
-        "line": 185,
-        "id": 2
-       },
-       {
         "title": "find、at 与 operator[]",
-        "line": 25,
+        "line": 4,
         "id": 3
        },
        {
         "title": "try_emplace 与 insert_or_assign",
-        "id": 4
+        "id": 4,
+        "line": 15
        },
        {
-        "title": "有序范围查询",
-        "id": 5
+        "title": "有序区间与复杂度",
+        "id": 5,
+        "line": 37
+       },
+       {
+        "title": "迭代器与键的稳定性",
+        "line": 52,
+        "id": 0,
+        "depth": 1
+       },
+       {
+        "title": "multimap 的等价键区间",
+        "line": 54,
+        "id": 1
+       },
+       {
+        "title": "删除一个或全部等价键",
+        "depth": 1,
+        "line": 68,
+        "id": 2
        }
       ],
       "summary": "map 按比较器定义的键顺序组织元素。下标访问缺失键时会插入默认值，只需查询时应选用不会改动容器的接口。"
@@ -21695,22 +23218,25 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/10.set.md",
       "items": [
        {
-        "title": "multiset",
-        "line": 47,
+        "title": "严格弱序与键等价",
+        "id": 2,
+        "line": 2
+       },
+       {
+        "title": "multiset 的副本与边界",
+        "line": 8,
         "id": 0
        },
        {
-        "title": "unordered_set与unordered_multiset",
-        "line": 55,
-        "id": 1
-       },
-       {
-        "title": "严格弱序与键等价",
-        "id": 2
-       },
-       {
         "title": "区间删除与重复计数",
-        "id": 3
+        "id": 3,
+        "line": 34,
+        "depth": 1
+       },
+       {
+        "title": "无序集合的查询代价",
+        "line": 36,
+        "id": 1
        }
       ],
       "summary": "set 根据比较器判定两个键是否等价。要让查找和插入一致，比较器必须满足严格弱序，不能把相等也判成小于。"
@@ -21722,22 +23248,25 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/11.unordered_map.md",
       "items": [
        {
-        "title": "unordered_multimap",
-        "line": 76,
-        "id": 0
+        "title": "平均与最坏查找成本",
+        "id": 3,
+        "line": 2,
+        "depth": 1
        },
        {
-        "title": "哈希与相等的一致性",
-        "id": 1
+        "title": "散列与相等必须一致",
+        "id": 1,
+        "line": 4
        },
        {
-        "title": "reserve 与 rehash",
-        "line": 66,
+        "title": "reserve、rehash 与迭代器",
+        "line": 42,
         "id": 2
        },
        {
-        "title": "平均和最坏复杂度",
-        "id": 3
+        "title": "unordered_multimap",
+        "line": 48,
+        "id": 0
        }
       ],
       "summary": "unordered_map 先按哈希选择桶，再比较键是否相等。扩容重排可能使迭代器失效，估计元素数量后可预留容量。"
@@ -21749,25 +23278,33 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/03.STL 与算法/12.sort函数.md",
       "items": [
        {
-        "title": "随机访问迭代器要求",
-        "id": 0
+        "title": "区间与迭代器",
+        "id": 0,
+        "line": 2,
+        "depth": 1
        },
        {
         "title": "严格弱序",
-        "line": 58,
+        "line": 4,
         "id": 1
        },
        {
-        "title": "stable_sort",
-        "id": 2
+        "title": "主键和次键",
+        "id": 3,
+        "line": 8,
+        "depth": 1
        },
        {
-        "title": "自定义比较与重复值",
-        "id": 3
+        "title": "稳定性",
+        "id": 2,
+        "line": 32,
+        "depth": 1
        },
        {
-        "title": "比较次数与复杂度",
-        "id": 4
+        "title": "比较次数与实现选择",
+        "id": 4,
+        "line": 34,
+        "depth": 1
        }
       ],
       "summary": "sort 依赖严格弱序，等价元素的先后关系没有保证。有多轮排序或保留输入顺序的需求时要考虑稳定排序。"
@@ -21780,20 +23317,26 @@ const routes = [
       "items": [
        {
         "title": "分区前提",
-        "id": 0
+        "id": 0,
+        "line": 2,
+        "depth": 1
        },
        {
-        "title": "lower_bound 与 upper_bound",
-        "line": 0,
-        "id": 1
+        "title": "比较方向与返回位置",
+        "line": 4,
+        "id": 1,
+        "depth": 1
        },
        {
         "title": "equal_range 与空区间",
-        "id": 2
+        "id": 2,
+        "line": 11
        },
        {
-        "title": "成员查找与通用算法的代价",
-        "id": 3
+        "title": "比较与迭代器推进",
+        "id": 3,
+        "line": 33,
+        "depth": 1
        }
       ],
       "summary": "升序范围中 lower_bound 找第一个不小于目标的元素，upper_bound 找第一个大于目标的元素。两者之间正好容纳所有等值项。"
@@ -22242,21 +23785,26 @@ const routes = [
       "path": "Documents/Structured Notes/03.编程语言/C++/04.泛型与抽象/06.仿函数.md",
       "items": [
        {
-        "title": "仿函数 = 函数 + 状态",
-        "line": 23,
-        "id": 0
+        "title": "函数对象与闭包",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
         "title": "operator() 与状态",
-        "id": 1
+        "id": 1,
+        "line": 4
        },
        {
-        "title": "const 调用约束",
-        "id": 2
+        "title": "const 调用与比较器",
+        "id": 2,
+        "line": 24,
+        "depth": 1
        },
        {
         "title": "值传递与 std::ref",
-        "id": 3
+        "id": 3,
+        "line": 26
        }
       ],
       "summary": "定义调用运算符后，对象既能像函数一样调用，又能携带状态。算法可能复制这个对象，统计调用次数时尤其要注意状态归属。"
@@ -22526,13 +24074,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "发布数据的同步关系",
         "line": 72,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 80,
+        "line": 76,
         "id": 6
        }
       ],
@@ -22706,18 +24254,18 @@ const routes = [
         "id": 3
        },
        {
-        "title": "高频笔试题",
+        "title": "完美转发与参数类别",
         "line": 37,
         "id": 4
        },
        {
-        "title": "面试高频",
-        "line": 59,
+        "title": "移动后的状态与视图寿命",
+        "line": 55,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 59,
         "id": 6
        }
       ],
@@ -22837,13 +24385,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "协程暂停后的引用",
         "line": 69,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 76,
+        "line": 73,
         "id": 7
        }
       ],
@@ -25372,7 +26920,7 @@ const routes = [
         "id": 4
        },
        {
-        "title": "陷阱清单（笔试/实战双高频）",
+        "title": "延迟调用与异常恢复的边界",
         "line": 56,
         "id": 5
        },
@@ -26554,45 +28102,45 @@ const routes = [
       "items": [
        {
         "title": "事件循环 Event Loop",
-        "line": 2,
+        "line": 0,
         "id": 0
        },
        {
         "title": "回调函数 → 回调地狱",
-        "line": 23,
+        "line": 18,
         "id": 1
        },
        {
         "title": "Promise",
-        "line": 36,
+        "line": 31,
         "id": 2
        },
        {
         "title": "链式调用",
         "depth": 1,
-        "line": 57,
+        "line": 52,
         "id": 3
        },
        {
         "title": "静态方法",
         "depth": 1,
-        "line": 75,
+        "line": 70,
         "id": 4
        },
        {
         "title": "async / await",
-        "line": 97,
+        "line": 92,
         "id": 5
        },
        {
         "title": "并发优化",
         "depth": 1,
-        "line": 120,
+        "line": 115,
         "id": 6
        },
        {
         "title": "实战模板",
-        "line": 133,
+        "line": 128,
         "id": 7
        }
       ],
@@ -27139,7 +28687,7 @@ const routes = [
         "id": 6
        },
        {
-        "title": "学习建议",
+        "title": "泛型参数如何关联两个实参",
         "line": 116,
         "id": 7
        }
@@ -27461,7 +29009,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "常见性能陷阱（面试可考）",
+        "title": "常见性能陷阱",
         "line": 4,
         "id": 1
        },
@@ -31951,7 +33499,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "与 C++ 的关系（面试常问）",
+        "title": "与 C++ 的关系",
         "line": 31,
         "id": 3
        },
@@ -32024,7 +33572,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "常见崩溃模式（面试高频）",
+        "title": "常见崩溃模式",
         "line": 27,
         "id": 3
        },
@@ -32224,37 +33772,37 @@ const routes = [
      },
      {
       "id": "note/Documents/Structured Notes/04.软件开发/桌面应用/Qt/qt面试高频与工程要点",
-      "title": "qt面试高频与工程要点",
+      "title": "Qt 对象生命周期与工程要点",
       "path": "Documents/Structured Notes/04.软件开发/桌面应用/Qt/09.qt面试高频与工程要点.md",
       "items": [
        {
-        "title": "Qt 面试高频与工程要点浓缩",
+        "title": "Qt 对象生命周期与工程要点",
         "line": 0,
         "id": 0
        },
        {
-        "title": "十大高频问题速答",
-        "line": 4,
+        "title": "信号、线程与所有权",
+        "line": 2,
         "id": 1
        },
        {
-        "title": "工程纪律清单",
-        "line": 17,
+        "title": "析构、取消和界面更新",
+        "line": 16,
         "id": 2
        },
        {
-        "title": "与游戏引擎岗位的关联话术",
-        "line": 26,
+        "title": "编辑器中的异步资源预览",
+        "line": 24,
         "id": 3
        },
        {
         "title": "相关",
-        "line": 30,
+        "line": 28,
         "id": 4
        }
       ],
-      "summary": "十大高频速答 + 工程纪律 + 岗位话术",
-      "goal": "用自己的例子复述qt面试高频与工程要点，指出它的适用条件。"
+      "summary": "信号槽的执行线程取决于连接方式与接收上下文。对象所有权、事件循环和销毁时机共同决定异步回调是否安全。",
+      "goal": "跟踪跨线程信号的接收位置与对象销毁顺序，判断何时需要排队连接。"
      }
     ]
    },
@@ -32947,7 +34495,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试答法",
+        "title": "从组件行为到批处理",
         "line": 32,
         "id": 4
        },
@@ -32981,7 +34529,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "生命周期陷阱（面试高频）",
+        "title": "生命周期陷阱",
         "line": 26,
         "id": 3
        },
@@ -33481,12 +35029,12 @@ const routes = [
       "items": [
        {
         "title": "GLM",
-        "line": 29,
+        "line": 26,
         "id": 0
        }
       ],
       "summary": "追踪一个顶点如何成为屏幕像素，就能把坐标空间、变换、投影、采样与光照连成一条可以逐段验证的计算过程。",
-      "line": 11
+      "line": 10
      },
      {
       "id": "math/向量、坐标与空间",
@@ -33496,32 +35044,32 @@ const routes = [
       "items": [
        {
         "title": "点、向量与方向",
-        "line": 82,
+        "line": 73,
         "id": 0
        },
        {
         "title": "点积：投影、夹角与\"同向程度\"",
-        "line": 131,
+        "line": 122,
         "id": 1
        },
        {
         "title": "叉积：方向、面积与手性",
-        "line": 189,
+        "line": 180,
         "id": 2
        },
        {
         "title": "基、坐标与基变换：矩阵的列从哪来",
-        "line": 295,
+        "line": 286,
         "id": 3
        },
        {
         "title": "手性、Y-up 与相机 −Z：约定要能验证",
-        "line": 348,
+        "line": 339,
         "id": 4
        }
       ],
       "summary": "点表示位置，向量表示位移或方向。齐次坐标中最后一维的区别让同一个仿射变换只对位置施加平移。",
-      "line": 74,
+      "line": 71,
       "see": [
        "note/Documents/Structured Notes/数学/微积分/4.空间解析几何"
       ]
@@ -33534,42 +35082,42 @@ const routes = [
       "items": [
        {
         "title": "矩阵就是线性映射：读列，不要读行",
-        "line": 384,
+        "line": 362,
         "id": 0
        },
        {
         "title": "乘法、转置、逆与行列式",
-        "line": 428,
+        "line": 406,
         "id": 1
        },
        {
         "title": "2D 基本变换：从基向量推导",
-        "line": 479,
+        "line": 457,
         "id": 2
        },
        {
         "title": "3D 绕坐标轴旋转与 Rodrigues 公式",
-        "line": 527,
+        "line": 505,
         "id": 3
        },
        {
         "title": "齐次坐标与仿射变换：把平移塞进矩阵",
-        "line": 603,
+        "line": 581,
         "id": 4
        },
        {
         "title": "特征值、SVD、PCA 与极分解 [进阶]",
-        "line": 670,
+        "line": 648,
         "id": 5
        },
        {
         "title": "性能与数值习惯",
-        "line": 705,
+        "line": 683,
         "id": 6
        }
       ],
       "summary": "矩阵的基向量描述局部坐标轴被送到了哪里。连乘时先写清每个变换的输入和输出空间，比机械记忆顺序更可靠。",
-      "line": 374,
+      "line": 360,
       "see": [
        "note/Documents/Incremental Notes/Snippets/TinyRenderer",
        "note/Documents/Structured Notes/Unity/Render/2.Unity坐标变换与HLSL"
@@ -33583,43 +35131,43 @@ const routes = [
       "items": [
        {
         "title": "针孔相机：焦距、视场角与画幅",
-        "line": 743,
+        "line": 708,
         "id": 0
        },
        {
         "title": "LookAt：观察矩阵是相机变换的逆",
-        "line": 763,
+        "line": 728,
         "id": 1
        },
        {
         "title": "透视投影：逐条约束推导",
-        "line": 824,
+        "line": 789,
         "id": 2
        },
        {
         "title": "深度为什么是非线性的",
         "depth": 1,
-        "line": 900,
+        "line": 865,
         "id": 3
        },
        {
         "title": "正交投影：没有近大远小",
-        "line": 918,
+        "line": 883,
         "id": 4
        },
        {
         "title": "视口变换与屏幕拾取",
-        "line": 939,
+        "line": 904,
         "id": 5
        },
        {
         "title": "跨 API 约定速查",
-        "line": 978,
+        "line": 943,
         "id": 6
        }
       ],
       "summary": "从世界空间进入相机空间后，投影生成齐次裁剪坐标。透视除法再把远近关系变成屏幕缩放，视口决定最终像素位置。",
-      "line": 722
+      "line": 695
      },
      {
       "id": "math/法线、切线空间与曲面局部几何",
@@ -33629,22 +35177,22 @@ const routes = [
       "items": [
        {
         "title": "法线变换：为什么是逆转置",
-        "line": 1012,
+        "line": 964,
         "id": 0
        },
        {
         "title": "TBN：从三角形和 UV 构造切线空间",
-        "line": 1059,
+        "line": 1011,
         "id": 1
        },
        {
         "title": "曲面的局部几何 [进阶]",
-        "line": 1142,
+        "line": 1094,
         "id": 2
        }
       ],
       "summary": "非均匀缩放会破坏原法线与切向量的垂直关系。用线性部分的逆转置变换法线，并在使用前重新归一化。",
-      "line": 1002,
+      "line": 962,
       "see": [
        "note/Documents/Structured Notes/Unity/Render/3.材质、纹理与颜色空间"
       ]
@@ -33657,42 +35205,42 @@ const routes = [
       "items": [
        {
         "title": "欧拉角：人类友好，但顺序是约定",
-        "line": 1208,
+        "line": 1147,
         "id": 0
        },
        {
         "title": "轴角与 Rodrigues 公式",
-        "line": 1247,
+        "line": 1186,
         "id": 1
        },
        {
         "title": "四元数代数：旋转的紧凑表示",
-        "line": 1265,
+        "line": 1204,
         "id": 2
        },
        {
         "title": "四元数与矩阵互转",
-        "line": 1337,
+        "line": 1276,
         "id": 3
        },
        {
         "title": "四元数插值：slerp、nlerp 与 GLM 的真实行为",
-        "line": 1376,
+        "line": 1315,
         "id": 4
        },
        {
         "title": "角速度、积分与 ODE [进阶]",
-        "line": 1429,
+        "line": 1368,
         "id": 5
        },
        {
         "title": "旋转表示对比",
-        "line": 1473,
+        "line": 1412,
         "id": 6
        }
       ],
       "summary": "欧拉角便于编辑，矩阵便于同时变换大量向量，单位四元数便于组合与插值。转换前要统一手性、角度单位和旋转次序。",
-      "line": 1197,
+      "line": 1145,
       "see": [
        "note/Documents/Structured Notes/Unity/Designs/4.拓扑、重拓扑与变形准备"
       ]
@@ -33705,37 +35253,37 @@ const routes = [
       "items": [
        {
         "title": "边函数与重心坐标",
-        "line": 1505,
+        "line": 1430,
         "id": 0
        },
        {
         "title": "透视校正插值：光栅化的核心技术点",
-        "line": 1560,
+        "line": 1485,
         "id": 1
        },
        {
         "title": "深度缓冲与 z-fighting",
-        "line": 1595,
+        "line": 1520,
         "id": 2
        },
        {
         "title": "采样、走样与抗锯齿",
-        "line": 1612,
+        "line": 1537,
         "id": 3
        },
        {
         "title": "纹理过滤：双线性、mipmap 与各向异性",
-        "line": 1661,
+        "line": 1586,
         "id": 4
        },
        {
-        "title": "插值、拟合与逼近：GAMES001 的视角",
-        "line": 1698,
+        "title": "插值、拟合与逼近",
+        "line": 1623,
         "id": 5
        }
       ],
       "summary": "光栅化决定哪些采样位置被图元覆盖，重心坐标把顶点属性带入内部。透视投影下还要用齐次分量修正插值。",
-      "line": 1494,
+      "line": 1428,
       "see": [
        "note/Documents/Incremental Notes/Snippets/TinyRenderer"
       ]
@@ -33748,42 +35296,42 @@ const routes = [
       "items": [
        {
         "title": "隐式与显式：两种描述几何的方式",
-        "line": 1738,
+        "line": 1649,
         "id": 0
        },
        {
         "title": "Bezier：用 Bernstein 基控制形状",
-        "line": 1788,
+        "line": 1699,
         "id": 1
        },
        {
         "title": "Hermite 与 Catmull-Rom：经过控制点的插值样条",
-        "line": 1838,
+        "line": 1749,
         "id": 2
        },
        {
         "title": "弧长、匀速与 Frenet 标架",
-        "line": 1896,
+        "line": 1807,
         "id": 3
        },
        {
         "title": "网格：法线、拉普拉斯、曲率与简化",
-        "line": 1925,
+        "line": 1836,
         "id": 4
        },
        {
         "title": "计算几何工具箱 [进阶]",
-        "line": 1962,
+        "line": 1873,
         "id": 5
        },
        {
         "title": "噪声与程序化纹理",
-        "line": 1977,
+        "line": 1888,
         "id": 6
        }
       ],
       "summary": "参数形式便于生成曲面上的点，隐式形式适合判断内外，网格则把连续表面离散成可绘制的图元。三者适合不同查询。",
-      "line": 1727,
+      "line": 1647,
       "see": [
        "note/Documents/Incremental Notes/Snippets/Models"
       ]
@@ -33796,22 +35344,22 @@ const routes = [
       "items": [
        {
         "title": "射线、参数与\"最近命中\"",
-        "line": 2047,
+        "line": 1944,
         "id": 0
        },
        {
         "title": "平面、球与三角形",
-        "line": 2063,
+        "line": 1960,
         "id": 1
        },
        {
         "title": "AABB、BVH 与视锥剔除",
-        "line": 2179,
+        "line": 2076,
         "id": 2
        }
       ],
       "summary": "射线参数给出沿方向的距离尺度。先与包围体求交可以排除大量几何体，维护当前最近命中还能进一步缩短搜索范围。",
-      "line": 2037
+      "line": 1942
      },
      {
       "id": "math/光照、BRDF 与积分",
@@ -33821,42 +35369,42 @@ const routes = [
       "items": [
        {
         "title": "辐射度量学：先把量定清楚",
-        "line": 2243,
+        "line": 2126,
         "id": 0
        },
        {
         "title": "渲染方程与 BRDF",
-        "line": 2281,
+        "line": 2164,
         "id": 1
        },
        {
         "title": "Lambert、Blinn-Phong 与 Fresnel",
-        "line": 2315,
+        "line": 2198,
         "id": 2
        },
        {
         "title": "微表面理论与 PBR",
-        "line": 2365,
+        "line": 2248,
         "id": 3
        },
        {
         "title": "蒙特卡洛积分与路径追踪",
-        "line": 2426,
+        "line": 2309,
         "id": 4
        },
        {
         "title": "IBL 与球谐光照",
-        "line": 2544,
+        "line": 2427,
         "id": 5
        },
        {
         "title": "实现里的常用公式",
-        "line": 2594,
+        "line": 2477,
         "id": 6
        }
       ],
       "summary": "出射辐亮度来自各入射方向的贡献。BRDF 描述表面对不同方向的响应，余弦项反映入射光在表面上的投影。",
-      "line": 2232,
+      "line": 2124,
       "see": [
        "note/Documents/Structured Notes/数学/微积分/5.曲线曲面积分",
        "note/Documents/Structured Notes/Unity/Render/4.光照、阴影与风格化着色"
@@ -33870,42 +35418,42 @@ const routes = [
       "items": [
        {
         "title": "float 的精度分布在原点附近",
-        "line": 2665,
+        "line": 2534,
         "id": 0
        },
        {
         "title": "大世界：让活跃区域靠近原点",
-        "line": 2703,
+        "line": 2572,
         "id": 1
        },
        {
         "title": "GLM 工程纪律",
-        "line": 2716,
+        "line": 2585,
         "id": 2
        },
        {
         "title": "排查清单",
-        "line": 2752,
+        "line": 2621,
         "id": 3
        },
        {
-        "title": "三个检验理解的项目",
-        "line": 2797,
+        "title": "区分舍入误差和坐标约定错误",
+        "line": 2666,
         "id": 4
        },
        {
-        "title": "GAMES001 剩余专题的落点",
-        "line": 2820,
+        "title": "数学工具与几何问题",
+        "line": 2676,
         "id": 5
        },
        {
         "title": "参考资料",
-        "line": 2834,
+        "line": 2688,
         "id": 6
        }
       ],
       "summary": "坐标手性、矩阵布局和乘法顺序是不同约定。用原点、单位轴和一个已知旋转做测试，能区分约定不合与浮点误差。",
-      "line": 2655
+      "line": 2532
      },
      {
       "id": "math/附录 A：GLM 速查表",
@@ -33915,12 +35463,12 @@ const routes = [
       "items": [
        {
         "title": "附录 A：GLM 速查表",
-        "line": 2850,
+        "line": 2704,
         "id": 0
        }
       ],
       "summary": "把 GLM 调用对应到输入空间、输出空间和角度单位上。用一个已知点核对结果，比只看矩阵中的数字更直观。",
-      "line": 2850
+      "line": 2704
      },
      {
       "id": "math/附录 B：一页公式卡",
@@ -33930,27 +35478,27 @@ const routes = [
       "items": [
        {
         "title": "附录 B：一页公式卡",
-        "line": 2892,
+        "line": 2746,
         "id": 0
        }
       ],
       "summary": "公式的适用条件与公式本身同样重要。代入前先核对向量是否归一化、矩阵是否可逆，以及参与运算的量是否处于同一空间。",
-      "line": 2892
+      "line": 2746
      },
      {
       "id": "math/结语：把数学变成调试能力",
-      "title": "结语：把数学变成调试能力",
+      "title": "变换与采样的数值检查",
       "goal": "从错误画面倒推空间变换，给出可复现的最小验证场景。",
       "path": "Documents/Structured Notes/05.计算机图形学/3D 数学/01.3D数学基础.md",
       "items": [
        {
-        "title": "结语：把数学变成调试能力",
-        "line": 2971,
+        "title": "变换与采样的数值检查",
+        "line": 2825,
         "id": 0
        }
       ],
       "summary": "遇到画面异常时，依次可视化坐标轴、法线、深度和光照项。找到第一个偏离预期的中间量，往往就能定位出错的变换。",
-      "line": 2971
+      "line": 2825
      },
      {
       "id": "math/三角学",
@@ -34067,13 +35615,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "方向判断的退化情形",
         "line": 62,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 66,
         "id": 6
        }
       ],
@@ -34096,12 +35644,12 @@ const routes = [
         "id": 1
        },
        {
-        "title": "核心公式（手写题清单）",
+        "title": "核心公式",
         "line": 15,
         "id": 2
        },
        {
-        "title": "插值：Nlerp 与 Slerp（必考）",
+        "title": "插值：Nlerp 与 Slerp",
         "line": 39,
         "id": 3
        },
@@ -34116,13 +35664,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "旋转插值的符号连续性",
         "line": 78,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 85,
+        "line": 82,
         "id": 7
        }
       ],
@@ -34160,13 +35708,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "与帧率无关的指数跟随",
         "line": 65,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 71,
+        "line": 69,
         "id": 6
        }
       ],
@@ -34204,13 +35752,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "按弧长而非参数匀速",
         "line": 65,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 72,
+        "line": 69,
         "id": 6
        }
       ],
@@ -34248,13 +35796,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "先求相对位置再降精度",
         "line": 52,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 59,
+        "line": 56,
         "id": 6
        }
       ],
@@ -34312,13 +35860,13 @@ const routes = [
         "id": 8
        },
        {
-        "title": "面试高频",
+        "title": "稳定地计算夹角",
         "line": 81,
         "id": 9
        },
        {
         "title": "延伸",
-        "line": 87,
+        "line": 85,
         "id": 10
        }
       ],
@@ -34361,13 +35909,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "定点数的范围预算",
         "line": 68,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 75,
+        "line": 72,
         "id": 7
        }
       ],
@@ -34405,13 +35953,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "随机流与回放兼容",
         "line": 67,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 74,
+        "line": 71,
         "id": 6
        }
       ],
@@ -34449,13 +35997,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "射线与平行轴",
         "line": 90,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 97,
+        "line": 94,
         "id": 6
        }
       ],
@@ -34498,13 +36046,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "用支撑点隐式构造差集",
         "line": 74,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 81,
+        "line": 78,
         "id": 7
        }
       ],
@@ -34537,13 +36085,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试高频",
+        "title": "估计量与采样分布",
         "line": 59,
         "id": 4
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 63,
         "id": 5
        }
       ],
@@ -37695,13 +39243,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试叙事点",
+        "title": "命令录制的成本与错误定位",
         "line": 31,
         "id": 5
        },
        {
         "title": "相关",
-        "line": 36,
+        "line": 37,
         "id": 6
        }
       ],
@@ -39269,13 +40817,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "从读写关系生成帧依赖",
         "line": 62,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 66,
         "id": 6
        }
       ],
@@ -39308,18 +40856,18 @@ const routes = [
         "id": 3
        },
        {
-        "title": "抽象的代价与取舍（架构题）",
+        "title": "抽象的代价与取舍",
         "line": 52,
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "资源状态与实际依赖",
         "line": 63,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 70,
+        "line": 67,
         "id": 6
        }
       ],
@@ -39342,7 +40890,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "量化与压缩（面试计算题）",
+        "title": "量化与压缩",
         "line": 19,
         "id": 2
        },
@@ -39362,13 +40910,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "索引复用的边界",
         "line": 53,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 60,
+        "line": 57,
         "id": 7
        }
       ],
@@ -39406,13 +40954,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "每帧常量的复用条件",
         "line": 59,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 63,
         "id": 6
        }
       ],
@@ -39435,7 +40983,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "渲染队列与 SortKey（手写题）",
+        "title": "渲染队列与 SortKey",
         "line": 27,
         "id": 2
        },
@@ -39445,13 +40993,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试高频",
+        "title": "排序键与绘制目标",
         "line": 60,
         "id": 4
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 5
        }
       ],
@@ -39489,13 +41037,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "光源列表容量",
         "line": 59,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 63,
         "id": 6
        }
       ],
@@ -39533,13 +41081,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "透明合成的顺序",
         "line": 50,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 57,
+        "line": 54,
         "id": 6
        }
       ],
@@ -39582,13 +41130,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "后处理资源的生存期",
         "line": 66,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 73,
+        "line": 70,
         "id": 7
        }
       ],
@@ -39631,13 +41179,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "录制命令时的所有权",
         "line": 54,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 61,
+        "line": 58,
         "id": 7
        }
       ],
@@ -39675,13 +41223,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "帧数上限与输入延迟",
         "line": 60,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 6
        }
       ],
@@ -39724,13 +41272,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "片上复用与外存流量",
         "line": 59,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 63,
         "id": 7
        }
       ],
@@ -39778,13 +41326,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "缩小时先限制频率",
         "line": 49,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 56,
+        "line": 53,
         "id": 7
        }
       ],
@@ -39807,7 +41355,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "直方图均衡化（必考算法）",
+        "title": "直方图均衡化",
         "line": 15,
         "id": 2
        },
@@ -39822,13 +41370,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "灰度映射与颜色保持",
         "line": 48,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 55,
+        "line": 52,
         "id": 6
        }
       ],
@@ -39866,13 +41414,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "核分离与边界条件",
         "line": 55,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 59,
         "id": 6
        }
       ],
@@ -39895,7 +41443,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "频域滤波流程（模板背诵）",
+        "title": "频域滤波流程",
         "line": 15,
         "id": 2
        },
@@ -39905,18 +41453,18 @@ const routes = [
         "id": 3
        },
        {
-        "title": "相位的重要性（认知题）",
+        "title": "相位的重要性",
         "line": 36,
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "频域相乘的边界",
         "line": 44,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 52,
+        "line": 48,
         "id": 6
        }
       ],
@@ -39944,7 +41492,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "Canny 边缘检测（必考四步）",
+        "title": "Canny 边缘检测",
         "line": 26,
         "id": 3
        },
@@ -39964,13 +41512,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "从梯度带到连通轮廓",
         "line": 61,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 65,
         "id": 8
        }
       ],
@@ -40013,13 +41561,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "结构元素决定保留的尺度",
         "line": 49,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 57,
+        "line": 53,
         "id": 7
        }
       ],
@@ -40062,13 +41610,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "全局阈值的适用范围",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 60,
         "id": 7
        }
       ],
@@ -40091,7 +41639,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "JPEG 的流水线（必考）",
+        "title": "JPEG 的流水线",
         "line": 13,
         "id": 2
        },
@@ -40101,7 +41649,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "编码定理速记（理论题）",
+        "title": "编码定理速记",
         "line": 34,
         "id": 4
        },
@@ -40111,13 +41659,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "文件压缩与纹理随机访问",
         "line": 53,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 60,
+        "line": 57,
         "id": 7
        }
       ],
@@ -40160,13 +41708,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "历史帧何时失效",
         "line": 48,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 55,
+        "line": 52,
         "id": 7
        }
       ],
@@ -41710,7 +43258,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "商业引擎对比（面试常问）",
+        "title": "商业引擎对比",
         "line": 37,
         "id": 3
        },
@@ -41720,13 +43268,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "模块边界由依赖方向决定",
         "line": 58,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 64,
+        "line": 62,
         "id": 6
        }
       ],
@@ -41754,13 +43302,13 @@ const routes = [
         "id": 2
        },
        {
-        "title": "学习路线建议",
-        "line": 40,
+        "title": "一帧中的数据依赖",
+        "line": 35,
         "id": 3
        },
        {
         "title": "相关",
-        "line": 47,
+        "line": 42,
         "id": 4
        }
       ],
@@ -41822,13 +43370,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "固定步长与展示时刻",
         "line": 60,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 64,
         "id": 6
        }
       ],
@@ -41851,12 +43399,12 @@ const routes = [
         "id": 1
        },
        {
-        "title": "矩阵变换（手写题集中区）",
+        "title": "矩阵变换",
         "line": 27,
         "id": 2
        },
        {
-        "title": "四元数（面试必考）",
+        "title": "四元数",
         "line": 41,
         "id": 3
        },
@@ -41866,18 +43414,18 @@ const routes = [
         "id": 4
        },
        {
-        "title": "线性代数高频实现题（引擎笔试清单）",
+        "title": "用几何不变量校验数学库",
         "line": 68,
         "id": 5
        },
        {
-        "title": "面试高频",
-        "line": 78,
+        "title": "矩阵布局与乘法约定",
+        "line": 75,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 85,
+        "line": 79,
         "id": 7
        }
       ],
@@ -41920,13 +43468,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "平台接口的语义差异",
         "line": 59,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 63,
         "id": 7
        }
       ],
@@ -41959,7 +43507,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "对比总结（面试背诵版）",
+        "title": "对象组合与批量处理的取舍",
         "line": 55,
         "id": 4
        },
@@ -41969,13 +43517,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "结构变化与迭代失效",
         "line": 72,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 78,
+        "line": 76,
         "id": 7
        }
       ],
@@ -42003,7 +43551,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "C++ 语言层规则（笔试常考）",
+        "title": "C++ 语言层规则",
         "line": 48,
         "id": 3
        },
@@ -42013,13 +43561,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "代际句柄与内存回收",
         "line": 65,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 72,
+        "line": 69,
         "id": 6
        }
       ],
@@ -42072,13 +43620,13 @@ const routes = [
         "id": 7
        },
        {
-        "title": "面试高频",
+        "title": "循环引用的恢复顺序",
         "line": 96,
         "id": 8
        },
        {
         "title": "延伸",
-        "line": 103,
+        "line": 100,
         "id": 9
        }
       ],
@@ -42121,7 +43669,7 @@ const routes = [
         "id": 5
        },
        {
-        "title": "立即 vs 延迟（面试重点）",
+        "title": "立即分发与延迟分发",
         "line": 55,
         "id": 6
        },
@@ -42136,13 +43684,13 @@ const routes = [
         "id": 8
        },
        {
-        "title": "面试高频",
+        "title": "事件分发期间的修改",
         "line": 87,
         "id": 9
        },
        {
         "title": "延伸",
-        "line": 93,
+        "line": 91,
         "id": 10
        }
       ],
@@ -42165,7 +43713,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "空间划分结构对比（笔试重点）",
+        "title": "空间划分结构对比",
         "line": 17,
         "id": 2
        },
@@ -42180,13 +43728,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "场景层级与空间索引",
         "line": 62,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 66,
         "id": 6
        }
       ],
@@ -42219,7 +43767,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "碰撞检测全流程（面试背诵）",
+        "title": "碰撞检测全流程",
         "line": 39,
         "id": 4
        },
@@ -42234,13 +43782,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "位置的写入方",
         "line": 65,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 72,
+        "line": 69,
         "id": 8
        }
       ],
@@ -42273,23 +43821,23 @@ const routes = [
         "id": 3
        },
        {
-        "title": "数据竞争与安全设计（笔试最爱）",
+        "title": "数据竞争与安全设计",
         "line": 45,
         "id": 4
        },
        {
-        "title": "SIMD 与缓存（单核也要压榨）",
-        "line": 70,
+        "title": "SIMD 与缓存局部性",
+        "line": 99,
         "id": 5
        },
        {
-        "title": "面试高频",
-        "line": 75,
+        "title": "任务图与共享写入",
+        "line": 104,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 83,
+        "line": 108,
         "id": 7
        }
       ],
@@ -42331,7 +43879,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "Lua 绑定（笔试可能手写思路）",
+        "title": "Lua 绑定",
         "line": 15,
         "id": 2
        },
@@ -42351,13 +43899,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "脚本更新与旧闭包",
         "line": 65,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 72,
+        "line": 69,
         "id": 7
        }
       ],
@@ -42400,13 +43948,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "从一帧的等待点反查",
         "line": 58,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 65,
+        "line": 62,
         "id": 7
        }
       ],
@@ -42857,7 +44405,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "管线的三条黄金属性（面试背诵）",
+        "title": "确定性、增量构建与可追踪性",
         "line": 29,
         "id": 3
        },
@@ -42872,13 +44420,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "增量构建的输入集合",
         "line": 57,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 64,
+        "line": 61,
         "id": 7
        }
       ],
@@ -42926,13 +44474,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "顶点重排时的关联数据",
         "line": 51,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 58,
+        "line": 55,
         "id": 8
        }
       ],
@@ -42970,18 +44518,18 @@ const routes = [
         "id": 4
        },
        {
-        "title": "内存与带宽账（面试计算题）",
+        "title": "纹理内存与带宽估算",
         "line": 42,
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "按纹理语义生成 mip",
         "line": 52,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 59,
+        "line": 56,
         "id": 7
        }
       ],
@@ -43019,13 +44567,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "材质变化的编译边界",
         "line": 55,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 62,
+        "line": 59,
         "id": 6
        }
       ],
@@ -43048,7 +44596,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "关键帧轨道与压缩（核心考点）",
+        "title": "关键帧轨道与压缩",
         "line": 16,
         "id": 2
        },
@@ -43068,13 +44616,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "把动画误差量到末端",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 7
        }
       ],
@@ -43102,7 +44650,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "依赖图的三个用途（面试背诵）",
+        "title": "依赖图的三个用途",
         "line": 32,
         "id": 3
        },
@@ -43117,13 +44665,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "依赖图的两个方向",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 7
        }
       ],
@@ -43166,13 +44714,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "异步加载的取消语义",
         "line": 53,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 60,
+        "line": 57,
         "id": 7
        }
       ],
@@ -43205,7 +44753,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "编辑器与运行时的关系（架构题）",
+        "title": "编辑器与运行时的关系",
         "line": 33,
         "id": 4
        },
@@ -43215,13 +44763,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "发布新版本与回收旧版本",
         "line": 53,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 60,
+        "line": 57,
         "id": 7
        }
       ],
@@ -43239,7 +44787,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "pak 包格式设计（手写题）",
+        "title": "pak 包格式设计",
         "line": 4,
         "id": 1
        },
@@ -43264,13 +44812,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "可复现构建的非内容输入",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 7
        }
       ],
@@ -43308,13 +44856,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "预算校验的单位",
         "line": 49,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 56,
+        "line": 53,
         "id": 6
        }
       ],
@@ -43378,27 +44926,27 @@ const routes = [
       "items": [
        {
         "title": "房间、区域与世界",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "通路与路线图",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "枢纽、环路、支线、捷径与主路径",
-        "line": 45,
+        "line": 33,
         "id": 2
        },
        {
         "title": "潮汐渠的三次过图",
-        "line": 57,
+        "line": 45,
         "id": 3
        },
        {
         "title": "开发者案例",
-        "line": 76,
+        "line": 64,
         "id": 4
        }
       ],
@@ -43415,27 +44963,27 @@ const routes = [
       "items": [
        {
         "title": "先量动作，再量房间",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "跳跃包络与落点余量",
-        "line": 37,
+        "line": 25,
         "id": 1
        },
        {
         "title": "机位可见范围与决定点",
-        "line": 60,
+        "line": 48,
         "id": 2
        },
        {
         "title": "数值试算与灰盒记录",
-        "line": 66,
+        "line": 54,
         "id": 3
        },
        {
         "title": "开发者案例",
-        "line": 79,
+        "line": 67,
         "id": 4
        }
       ],
@@ -43454,27 +45002,27 @@ const routes = [
       "items": [
        {
         "title": "玩家记住了什么",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "地标、视线、构图与光照",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "从目标预览到回访",
-        "line": 45,
+        "line": 33,
         "id": 2
        },
        {
         "title": "怎样判断空间记忆已经形成",
-        "line": 57,
+        "line": 45,
         "id": 3
        },
        {
         "title": "研究与开发者案例",
-        "line": 66,
+        "line": 54,
         "id": 4
        }
       ],
@@ -43492,27 +45040,27 @@ const routes = [
       "items": [
        {
         "title": "灰盒的观察尺度",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "介绍、练习、变化与综合",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "探索、战斗与安全区",
-        "line": 44,
+        "line": 32,
         "id": 2
        },
        {
         "title": "失败、重试与灰盒迭代",
-        "line": 55,
+        "line": 43,
         "id": 3
        },
        {
         "title": "开发者案例",
-        "line": 67,
+        "line": 55,
         "id": 4
        }
       ],
@@ -43529,27 +45077,27 @@ const routes = [
       "items": [
        {
         "title": "能力锁、钥匙锁与软门槛",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "早期预告与能力复用",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "回访收益与回程耗费",
-        "line": 39,
+        "line": 27,
         "id": 2
        },
        {
         "title": "顺序打破与软锁",
-        "line": 50,
+        "line": 38,
         "id": 3
        },
        {
         "title": "开发者案例",
-        "line": 63,
+        "line": 51,
         "id": 4
        }
       ]
@@ -43563,27 +45111,27 @@ const routes = [
       "items": [
        {
         "title": "区域身份与局部推进",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "地图的信息层级",
-        "line": 35,
+        "line": 23,
         "id": 1
        },
        {
         "title": "传送与步行",
-        "line": 45,
+        "line": 33,
         "id": 2
        },
        {
         "title": "检查点与死亡回退",
-        "line": 57,
+        "line": 45,
         "id": 3
        },
        {
         "title": "开发者案例",
-        "line": 75,
+        "line": 63,
         "id": 4
        }
       ],
@@ -43600,27 +45148,27 @@ const routes = [
       "items": [
        {
         "title": "从物件推到空间关系",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "NPC 与任务位置",
-        "line": 36,
+        "line": 24,
         "id": 1
        },
        {
         "title": "支线为什么值得偏离",
-        "line": 47,
+        "line": 35,
         "id": 2
        },
        {
         "title": "回访让玩家看见因果",
-        "line": 53,
+        "line": 41,
         "id": 3
        },
        {
         "title": "开发者案例",
-        "line": 63,
+        "line": 51,
         "id": 4
        }
       ]
@@ -43634,27 +45182,27 @@ const routes = [
       "items": [
        {
         "title": "先确定要观察的行为",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "停顿、误读、死亡、掉头与回访",
-        "line": 34,
+        "line": 22,
         "id": 1
        },
        {
         "title": "从现象到机制、摆放与反馈",
-        "line": 46,
+        "line": 34,
         "id": 2
        },
        {
         "title": "从一版到下一版",
-        "line": 56,
+        "line": 44,
         "id": 3
        },
        {
         "title": "开发和研究的公开记录",
-        "line": 70,
+        "line": 58,
         "id": 4
        }
       ]
@@ -43675,7 +45223,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "职责边界（面试第一题：你和场景美术的区别？）",
+        "title": "关卡设计与场景美术的职责边界",
         "line": 4,
         "id": 1
        },
@@ -43695,13 +45243,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "把体验目标变成可观察行为",
         "line": 50,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 57,
+        "line": 54,
         "id": 6
        }
       ],
@@ -43724,7 +45272,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "隐性引导的工具箱（面试必背）",
+        "title": "隐性引导手段",
         "line": 12,
         "id": 2
        },
@@ -43739,13 +45287,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "区分没有看到与没有理解",
         "line": 47,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 54,
+        "line": 51,
         "id": 6
        }
       ],
@@ -43788,13 +45336,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "高压段之后的恢复",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 7
        }
       ],
@@ -43837,13 +45385,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "地标与路线选择",
         "line": 58,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 62,
         "id": 7
        }
       ],
@@ -43886,13 +45434,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "遭遇战的可读性",
         "line": 61,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 65,
         "id": 7
        }
       ],
@@ -43935,7 +45483,7 @@ const routes = [
         "id": 5
        },
        {
-        "title": "开放世界的三难权衡（面试开放题）",
+        "title": "开放世界的三难权衡",
         "line": 48,
         "id": 6
        },
@@ -43945,13 +45493,13 @@ const routes = [
         "id": 7
        },
        {
-        "title": "面试高频",
+        "title": "探索回路的差异",
         "line": 65,
         "id": 8
        },
        {
         "title": "延伸",
-        "line": 73,
+        "line": 69,
         "id": 9
        }
       ],
@@ -43994,13 +45542,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "白盒迭代的对照",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 60,
         "id": 7
        }
       ],
@@ -44043,18 +45591,18 @@ const routes = [
         "id": 4
        },
        {
-        "title": "战斗深度的来源（面试开放题）",
+        "title": "战斗深度的来源",
         "line": 45,
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "取消窗口与行动承诺",
         "line": 55,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 62,
+        "line": 59,
         "id": 7
        }
       ],
@@ -44077,7 +45625,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "Hit Stop / 顿帧（必考）",
+        "title": "Hit Stop / 顿帧",
         "line": 14,
         "id": 2
        },
@@ -44097,13 +45645,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "命中反馈的时间基准",
         "line": 54,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 61,
+        "line": 58,
         "id": 7
        }
       ],
@@ -44121,38 +45669,38 @@ const routes = [
         "id": 0
        },
        {
-        "title": "伤害公式两大流派",
-        "line": 4,
+        "title": "基础伤害和暴击期望",
+        "line": 2,
         "id": 1
        },
        {
-        "title": "减伤曲线设计（防御的价值感）",
-        "line": 16,
+        "title": "减伤率和有效生命",
+        "line": 14,
         "id": 2
        },
        {
         "title": "属性成长与战力模型",
-        "line": 26,
+        "line": 18,
         "id": 3
        },
        {
         "title": "TTK（Time To Kill）——战斗节奏的度量衡",
-        "line": 36,
+        "line": 28,
         "id": 4
        },
        {
         "title": "数值工作流（策划的日常）",
-        "line": 45,
+        "line": 37,
         "id": 5
        },
        {
-        "title": "面试高频",
-        "line": 55,
+        "title": "从期望伤害到击杀时间",
+        "line": 47,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 51,
         "id": 7
        }
       ],
@@ -44195,13 +45743,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "技能使用率的分母",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 64,
+        "line": 60,
         "id": 7
        }
       ],
@@ -44244,13 +45792,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "阶段变化的学习成本",
         "line": 54,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 62,
+        "line": 58,
         "id": 7
        }
       ],
@@ -44293,13 +45841,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "任务状态与叙事后果",
         "line": 59,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 63,
         "id": 7
        }
       ],
@@ -44342,13 +45890,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "选择如何改变后续对白",
         "line": 54,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 62,
+        "line": 58,
         "id": 7
        }
       ],
@@ -44369,27 +45917,27 @@ const routes = [
       "items": [
        {
         "title": "玩家、敌人和场地",
-        "line": 23,
+        "line": 11,
         "id": 0
        },
        {
         "title": "观察、判断、行动、风险与反馈",
-        "line": 33,
+        "line": 21,
         "id": 1
        },
        {
         "title": "距离、站位与机会成本",
-        "line": 56,
+        "line": 44,
         "id": 2
        },
        {
         "title": "时序怎样影响可读性、公平感与深度",
-        "line": 69,
+        "line": 57,
         "id": 3
        },
        {
         "title": "实机回查｜《死亡细胞》的举盾敌人",
-        "line": 77,
+        "line": 65,
         "id": 4
        }
       ]
@@ -44403,22 +45951,22 @@ const routes = [
       "items": [
        {
         "title": "五个时刻",
-        "line": 22,
+        "line": 11,
         "id": 0
        },
        {
         "title": "缓冲、优先级与取消",
-        "line": 34,
+        "line": 23,
         "id": 1
        },
        {
         "title": "转向、位移承诺与容错",
-        "line": 65,
+        "line": 54,
         "id": 2
        },
        {
         "title": "开发资料｜《死亡细胞》的两个层次",
-        "line": 73,
+        "line": 62,
         "id": 3
        }
       ],
@@ -44437,22 +45985,22 @@ const routes = [
       "items": [
        {
         "title": "三段时序与时钟",
-        "line": 22,
+        "line": 11,
         "id": 0
        },
        {
         "title": "攻击盒、受击盒与结算",
-        "line": 42,
+        "line": 31,
         "id": 1
        },
        {
         "title": "无敌帧、硬直、击退与重复命中",
-        "line": 70,
+        "line": 59,
         "id": 2
        },
        {
         "title": "判定可视化与实机回查",
-        "line": 82,
+        "line": 71,
         "id": 3
        }
       ],
@@ -44471,22 +46019,22 @@ const routes = [
       "items": [
        {
         "title": "预警开始与招式辨认是两个时刻",
-        "line": 22,
+        "line": 11,
         "id": 0
        },
        {
         "title": "反馈分工与叠加优先级",
-        "line": 34,
+        "line": 23,
         "id": 1
        },
        {
         "title": "顿帧是时钟规则",
-        "line": 49,
+        "line": 38,
         "id": 2
        },
        {
         "title": "开发者示范与实机对照",
-        "line": 62,
+        "line": 51,
         "id": 3
        }
       ],
@@ -44505,22 +46053,22 @@ const routes = [
       "items": [
        {
         "title": "敌人的功能由玩家行为来描述",
-        "line": 22,
+        "line": 11,
         "id": 0
        },
        {
         "title": "攻击选择与活动范围",
-        "line": 33,
+        "line": 22,
         "id": 1
        },
        {
         "title": "协同压力、场地与反制",
-        "line": 49,
+        "line": 38,
         "id": 2
        },
        {
         "title": "开发者案例｜《死亡细胞》的狭窄下水道",
-        "line": 63,
+        "line": 52,
         "id": 3
        }
       ],
@@ -44537,22 +46085,22 @@ const routes = [
       "items": [
        {
         "title": "招式集合与实际出手机会",
-        "line": 22,
+        "line": 11,
         "id": 0
        },
        {
         "title": "阶段过渡、动作变体与教学",
-        "line": 34,
+        "line": 23,
         "id": 1
        },
        {
         "title": "坏随机与重复练习成本",
-        "line": 61,
+        "line": 50,
         "id": 2
        },
        {
         "title": "成品对照｜《茶杯头》和《死亡细胞》",
-        "line": 67,
+        "line": 56,
         "id": 3
        }
       ],
@@ -44569,22 +46117,22 @@ const routes = [
       "items": [
        {
         "title": "最小可测遭遇",
-        "line": 22,
+        "line": 11,
         "id": 0
        },
        {
         "title": "帧数据表与对齐时间线",
-        "line": 35,
+        "line": 24,
         "id": 1
        },
        {
         "title": "战斗日志与可重现边界",
-        "line": 56,
+        "line": 45,
         "id": 2
        },
        {
         "title": "试玩观察与测量",
-        "line": 70,
+        "line": 59,
         "id": 3
        }
       ],
@@ -44608,22 +46156,22 @@ const routes = [
       "items": [
        {
         "title": "规则、状态、资源与目标",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "核心循环、成长循环与反馈",
-        "line": 39,
+        "line": 28,
         "id": 1
        },
        {
         "title": "五小时流程的约束",
-        "line": 53,
+        "line": 42,
         "id": 2
        },
        {
         "title": "观测与辨析",
-        "line": 73,
+        "line": 62,
         "id": 3
        }
       ],
@@ -44640,22 +46188,22 @@ const routes = [
       "items": [
        {
         "title": "属性与修正项",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "叠加顺序与取整",
-        "line": 39,
+        "line": 28,
         "id": 1
        },
        {
         "title": "边际收益与断点",
-        "line": 51,
+        "line": 40,
         "id": 2
        },
        {
         "title": "可读性与验证",
-        "line": 78,
+        "line": 67,
         "id": 3
        }
       ]
@@ -44669,22 +46217,22 @@ const routes = [
       "items": [
        {
         "title": "战斗预算与有效生命值",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "DPS、命中次数与输出窗口",
-        "line": 24,
+        "line": 13,
         "id": 1
        },
        {
         "title": "治疗与可存活失误",
-        "line": 47,
+        "line": 36,
         "id": 2
        },
        {
         "title": "公式在实机上如何失效",
-        "line": 60,
+        "line": 49,
         "id": 3
        }
       ],
@@ -44701,22 +46249,22 @@ const routes = [
       "items": [
        {
         "title": "纵向强化、横向能力与知识",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "曲线形状和横轴",
-        "line": 24,
+        "line": 13,
         "id": 1
        },
        {
         "title": "机会成本与构筑",
-        "line": 47,
+        "line": 36,
         "id": 2
        },
        {
         "title": "奖励间隔、有效期与成长失效",
-        "line": 60,
+        "line": 49,
         "id": 3
        }
       ]
@@ -44730,22 +46278,22 @@ const routes = [
       "items": [
        {
         "title": "资源存量、产出与消耗",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "期望、方差与固定奖励",
-        "line": 39,
+        "line": 28,
         "id": 1
        },
        {
         "title": "首次掉落与保底",
-        "line": 57,
+        "line": 46,
         "id": 2
        },
        {
         "title": "短流程里的随机性",
-        "line": 83,
+        "line": 72,
         "id": 3
        }
       ],
@@ -44764,22 +46312,22 @@ const routes = [
       "items": [
        {
         "title": "事件、条件与转移",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "任务图与世界状态",
-        "line": 32,
+        "line": 21,
         "id": 1
        },
        {
         "title": "存档、原子提交与幂等奖励",
-        "line": 56,
+        "line": 45,
         "id": 2
        },
        {
         "title": "读档、迁移与校验",
-        "line": 84,
+        "line": 73,
         "id": 3
        }
       ],
@@ -44796,22 +46344,22 @@ const routes = [
       "items": [
        {
         "title": "数据字段与观测口径",
-        "line": 18,
+        "line": 7,
         "id": 0
        },
        {
         "title": "参数扫描、敏感性与交互",
-        "line": 34,
+        "line": 23,
         "id": 1
        },
        {
         "title": "从规则到数据的三个层次",
-        "line": 53,
+        "line": 42,
         "id": 2
        },
        {
         "title": "沿异常结果定位一条规则",
-        "line": 65,
+        "line": 54,
         "id": 3
        }
       ],
@@ -46075,7 +47623,7 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试/复习要点",
+        "title": "从候选碰撞对到接触约束",
         "line": 66,
         "id": 6
        }
@@ -46187,7 +47735,7 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试角度",
+        "title": "关节链的误差与马达上限",
         "line": 63,
         "id": 5
        }
@@ -46236,7 +47784,7 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试角度",
+        "title": "约束更新的次序与误差",
         "line": 68,
         "id": 7
        }
@@ -46537,7 +48085,7 @@ const routes = [
         "id": 0
        },
        {
-        "title": "GJK 与 EPA（3D 碰撞的灵魂，面试高频）",
+        "title": "GJK 与 EPA",
         "line": 12,
         "id": 1
        },
@@ -46853,18 +48401,18 @@ const routes = [
         "id": 3
        },
        {
-        "title": "物理引擎的能力边界（口述题）",
+        "title": "物理引擎的能力边界",
         "line": 53,
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "物理步中的数据依赖",
         "line": 62,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 69,
+        "line": 66,
         "id": 6
        }
       ],
@@ -46902,13 +48450,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "作用点改变角运动",
         "line": 61,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 65,
         "id": 6
        }
       ],
@@ -46931,7 +48479,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "SAP 细节（手写题友好）",
+        "title": "SAP 细节",
         "line": 12,
         "id": 2
        },
@@ -46951,13 +48499,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "宽相允许假阳性",
         "line": 52,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 59,
+        "line": 56,
         "id": 7
        }
       ],
@@ -47000,13 +48548,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "从分离轴得到稳定法向",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 67,
+        "line": 64,
         "id": 7
        }
       ],
@@ -47044,13 +48592,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "接触点跨帧匹配",
         "line": 58,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 65,
+        "line": 62,
         "id": 6
        }
       ],
@@ -47093,13 +48641,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "有效质量与接触位置",
         "line": 59,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 63,
         "id": 7
        }
       ],
@@ -47142,13 +48690,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "为什么钳制累计冲量",
         "line": 72,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 79,
+        "line": 76,
         "id": 7
        }
       ],
@@ -47186,13 +48734,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "摩擦圆盘与方向偏差",
         "line": 64,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 71,
+        "line": 68,
         "id": 6
        }
       ],
@@ -47250,13 +48798,13 @@ const routes = [
         "id": 8
        },
        {
-        "title": "面试高频",
+        "title": "区分时间离散误差与求解误差",
         "line": 68,
         "id": 9
        },
        {
         "title": "延伸",
-        "line": 75,
+        "line": 72,
         "id": 10
        }
       ],
@@ -47304,13 +48852,13 @@ const routes = [
         "id": 6
        },
        {
-        "title": "面试高频",
+        "title": "从力矩上限换算冲量上限",
         "line": 69,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 76,
+        "line": 73,
         "id": 8
        }
       ],
@@ -47338,7 +48886,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "射线的精度与陷阱（面试重灾区）",
+        "title": "射线的精度与陷阱",
         "line": 36,
         "id": 3
        },
@@ -47353,13 +48901,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "按查询目标提前结束",
         "line": 67,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 74,
+        "line": 71,
         "id": 7
        }
       ],
@@ -47402,13 +48950,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "用相对位移筛选连续检测对象",
         "line": 58,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 65,
+        "line": 62,
         "id": 7
        }
       ],
@@ -47451,13 +48999,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "并行约束的写冲突",
         "line": 55,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 62,
+        "line": 59,
         "id": 7
        }
       ],
@@ -47500,7 +49048,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "技术选型地图（面试背诵表）",
+        "title": "按行为与状态规模选择方法",
         "line": 19,
         "id": 2
        },
@@ -47515,13 +49063,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "感知、决策和执行的频率",
         "line": 50,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 57,
+        "line": 54,
         "id": 6
        }
       ],
@@ -47554,7 +49102,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "行为树的执行模型（面试必答）",
+        "title": "行为树的执行模型",
         "line": 52,
         "id": 4
        },
@@ -47564,13 +49112,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "行为中断与资源释放",
         "line": 70,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 77,
+        "line": 74,
         "id": 7
        }
       ],
@@ -47603,13 +49151,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试高频",
+        "title": "何时需要重新规划",
         "line": 56,
         "id": 4
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 60,
         "id": 5
        }
       ],
@@ -47647,18 +49195,18 @@ const routes = [
         "id": 4
        },
        {
-        "title": "混合架构总装（现代商业引擎的真相）",
+        "title": "混合架构的决策频率",
         "line": 55,
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "用滞回控制动作切换",
         "line": 67,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 74,
+        "line": 71,
         "id": 7
        }
       ],
@@ -47681,7 +49229,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "A* 与搜索（必考算法）",
+        "title": "A* 与搜索",
         "line": 19,
         "id": 2
        },
@@ -47696,13 +49244,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "A* 的最优性与路径几何",
         "line": 69,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 76,
+        "line": 73,
         "id": 6
        }
       ],
@@ -47750,13 +49298,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "回滚的两个边界",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 60,
         "id": 7
        }
       ],
@@ -47794,13 +49342,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "插值延迟与丢包",
         "line": 50,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 57,
+        "line": 54,
         "id": 6
        }
       ],
@@ -47843,13 +49391,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "重连所需的最小数据",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 63,
+        "line": 60,
         "id": 7
        }
       ],
@@ -47913,13 +49461,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "启动依赖与首屏时延",
         "line": 58,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 66,
+        "line": 62,
         "id": 7
        }
       ],
@@ -47962,13 +49510,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "技能在逻辑帧中的结算",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 64,
         "id": 7
        }
       ],
@@ -47996,7 +49544,7 @@ const routes = [
         "id": 2
        },
        {
-        "title": "红点系统（国内面试高频题）",
+        "title": "红点系统",
         "line": 24,
         "id": 3
        },
@@ -48011,13 +49559,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "虚拟列表中的异步回填",
         "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 64,
+        "line": 60,
         "id": 7
        }
       ],
@@ -48040,7 +49588,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "断线重连（面试高频）",
+        "title": "断线重连",
         "line": 14,
         "id": 2
        },
@@ -48060,13 +49608,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "重连时的状态基线",
         "line": 57,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 65,
+        "line": 61,
         "id": 7
        }
       ],
@@ -48104,18 +49652,18 @@ const routes = [
         "id": 4
        },
        {
-        "title": "泄漏排查流程（面试必背）",
+        "title": "泄漏排查流程",
         "line": 43,
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "资源释放的最后一个使用者",
         "line": 53,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 61,
+        "line": 57,
         "id": 7
        }
       ],
@@ -48158,18 +49706,18 @@ const routes = [
         "id": 5
        },
        {
-        "title": "优化案例模板（面试叙事用 STAR）",
+        "title": "分辨稳定开销与偶发尖峰",
         "line": 60,
         "id": 6
        },
        {
-        "title": "面试高频",
-        "line": 72,
+        "title": "从帧时间判断瓶颈",
+        "line": 64,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 80,
+        "line": 68,
         "id": 8
        }
       ],
@@ -48212,13 +49760,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "更新过程的原子切换",
         "line": 60,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 64,
         "id": 7
        }
       ],
@@ -48256,7 +49804,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "面试常问",
+        "title": "音频回调的时间预算",
         "line": 26,
         "id": 4
        },
@@ -48373,13 +49921,13 @@ const routes = [
         "id": 4
        },
        {
-        "title": "面试高频",
+        "title": "可复现的自动化失败",
         "line": 52,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 59,
+        "line": 56,
         "id": 6
        }
       ],
@@ -48422,13 +49970,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "测试代理的判定依据",
         "line": 68,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 75,
+        "line": 72,
         "id": 7
        }
       ],
@@ -48451,7 +49999,7 @@ const routes = [
         "id": 1
        },
        {
-        "title": "AC 自动机核心（手写题常客）",
+        "title": "AC 自动机核心",
         "line": 14,
         "id": 2
        },
@@ -48471,18 +50019,18 @@ const routes = [
         "id": 5
        },
        {
-        "title": "面试高频",
+        "title": "词库更新与原文定位",
         "line": 61,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 65,
         "id": 7
        }
       ],
-      "summary": "聊天/昵称/UGC（自定义地图、聊天画板）的内容安全——服务端必考的基础算法题",
-      "goal": "完成示例，解释边界条件与失败原因。"
+      "summary": "多模式串匹配可以定位候选片段，实际处理还要区分输入规范化、上下文判断和误判复核。",
+      "goal": "说明多模式匹配与后续规则判断分别解决什么问题。"
      }
     ]
    }
@@ -48562,293 +50110,293 @@ const routes = [
       "path": "Documents/Structured Notes/07.人工智能/大语言模型/01.Transformer.md",
       "items": [
        {
-        "title": "0. 学习地图（先读我）",
+        "title": "0. Transformer 的计算路径",
         "line": 0,
         "id": 0
        },
        {
         "title": "1. 背景与动机：为什么需要 Transformer",
-        "line": 15,
+        "line": 4,
         "id": 1
        },
        {
         "title": "1.1 前 Transformer 时代的三座大山",
-        "line": 17,
+        "line": 6,
         "id": 2
        },
        {
         "title": "1.2 注意力的起源：先有注意力，后有 Transformer",
-        "line": 27,
+        "line": 16,
         "id": 3
        },
        {
         "title": "1.3 核心思想一句话",
-        "line": 35,
+        "line": 24,
         "id": 4
        },
        {
         "title": "2. 整体架构总览",
-        "line": 41,
+        "line": 30,
         "id": 5
        },
        {
         "title": "数据流走一遍（翻译\"我爱你\"→\"I love you\"）",
-        "line": 54,
+        "line": 43,
         "id": 6
        },
        {
         "title": "3. 输入表示：词嵌入与位置编码",
-        "line": 72,
+        "line": 61,
         "id": 7
        },
        {
         "title": "3.1 分词与嵌入",
-        "line": 74,
+        "line": 63,
         "id": 8
        },
        {
         "title": "3.2 为什么必须\"注入\"位置信息",
-        "line": 81,
+        "line": 70,
         "id": 9
        },
        {
         "title": "3.3 原论文方案：正弦位置编码（Sinusoidal PE）",
-        "line": 85,
+        "line": 74,
         "id": 10
        },
        {
         "title": "3.4 位置编码的演进（很重要，现代大模型全在这条线上）",
-        "line": 101,
+        "line": 90,
         "id": 11
        },
        {
         "title": "4. 注意力机制（核心中的核心）",
-        "line": 115,
+        "line": 104,
         "id": 12
        },
        {
         "title": "4.1 直觉：图书馆查资料",
-        "line": 117,
+        "line": 106,
         "id": 13
        },
        {
         "title": "4.2 缩放点积注意力：逐步计算",
-        "line": 131,
+        "line": 120,
         "id": 14
        },
        {
-        "title": "4.3 为什么除以 √d_k？（高频面试题）",
-        "line": 160,
+        "title": "4.3 为什么除以 √d_k？",
+        "line": 149,
         "id": 15
        },
        {
         "title": "4.4 两种掩码（Mask）",
-        "line": 172,
+        "line": 161,
         "id": 16
        },
        {
         "title": "为什么可以用\"掩码\"并行训练？",
-        "line": 179,
+        "line": 168,
         "id": 17
        },
        {
         "title": "4.5 多头注意力（Multi-Head Attention）",
-        "line": 182,
+        "line": 171,
         "id": 18
        },
        {
         "title": "为什么不做一个\"大注意力\"？",
-        "line": 195,
+        "line": 184,
         "id": 19
        },
        {
         "title": "4.6 注意力在架构中的三种用法（原论文表 1 下的核心设计）",
-        "line": 198,
+        "line": 187,
         "id": 20
        },
        {
         "title": "4.7 注意力到底学到了什么？",
-        "line": 208,
+        "line": 197,
         "id": 21
        },
        {
         "title": "4.8 复杂度账本：为什么又快又贵（原论文 Table 1）",
-        "line": 214,
+        "line": 203,
         "id": 22
        },
        {
         "title": "4.9 注意力变体速览（打分函数层面）",
-        "line": 226,
+        "line": 215,
         "id": 23
        },
        {
         "title": "5. 其余组件：FFN、残差、归一化",
-        "line": 237,
+        "line": 226,
         "id": 24
        },
        {
         "title": "5.1 前馈网络 FFN（Feed-Forward Network）",
-        "line": 239,
+        "line": 228,
         "id": 25
        },
        {
         "title": "5.2 残差连接（Residual Connection）",
-        "line": 248,
+        "line": 237,
         "id": 26
        },
        {
         "title": "5.3 层归一化 LayerNorm：Post-LN vs Pre-LN（架构分水岭）",
-        "line": 255,
+        "line": 244,
         "id": 27
        },
        {
         "title": "5.4 训练期的两个\"反直觉\"正则",
-        "line": 267,
+        "line": 256,
         "id": 28
        },
        {
         "title": "6. 原论文训练细节与实验结论",
-        "line": 274,
+        "line": 263,
         "id": 29
        },
        {
         "title": "6.1 超参数（原论文 Table 3 的 base / big）",
-        "line": 276,
+        "line": 265,
         "id": 30
        },
        {
         "title": "6.2 优化器与学习率调度（Noam warmup，今天还在用）",
-        "line": 290,
+        "line": 279,
         "id": 31
        },
        {
         "title": "6.3 训练规模（2017 年视角）",
-        "line": 299,
+        "line": 288,
         "id": 32
        },
        {
         "title": "6.4 结果",
-        "line": 305,
+        "line": 294,
         "id": 33
        },
        {
         "title": "6.5 消融实验结论（Table 3，结论比数字重要）",
-        "line": 314,
+        "line": 303,
         "id": 34
        },
        {
         "title": "7. 三大架构范式与模型谱系",
-        "line": 327,
+        "line": 316,
         "id": 35
        },
        {
         "title": "7.1 一张图看懂",
-        "line": 329,
+        "line": 318,
         "id": 36
        },
        {
         "title": "7.2 为什么大模型时代 Decoder-only 胜出？",
-        "line": 339,
+        "line": 328,
         "id": 37
        },
        {
         "title": "7.3 走出 NLP：ViT（An Image is Worth 16×16 Words, 2020）",
-        "line": 347,
+        "line": 336,
         "id": 38
        },
        {
         "title": "8. 效率演进：让注意力跑得更远（综述：Tay et al. 2020）",
-        "line": 355,
+        "line": 344,
         "id": 39
        },
        {
         "title": "8.1 问题：O(n²) 的三重账单",
-        "line": 357,
+        "line": 346,
         "id": 40
        },
        {
         "title": "8.2 稀疏注意力：少算一些配对（近似）",
-        "line": 361,
+        "line": 350,
         "id": 41
        },
        {
         "title": "8.3 线性 / 核方法：换掉 softmax 的指数内积（近似）",
-        "line": 369,
+        "line": 358,
         "id": 42
        },
        {
         "title": "8.4 FlashAttention：不改数学，只改 IO（**精确**，工业标配）",
-        "line": 375,
+        "line": 364,
         "id": 43
        },
        {
         "title": "8.5 推理侧：KV Cache 与\"多头瘦身\"（MQA / GQA / MLA）",
-        "line": 383,
+        "line": 372,
         "id": 44
        },
        {
         "title": "8.6 长上下文的其他招",
-        "line": 394,
+        "line": 383,
         "id": 45
        },
        {
         "title": "9. 缩放定律：Transformer 为什么能\"变大变强\"",
-        "line": 405,
+        "line": 394,
         "id": 46
        },
        {
         "title": "9.1 两条经验定律",
-        "line": 407,
+        "line": 396,
         "id": 47
        },
        {
         "title": "9.2 涌现能力（Emergent Abilities）",
-        "line": 412,
+        "line": 401,
         "id": 48
        },
        {
         "title": "9.3 规模化时间线（感受增长速度）",
-        "line": 416,
+        "line": 405,
         "id": 49
        },
        {
         "title": "10. 架构前沿：MoE、挑战者与混合架构",
-        "line": 431,
+        "line": 420,
         "id": 50
        },
        {
         "title": "10.1 混合专家 MoE（Mixture of Experts）：稀疏激活",
-        "line": 433,
+        "line": 422,
         "id": 51
        },
        {
         "title": "10.2 挑战者：SSM / Mamba 与线性时间模型",
-        "line": 447,
+        "line": 436,
         "id": 52
        },
        {
         "title": "10.3 当前趋势速览（截至 2025）",
-        "line": 454,
+        "line": 443,
         "id": 53
        },
        {
         "title": "11. 动手实现要点（单头注意力与编码器残差）",
-        "line": 463,
+        "line": 452,
         "id": 54
        },
        {
-        "title": "12. 自检清单（能答出来才算学会）",
-        "line": 492,
+        "title": "12. 注意力的维度与边界",
+        "line": 479,
         "id": 55
        },
        {
         "title": "13. 常见误区与注意事项",
-        "line": 512,
+        "line": 483,
         "id": 56
        },
        {
         "title": "14. 参考资料与延伸阅读",
-        "line": 528,
+        "line": 499,
         "id": 57
        }
       ],
@@ -48861,158 +50409,158 @@ const routes = [
       "path": "Documents/Structured Notes/07.人工智能/大语言模型/02.vLLM.md",
       "items": [
        {
-        "title": "0. 学习地图（先读我）",
+        "title": "0. vLLM 的请求调度与 KV 存储",
         "line": 0,
         "id": 0
        },
        {
         "title": "1. 背景：LLM 推理为什么慢",
-        "line": 15,
+        "line": 4,
         "id": 1
        },
        {
         "title": "1.1 两个阶段，两种瓶颈",
-        "line": 17,
+        "line": 6,
         "id": 2
        },
        {
         "title": "1.2 出路：批处理（Batching）",
-        "line": 28,
+        "line": 17,
         "id": 3
        },
        {
         "title": "1.4 服务质量指标",
-        "line": 44,
+        "line": 33,
         "id": 5
        },
        {
         "title": "2. 三大核心技术",
-        "line": 56,
+        "line": 45,
         "id": 6
        },
        {
         "title": "2.1 PagedAttention：像管理内存页一样管理 KV Cache（灵魂）",
-        "line": 58,
+        "line": 47,
         "id": 7
        },
        {
         "title": "问题：KV Cache 的显存被大量浪费",
-        "line": 60,
+        "line": 49,
         "id": 8
        },
        {
         "title": "方案：虚拟内存分页",
-        "line": 72,
+        "line": 61,
         "id": 9
        },
        {
         "title": "效果（论文与官方博客数据）",
-        "line": 89,
+        "line": 78,
         "id": 10
        },
        {
         "title": "2.2 连续批处理（Continuous Batching）：把 GPU 批喂满",
-        "line": 98,
+        "line": 87,
         "id": 11
        },
        {
         "title": "2.3 自动前缀缓存（Automatic Prefix Caching）",
-        "line": 108,
+        "line": 97,
         "id": 12
        },
        {
         "title": "3. 系统架构：从 V0 到 V1",
-        "line": 119,
+        "line": 108,
         "id": 13
        },
        {
         "title": "3.1 V1 架构总览（2025 年起的默认引擎）",
-        "line": 121,
+        "line": 110,
         "id": 14
        },
        {
         "title": "3.2 V0 → V1 演进（为什么重构）",
-        "line": 135,
+        "line": 124,
         "id": 15
        },
        {
         "title": "4. 调度与内存管理细节",
-        "line": 150,
+        "line": 139,
         "id": 16
        },
        {
         "title": "一个请求的生命周期",
-        "line": 152,
+        "line": 141,
         "id": 17
        },
        {
         "title": "关键机制",
-        "line": 163,
+        "line": 152,
         "id": 18
        },
        {
         "title": "5. 模型与量化支持",
-        "line": 187,
+        "line": 176,
         "id": 20
        },
        {
         "title": "模型覆盖（200+ 架构）",
-        "line": 189,
+        "line": 178,
         "id": 21
        },
        {
         "title": "量化（省显存 = 提并发 = 提吞吐）",
-        "line": 200,
+        "line": 189,
         "id": 22
        },
        {
         "title": "6. 多卡与多机：并行怎么选",
-        "line": 212,
+        "line": 201,
         "id": 23
        },
        {
         "title": "7. 实战上手",
-        "line": 229,
+        "line": 218,
         "id": 24
        },
        {
         "title": "7.1 安装与两条使用路径",
-        "line": 231,
+        "line": 220,
         "id": 25
        },
        {
         "title": "7.2 高频参数速查",
-        "line": 273,
+        "line": 262,
         "id": 26
        },
        {
         "title": "7.3 典型应用姿势",
-        "line": 290,
+        "line": 279,
         "id": 27
        },
        {
         "title": "7.4 监控与压测",
-        "line": 300,
+        "line": 289,
         "id": 28
        },
        {
         "title": "8. 与同类系统对比 + 选型",
-        "line": 315,
+        "line": 304,
         "id": 29
        },
        {
-        "title": "9. 自检清单（能答出来才算学会）",
-        "line": 330,
+        "title": "9. 从 KV 缓存估算并发上限",
+        "line": 319,
         "id": 30
        },
        {
         "title": "10. 常见误区与注意事项",
-        "line": 350,
+        "line": 323,
         "id": 31
        },
        {
         "title": "11. 参考资料与延伸阅读",
-        "line": 366,
+        "line": 339,
         "id": 32
        }
       ],
@@ -49025,163 +50573,163 @@ const routes = [
       "path": "Documents/Structured Notes/07.人工智能/大语言模型/03.SGLang.md",
       "items": [
        {
-        "title": "0. 学习地图（先读我）",
+        "title": "0. SGLang 的前缀复用与调度",
         "line": 0,
         "id": 0
        },
        {
         "title": "1. 背景：SGLang 从哪来",
-        "line": 15,
+        "line": 4,
         "id": 1
        },
        {
         "title": "1.1 两段进化史",
-        "line": 17,
+        "line": 6,
         "id": 2
        },
        {
         "title": "1.2 与 vLLM 的血缘",
-        "line": 26,
+        "line": 15,
         "id": 3
        },
        {
         "title": "2. 核心一：RadixAttention（前缀树缓存复用）",
-        "line": 32,
+        "line": 21,
         "id": 4
        },
        {
         "title": "2.1 原理",
-        "line": 34,
+        "line": 23,
         "id": 5
        },
        {
         "title": "2.2 与 vLLM 前缀缓存的异同",
-        "line": 49,
+        "line": 38,
         "id": 6
        },
        {
         "title": "2.3 谁最受益",
-        "line": 60,
+        "line": 49,
         "id": 7
        },
        {
         "title": "3. 核心二：零开销调度器与缓存感知路由",
-        "line": 74,
+        "line": 63,
         "id": 8
        },
        {
         "title": "3.1 问题：CPU 成为新瓶颈",
-        "line": 76,
+        "line": 65,
         "id": 9
        },
        {
         "title": "3.2 重叠调度（overlap scheduling）",
-        "line": 80,
+        "line": 69,
         "id": 10
        },
        {
         "title": "3.3 缓存感知负载均衡（sglang-router）",
-        "line": 88,
+        "line": 77,
         "id": 11
        },
        {
         "title": "4. 核心三：结构化输出（约束解码）",
-        "line": 104,
+        "line": 93,
         "id": 12
        },
        {
         "title": "4.1 原理：FSM 掩码 + 跳跃前推",
-        "line": 108,
+        "line": 97,
         "id": 13
        },
        {
         "title": "4.2 怎么用",
-        "line": 118,
+        "line": 107,
         "id": 14
        },
        {
         "title": "5. 系统架构",
-        "line": 132,
+        "line": 121,
         "id": 15
        },
        {
         "title": "5.1 一条请求的旅程",
-        "line": 134,
+        "line": 123,
         "id": 16
        },
        {
         "title": "5.2 特性速览",
-        "line": 147,
+        "line": 136,
         "id": 17
        },
        {
         "title": "6. 投机解码：EAGLE 与 MTP",
-        "line": 160,
+        "line": 149,
         "id": 18
        },
        {
         "title": "7. DeepSeek 优化组合拳",
-        "line": 188,
+        "line": 177,
         "id": 19
        },
        {
         "title": "7.1 四件套",
-        "line": 194,
+        "line": 183,
         "id": 20
        },
        {
         "title": "7.2 PD 分离：走到集群尺度",
-        "line": 203,
+        "line": 192,
         "id": 21
        },
        {
         "title": "7.3 端到端成绩单（2025-05 官方博客）",
-        "line": 211,
+        "line": 200,
         "id": 22
        },
        {
         "title": "8. 实战上手",
-        "line": 226,
+        "line": 215,
         "id": 23
        },
        {
         "title": "8.1 安装与启动",
-        "line": 228,
+        "line": 217,
         "id": 24
        },
        {
         "title": "8.2 前端 DSL：把多调用写成一个函数",
-        "line": 247,
+        "line": 236,
         "id": 25
        },
        {
         "title": "8.3 高频参数速查",
-        "line": 275,
+        "line": 264,
         "id": 26
        },
        {
         "title": "8.4 压测与监控",
-        "line": 296,
+        "line": 285,
         "id": 27
        },
        {
         "title": "9. SGLang vs vLLM：对比与选型",
-        "line": 320,
+        "line": 309,
         "id": 28
        },
        {
-        "title": "10. 自检清单（能答出来才算学会）",
-        "line": 337,
+        "title": "10. 如何衡量前缀复用的收益",
+        "line": 326,
         "id": 29
        },
        {
         "title": "11. 常见误区与注意事项",
-        "line": 357,
+        "line": 330,
         "id": 30
        },
        {
         "title": "12. 参考资料与延伸阅读",
-        "line": 373,
+        "line": 346,
         "id": 31
        }
       ],
@@ -49200,57 +50748,57 @@ const routes = [
       "items": [
        {
         "title": "数字图像基础与成像模型",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "一张图在计算机里是什么",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "彩色成像与 Bayer 阵列",
-        "line": 18,
+        "line": 17,
         "id": 2
        },
        {
         "title": "色彩空间：工程上必须知道的三件事",
-        "line": 27,
+        "line": 26,
         "id": 3
        },
        {
         "title": "成像模型：从三维世界到像素值",
-        "line": 33,
+        "line": 32,
         "id": 4
        },
        {
         "title": "针孔相机模型（Pinhole Model）",
-        "line": 43,
+        "line": 42,
         "id": 5
        },
        {
         "title": "光照与曝光的物理直觉",
-        "line": 65,
+        "line": 64,
         "id": 6
        },
        {
         "title": "数字化伪影：采样与量化定理",
-        "line": 69,
+        "line": 68,
         "id": 7
        },
        {
         "title": "C++ 与 OpenCV：读、看、存",
-        "line": 75,
+        "line": 74,
         "id": 8
        },
        {
         "title": "在游戏中的应用",
-        "line": 93,
+        "line": 92,
         "id": 9
        },
        {
         "title": "延伸",
-        "line": 100,
+        "line": 99,
         "id": 10
        }
       ],
@@ -49264,67 +50812,67 @@ const routes = [
       "items": [
        {
         "title": "空域滤波与卷积",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "卷积：图像处理的「乘加」原子操作",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "边界怎么处理？",
-        "line": 15,
+        "line": 14,
         "id": 2
        },
        {
         "title": "平滑滤波：去噪与降分辨率",
-        "line": 26,
+        "line": 25,
         "id": 3
        },
        {
         "title": "均值 / box 滤波",
-        "line": 28,
+        "line": 27,
         "id": 4
        },
        {
         "title": "高斯滤波（Gaussian Blur）—— 万能默认",
-        "line": 32,
+        "line": 31,
         "id": 5
        },
        {
         "title": "中值滤波—— 椒盐噪声杀手",
-        "line": 44,
+        "line": 43,
         "id": 6
        },
        {
         "title": "双边滤波（Bilateral Filter）—— 磨皮而不糊边",
-        "line": 48,
+        "line": 47,
         "id": 7
        },
        {
         "title": "导数滤波：让「变化」显形",
-        "line": 58,
+        "line": 57,
         "id": 8
        },
        {
         "title": "非线性算子：形态学",
-        "line": 78,
+        "line": 77,
         "id": 9
        },
        {
         "title": "C++ 与 OpenCV 实操",
-        "line": 93,
+        "line": 92,
         "id": 10
        },
        {
         "title": "在游戏中的应用",
-        "line": 109,
+        "line": 108,
         "id": 11
        },
        {
         "title": "延伸",
-        "line": 117,
+        "line": 116,
         "id": 12
        }
       ],
@@ -49338,42 +50886,42 @@ const routes = [
       "items": [
        {
         "title": "边缘检测与特征点",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "边缘的数学定义与检测流水线",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "Canny：最经典的多级边缘检测器（1986）",
-        "line": 9,
+        "line": 8,
         "id": 2
        },
        {
         "title": "角点：比边缘更有信息量的「地标」",
-        "line": 32,
+        "line": 31,
         "id": 3
        },
        {
         "title": "Harris 角点检测（1988）",
-        "line": 36,
+        "line": 35,
         "id": 4
        },
        {
         "title": "尺度空间与 SIFT（1999/2004）",
-        "line": 54,
+        "line": 53,
         "id": 5
        },
        {
         "title": "在游戏中的应用",
-        "line": 93,
+        "line": 92,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 101,
+        "line": 100,
         "id": 7
        }
       ],
@@ -49387,37 +50935,37 @@ const routes = [
       "items": [
        {
         "title": "相机模型与标定",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "复习：内参、外参与畸变",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "Zhang 氏平面标定法（2000）：转一转棋盘格",
-        "line": 20,
+        "line": 19,
         "id": 2
        },
        {
         "title": "PnP：从「已知参数」到「实时位姿」",
-        "line": 57,
+        "line": 56,
         "id": 3
        },
        {
         "title": "ArUco：白送的标定与位姿基准",
-        "line": 63,
+        "line": 62,
         "id": 4
        },
        {
         "title": "在游戏中的应用",
-        "line": 84,
+        "line": 83,
         "id": 5
        },
        {
         "title": "延伸",
-        "line": 92,
+        "line": 91,
         "id": 6
        }
       ],
@@ -49431,42 +50979,42 @@ const routes = [
       "items": [
        {
         "title": "立体视觉与深度估计",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "单目为什么不行，双目为什么行",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "对极几何：把 2D 搜索压成 1D",
-        "line": 20,
+        "line": 19,
         "id": 2
        },
        {
         "title": "主动式深度：另一种路线",
-        "line": 44,
+        "line": 43,
         "id": 3
        },
        {
         "title": "单目深度估计（深度学习）",
-        "line": 55,
+        "line": 54,
         "id": 4
        },
        {
         "title": "评价与常见坑",
-        "line": 59,
+        "line": 58,
         "id": 5
        },
        {
         "title": "在游戏中的应用",
-        "line": 65,
+        "line": 64,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 73,
+        "line": 72,
         "id": 7
        }
       ],
@@ -49480,42 +51028,42 @@ const routes = [
       "items": [
        {
         "title": "光流与运动估计",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "光流的定义与「亮度恒常」假设",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "Lucas-Kanade（1981）：局部窗口 + 最小二乘",
-        "line": 26,
+        "line": 25,
         "id": 2
        },
        {
         "title": "Horn-Schunck（1981）：全局能量最小化",
-        "line": 38,
+        "line": 37,
         "id": 3
        },
        {
         "title": "Farnebäck 与实用算法选择",
-        "line": 48,
+        "line": 47,
         "id": 4
        },
        {
         "title": "遮挡、失效与鲁棒性",
-        "line": 75,
+        "line": 74,
         "id": 5
        },
        {
         "title": "在游戏中的应用",
-        "line": 81,
+        "line": 80,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 89,
+        "line": 88,
         "id": 7
        }
       ],
@@ -49529,52 +51077,52 @@ const routes = [
       "items": [
        {
         "title": "图像分割",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "任务定义与问题谱系",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "经典方法一：基于阈值的二值化",
-        "line": 17,
+        "line": 16,
         "id": 2
        },
        {
         "title": "经典方法二：基于边缘与区域的生长/合并",
-        "line": 37,
+        "line": 36,
         "id": 3
        },
        {
         "title": "现代语义/实例分割（深度学习）",
-        "line": 43,
+        "line": 42,
         "id": 4
        },
        {
         "title": "全卷积网络（FCN）+ 编码器-解码器",
-        "line": 45,
+        "line": 44,
         "id": 5
        },
        {
         "title": "实例分割：Mask R-CNN（2017）",
-        "line": 53,
+        "line": 52,
         "id": 6
        },
        {
         "title": "评价指标与工程坑",
-        "line": 57,
+        "line": 56,
         "id": 7
        },
        {
         "title": "在游戏中的应用",
-        "line": 81,
+        "line": 80,
         "id": 8
        },
        {
         "title": "延伸",
-        "line": 89,
+        "line": 88,
         "id": 9
        }
       ],
@@ -49588,47 +51136,47 @@ const routes = [
       "items": [
        {
         "title": "CNN 视觉基础",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "为什么是卷积：归纳偏置的胜利",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "卷积层的三要素",
-        "line": 17,
+        "line": 16,
         "id": 2
        },
        {
-        "title": "经典架构时间线（面试高频）",
-        "line": 29,
+        "title": "经典架构时间线",
+        "line": 28,
         "id": 3
        },
        {
         "title": "池化、激活与归一化",
-        "line": 41,
+        "line": 40,
         "id": 4
        },
        {
         "title": "训练流程与迁移学习",
-        "line": 48,
+        "line": 47,
         "id": 5
        },
        {
         "title": "从分类到一切：CNN 作为视觉基座",
-        "line": 68,
+        "line": 67,
         "id": 6
        },
        {
         "title": "在游戏中的应用",
-        "line": 72,
+        "line": 71,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 80,
+        "line": 79,
         "id": 8
        }
       ],
@@ -49642,47 +51190,47 @@ const routes = [
       "items": [
        {
         "title": "目标检测：从传统到深度学习",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "任务定义：分类 → 定位的组合拳",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "传统路线：滑动窗口 + 手工特征",
-        "line": 11,
+        "line": 10,
         "id": 2
        },
        {
         "title": "深度学习路线一：两阶段（R-CNN 家族）",
-        "line": 21,
+        "line": 20,
         "id": 3
        },
        {
         "title": "深度学习路线二：单阶段（YOLO / SSD）",
-        "line": 39,
+        "line": 38,
         "id": 4
        },
        {
         "title": "Backbone 的进化：检测背后的特征引擎",
-        "line": 49,
+        "line": 48,
         "id": 5
        },
        {
         "title": "OpenCV DNN 与按类筛选",
-        "line": 53,
+        "line": 52,
         "id": 6
        },
        {
         "title": "在游戏中的应用",
-        "line": 80,
+        "line": 79,
         "id": 7
        },
        {
         "title": "延伸",
-        "line": 88,
+        "line": 87,
         "id": 8
        }
       ],
@@ -49696,42 +51244,42 @@ const routes = [
       "items": [
        {
         "title": "计算机视觉在游戏中的应用",
-        "line": 3,
+        "line": 2,
         "id": 0
        },
        {
         "title": "总览：CV 在游戏工业的四大落地面",
-        "line": 5,
+        "line": 4,
         "id": 1
        },
        {
         "title": "一、交互玩法：摄像头成为手柄",
-        "line": 16,
+        "line": 15,
         "id": 2
        },
        {
         "title": "二、内容生产：把现实搬进引擎",
-        "line": 38,
+        "line": 37,
         "id": 3
        },
        {
         "title": "三、QA 与自动化：让机器替你「玩」",
-        "line": 45,
+        "line": 44,
         "id": 4
        },
        {
         "title": "四、运营生态：直播与社区",
-        "line": 52,
+        "line": 51,
         "id": 5
        },
        {
-        "title": "五、性能与工程边界（面试护城河）",
-        "line": 57,
+        "title": "五、性能与工程边界",
+        "line": 56,
         "id": 6
        },
        {
         "title": "延伸",
-        "line": 68,
+        "line": 65,
         "id": 7
        }
       ],
@@ -54748,6 +56296,7 @@ const routes = [
        }
       ],
       "see": [
+       "reading/视觉小说 · 异能与代价",
        "note/Documents/Structured Notes/语言/日语/60.中级上第12课 最終日・方言と共通語"
       ]
      },
@@ -56303,7 +57852,7 @@ const routes = [
         "id": 7
        },
        {
-        "title": "练习",
+        "title": "赌注的递进",
         "line": 73,
         "id": 8
        },
@@ -56362,7 +57911,7 @@ const routes = [
         "id": 7
        },
        {
-        "title": "练习",
+        "title": "外在目标与内在需要",
         "line": 69,
         "id": 8
        },
@@ -56411,13 +57960,13 @@ const routes = [
         "id": 5
        },
        {
-        "title": "练习",
+        "title": "信息差与读者预期",
         "line": 66,
         "id": 6
        },
        {
         "title": "相关",
-        "line": 71,
+        "line": 70,
         "id": 7
        }
       ],
@@ -56465,7 +58014,7 @@ const routes = [
         "id": 6
        },
        {
-        "title": "练习",
+        "title": "对白的潜台词",
         "line": 84,
         "id": 7
        },
@@ -56519,7 +58068,7 @@ const routes = [
         "id": 6
        },
        {
-        "title": "练习",
+        "title": "规则的社会后果",
         "line": 59,
         "id": 7
        },
@@ -56583,13 +58132,13 @@ const routes = [
         "id": 8
        },
        {
-        "title": "练习（入门动线）",
+        "title": "分支与状态回收",
         "line": 91,
         "id": 9
        },
        {
         "title": "相关",
-        "line": 97,
+        "line": 95,
         "id": 10
        }
       ],
@@ -56810,7 +58359,7 @@ const routes = [
         "id": 14
        },
        {
-        "title": "虚词做题法",
+        "title": "根据句法位置辨析虚词",
         "line": 110,
         "id": 15
        },
@@ -58464,64 +60013,74 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/01.绪论与复杂度.md",
       "items": [
        {
-        "title": "基本概念",
-        "line": 0,
-        "id": 0
+        "title": "数据与操作",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "逻辑结构与存储结构",
-        "line": 9,
+        "title": "逻辑与存储的层次",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "逻辑结构（元素间的关系，与计算机无关）",
-        "line": 11,
-        "id": 2
+        "title": "逻辑关系",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "存储结构（逻辑结构在内存中的映像）",
-        "line": 19,
-        "id": 3
+        "title": "存储形式",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "算法",
-        "line": 29,
-        "id": 4
+        "title": "算法正确性",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "时间复杂度",
-        "line": 39,
+        "line": 12,
         "id": 5
        },
        {
         "title": "常见阶",
-        "line": 42,
-        "id": 6
+        "line": 16,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "分析套路",
-        "line": 47,
-        "id": 7
+        "title": "循环与递归",
+        "line": 18,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "三种复杂度",
-        "line": 71,
-        "id": 8
+        "title": "平均与均摊",
+        "line": 20,
+        "id": 8,
+        "depth": 1
        },
        {
         "title": "空间复杂度",
-        "line": 76,
-        "id": 9
+        "line": 22,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "常见复杂度对照",
-        "line": 91,
-        "id": 10
+        "title": "结构的代价",
+        "line": 24,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 103,
-        "id": 11
+        "title": "复杂度的前提",
+        "line": 26,
+        "id": 11,
+        "depth": 1
        }
       ],
       "summary": "逻辑/存储结构、时间空间复杂度",
@@ -58533,54 +60092,63 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/02.顺序表.md",
       "items": [
        {
-        "title": "顺序表的定义",
-        "line": 0,
-        "id": 0
+        "title": "顺序表与下标",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "静态分配（容量固定）",
+        "title": "固定容量",
         "line": 4,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "动态分配（可扩容）",
-        "line": 13,
-        "id": 2
+        "title": "动态扩容",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "基本操作（下标从 0 存，第 i 个元素 = data[i-1]）",
-        "line": 28,
+        "title": "插入与删除",
+        "line": 8,
         "id": 3
        },
        {
         "title": "初始化与判空",
-        "line": 30,
-        "id": 4
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "插入：第 i 个位置插入 e（第 i~length 个元素后移）",
-        "line": 36,
-        "id": 5
+        "title": "插入",
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "删除：删除第 i 个元素（其后元素前移）",
-        "line": 50,
-        "id": 6
+        "title": "删除",
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "查找",
-        "line": 63,
-        "id": 7
+        "title": "按值查找",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "STL vector 对照（有 STL 用 STL，C 风格操作）",
-        "line": 76,
-        "id": 8
+        "title": "vector 接口",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 107,
-        "id": 10
+        "title": "批量修改",
+        "line": 20,
+        "id": 10,
+        "depth": 1
        }
       ],
       "summary": "含 STL vector 对照",
@@ -58593,53 +60161,62 @@ const routes = [
       "items": [
        {
         "title": "单链表",
-        "line": 0,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "结点定义与带头结点的空表",
+        "title": "空表与首项",
         "line": 4,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
         "title": "建表",
-        "line": 21,
-        "id": 2
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "插入与删除（带头结点，第 i 个位置）",
-        "line": 51,
-        "id": 3
+        "title": "插入与删除",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
         "title": "双链表",
-        "line": 81,
-        "id": 4
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "循环链表",
-        "line": 102,
-        "id": 5
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
         "title": "静态链表",
-        "line": 108,
-        "id": 6
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "STL list 对照（双向链表）",
-        "line": 111,
-        "id": 7
+        "title": "标准容器",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "顺序表 vs 链表",
-        "line": 124,
-        "id": 8
+        "title": "复杂度的前提",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 134,
-        "id": 9
+        "title": "快慢指针与反转",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        }
       ],
       "summary": "单/双/循环链表，含 STL list 对照",
@@ -58651,84 +60228,98 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/04.栈与队列.md",
       "items": [
        {
-        "title": "栈（Stack）",
-        "line": 0,
+        "title": "栈的操作次序",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "顺序栈（top 指向栈顶元素，初始 -1）",
-        "line": 4,
-        "id": 1
+        "title": "顺序栈",
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
         "title": "链栈",
-        "line": 37,
-        "id": 2
+        "line": 7,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "STL stack 对照",
-        "line": 40,
-        "id": 3
+        "title": "栈适配器",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "栈的应用",
-        "line": 50,
-        "id": 4
+        "title": "对应关系",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "1. 括号匹配",
-        "line": 52,
-        "id": 5
+        "title": "括号匹配",
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "2. 中缀转后缀（手算规则）",
-        "line": 72,
-        "id": 6
+        "title": "表达式",
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "3. 递归与函数调用",
-        "line": 80,
-        "id": 7
+        "title": "递归",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "4. 其他",
-        "line": 83,
-        "id": 8
+        "title": "单调栈",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "队列（Queue）",
-        "line": 86,
+        "title": "队列",
+        "line": 20,
         "id": 9
        },
        {
-        "title": "循环队列（牺牲一个存储单元判满）",
-        "line": 90,
-        "id": 10
+        "title": "循环队列",
+        "line": 22,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "链式队列",
-        "line": 127,
-        "id": 11
+        "title": "链队列",
+        "line": 24,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "双端队列 deque",
-        "line": 130,
-        "id": 12
+        "title": "双端队列",
+        "line": 26,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "STL queue 对照",
-        "line": 133,
-        "id": 13
+        "title": "队列适配器",
+        "line": 28,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "队列的应用",
-        "line": 144,
-        "id": 14
+        "title": "BFS 与拓扑排序",
+        "line": 30,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 151,
-        "id": 15
+        "title": "复杂度",
+        "line": 32,
+        "id": 15,
+        "depth": 1
        }
       ],
       "summary": "顺序/循环队列、表达式求值，含 STL stack/queue 对照",
@@ -58740,59 +60331,69 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/05.串与KMP.md",
       "items": [
        {
-        "title": "串的基本概念",
-        "line": 0,
-        "id": 0
+        "title": "子串、子序列与 border",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "存储结构",
-        "line": 7,
-        "id": 1
+        "title": "存储方式",
+        "line": 4,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "朴素模式匹配 BF（暴力）",
-        "line": 14,
-        "id": 2
+        "title": "朴素模式匹配",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "KMP 算法",
-        "line": 32,
+        "title": "KMP 不变量",
+        "line": 8,
         "id": 3
        },
        {
-        "title": "next 数组（核心）",
-        "line": 36,
-        "id": 4
+        "title": "前缀函数的定义",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "手算示例：t = \"ababaa\"（下标 0~5）",
-        "line": 40,
-        "id": 5
+        "title": "ababaa 的三种表",
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "代码（0 开始下标版本）",
-        "line": 53,
-        "id": 6
+        "title": "匹配核心",
+        "line": 20,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "nextval（进一步优化）",
-        "line": 81,
-        "id": 7
+        "title": "下标换算",
+        "line": 33,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "教材差异提醒",
-        "line": 85,
-        "id": 8
+        "title": "nextval 的使用条件",
+        "line": 35,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "STL string 对照",
-        "line": 88,
-        "id": 9
+        "title": "标准库查找",
+        "line": 37,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 102,
-        "id": 10
+        "title": "空模式与周期",
+        "line": 39,
+        "id": 10,
+        "depth": 1
        }
       ],
       "summary": "朴素匹配、next 数组手算，含 STL string 对照",
@@ -58804,64 +60405,73 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/06.数组与稀疏矩阵.md",
       "items": [
        {
-        "title": "数组的存储与地址计算",
-        "line": 0,
+        "title": "地址计算",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "一维数组",
+        "title": "下界与元素宽度",
         "line": 4,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "二维数组（高频考题）",
-        "line": 7,
-        "id": 2
+        "title": "二维数组",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "特殊矩阵的压缩存储",
-        "line": 19,
-        "id": 3
+        "title": "压缩公式",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "对称矩阵（a[i][j] = a[j][i]）",
-        "line": 21,
-        "id": 4
+        "title": "对称矩阵",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "三角矩阵",
-        "line": 29,
-        "id": 5
+        "line": 11,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "对角矩阵（带状矩阵）",
-        "line": 32,
-        "id": 6
+        "title": "三对角矩阵",
+        "line": 12,
+        "id": 6,
+        "depth": 1
        },
        {
         "title": "稀疏矩阵",
-        "line": 35,
+        "line": 14,
         "id": 7
        },
        {
-        "title": "三元组表（行、列、值）",
-        "line": 39,
-        "id": 8
+        "title": "快速转置",
+        "line": 16,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "十字链表",
-        "line": 55,
-        "id": 9
+        "title": "行列索引",
+        "line": 18,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "广义表（了解）",
-        "line": 58,
+        "title": "广义表",
+        "line": 20,
         "id": 10
        },
        {
-        "title": "注意事项",
-        "line": 65,
-        "id": 11
+        "title": "空表与嵌套",
+        "line": 24,
+        "id": 11,
+        "depth": 1
        }
       ],
       "summary": "地址计算、压缩存储、三元组",
@@ -58873,74 +60483,85 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/07.树与二叉树.md",
       "items": [
        {
-        "title": "树的基本概念",
-        "line": 0,
+        "title": "树的结构",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "重要性质（选择题高频）",
+        "title": "由父边数推导性质",
+        "line": 6,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "二叉树的位置约束",
+        "line": 8,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "叶子数与空槽数",
+        "line": 12,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "满与完全",
         "line": 14,
-        "id": 1
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "二叉树",
-        "line": 20,
-        "id": 2
+        "title": "存储与下标",
+        "line": 16,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "重要性质",
-        "line": 24,
-        "id": 3
-       },
-       {
-        "title": "满二叉树 vs 完全二叉树",
-        "line": 31,
-        "id": 4
-       },
-       {
-        "title": "存储结构",
-        "line": 37,
-        "id": 5
-       },
-       {
-        "title": "二叉树的遍历（核心）",
-        "line": 52,
+        "title": "四种访问次序",
+        "line": 18,
         "id": 6
        },
        {
-        "title": "递归实现（以先序为例，其余只换位置）",
-        "line": 56,
-        "id": 7
+        "title": "三个递归时刻",
+        "line": 20,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "非递归中序（用数组模拟栈）",
-        "line": 69,
-        "id": 8
+        "title": "非递归中序",
+        "line": 22,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "层序遍历（用队列，STL 版）",
-        "line": 85,
-        "id": 9
+        "title": "层序队列",
+        "line": 24,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "遍历序列还原二叉树",
-        "line": 103,
-        "id": 10
+        "title": "从序列确定左右子树",
+        "line": 26,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "树、森林与二叉树的转换",
-        "line": 113,
-        "id": 11
+        "title": "森林的二叉表示",
+        "line": 28,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "并查集（树的应用：等价类/连通性）",
-        "line": 127,
+        "title": "并查集",
+        "line": 30,
         "id": 12
        },
        {
-        "title": "注意事项",
-        "line": 148,
-        "id": 13
+        "title": "最近公共祖先",
+        "line": 34,
+        "id": 13,
+        "depth": 1
        }
       ],
       "summary": "性质、遍历、转换、并查集",
@@ -58953,68 +60574,79 @@ const routes = [
       "items": [
        {
         "title": "线索二叉树",
-        "line": 0,
+        "line": 2,
         "id": 0
        },
        {
-        "title": "动机",
-        "line": 2,
-        "id": 1
+        "title": "线索替代空链接",
+        "line": 4,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "结构",
-        "line": 5,
-        "id": 2
+        "title": "标志位与头节点",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "中序线索化（核心）",
-        "line": 19,
-        "id": 3
+        "title": "中序线索化",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "三种线索对比",
-        "line": 41,
-        "id": 4
+        "title": "三种次序",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "哈夫曼树",
-        "line": 48,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "带权路径长度 WPL",
-        "line": 50,
-        "id": 6
+        "title": "带权路径长度",
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "构造算法（贪心）",
-        "line": 55,
-        "id": 7
+        "title": "最小堆合并",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "手算例题",
-        "line": 64,
-        "id": 8
+        "title": "合并算例",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "哈夫曼编码",
-        "line": 75,
-        "id": 9
+        "title": "前缀码",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        },
        {
         "title": "解码",
-        "line": 81,
-        "id": 10
+        "line": 22,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "结构与统计",
-        "line": 84,
-        "id": 11
+        "title": "节点数",
+        "line": 24,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 95,
-        "id": 12
+        "title": "单符号编码",
+        "line": 26,
+        "id": 12,
+        "depth": 1
        }
       ],
       "summary": "线索化、WPL、哈夫曼编码",
@@ -59026,43 +60658,48 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/09.图的存储与遍历.md",
       "items": [
        {
-        "title": "图的基本概念",
-        "line": 0,
-        "id": 0
+        "title": "度数与连通性",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "图的存储",
-        "line": 18,
+        "title": "存储选择",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "邻接矩阵（顺序存储）",
-        "line": 20,
-        "id": 2
+        "title": "矩阵",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "邻接表（顺序 + 链式）",
-        "line": 35,
-        "id": 3
+        "title": "邻接表与边集",
+        "line": 7,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "深度优先遍历 DFS",
-        "line": 61,
+        "title": "DFS",
+        "line": 9,
         "id": 4
        },
        {
-        "title": "广度优先遍历 BFS",
-        "line": 84,
-        "id": 5
+        "title": "BFS",
+        "line": 13,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "遍历对比",
-        "line": 105,
-        "id": 6
+        "title": "时间和空间",
+        "line": 15,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 118,
+        "title": "判环、二分图与桥",
+        "line": 17,
         "id": 7
        }
       ],
@@ -59075,68 +60712,76 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/10.图的经典算法.md",
       "items": [
        {
-        "title": "最小生成树 MST",
-        "line": 0,
+        "title": "最小生成树",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "Prim（加点法）——\"树逐渐长大\"",
-        "line": 8,
-        "id": 1
+        "title": "Prim",
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "Kruskal（加边法）——\"边从短到长挑\"",
-        "line": 31,
-        "id": 2
+        "title": "Kruskal",
+        "line": 7,
+        "id": 2,
+        "depth": 1
        },
        {
         "title": "最短路径",
-        "line": 53,
+        "line": 11,
         "id": 3
        },
        {
-        "title": "Dijkstra（单源，贪心）——不能有负权",
-        "line": 55,
-        "id": 4
+        "title": "Dijkstra 与负边",
+        "line": 15,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "Floyd（多源，动态规划）——不能有负权回路",
-        "line": 80,
-        "id": 5
+        "title": "Floyd 与负环",
+        "line": 17,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "拓扑排序（AOV 网）",
-        "line": 94,
+        "title": "拓扑排序",
+        "line": 19,
         "id": 6
        },
        {
-        "title": "算法（入度法，用栈或队列存入度为 0 的顶点）",
-        "line": 98,
-        "id": 7
+        "title": "队列、最小堆与唯一性",
+        "line": 23,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "关键路径（AOE 网）",
-        "line": 126,
+        "title": "关键路径",
+        "line": 26,
         "id": 8
        },
        {
-        "title": "四个量的计算",
-        "line": 132,
-        "id": 9
+        "title": "事件与活动的时间",
+        "line": 30,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "缩短工期的结论（选择题）",
-        "line": 141,
-        "id": 10
+        "title": "压缩关键活动",
+        "line": 32,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 146,
-        "id": 11
+        "title": "区分点权与边权",
+        "line": 34,
+        "id": 11,
+        "depth": 1
        }
       ],
       "summary": "Prim/Kruskal、Dijkstra/Floyd、拓扑排序、关键路径",
-      "goal": "完成示例，解释边界条件与失败原因。"
+      "goal": "按边权选最短路算法，判断拓扑序可行性、唯一性与关键活动。"
      },
      {
       "id": "note/Documents/Incremental Notes/专题复习/数据结构/查找",
@@ -59144,84 +60789,97 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/11.查找.md",
       "items": [
        {
-        "title": "查找的基本概念",
-        "line": 0,
+        "title": "平均查找长度",
+        "line": 2,
         "id": 0
        },
        {
         "title": "顺序查找",
-        "line": 9,
-        "id": 1
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "折半查找（二分）",
-        "line": 24,
-        "id": 2
+        "title": "折半查找",
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "二叉排序树 BST（动态查找）",
-        "line": 47,
+        "title": "二叉搜索树",
+        "line": 10,
         "id": 3
        },
        {
         "title": "查找与插入",
-        "line": 51,
-        "id": 4
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "删除（三种情况）",
-        "line": 75,
-        "id": 5
+        "title": "删除",
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "性能",
-        "line": 80,
-        "id": 6
+        "title": "退化与平衡",
+        "line": 16,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "平衡二叉树 AVL",
-        "line": 83,
-        "id": 7
+        "title": "AVL 平衡因子",
+        "line": 18,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "失衡调整（最小不平衡子树，看\"新结点插入位置\"）",
-        "line": 87,
-        "id": 8
+        "title": "四种调整",
+        "line": 20,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "B 树与 B+ 树（多路平衡查找树，了解）",
-        "line": 99,
-        "id": 9
+        "title": "多路查找树",
+        "line": 22,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "哈希表（散列表）",
-        "line": 109,
+        "title": "哈希表",
+        "line": 24,
         "id": 10
        },
        {
-        "title": "散列函数",
-        "line": 113,
-        "id": 11
+        "title": "散列规则",
+        "line": 26,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "冲突处理",
-        "line": 117,
-        "id": 12
+        "title": "冲突与删除",
+        "line": 28,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "性能",
-        "line": 125,
-        "id": 13
+        "title": "平均与最坏性能",
+        "line": 30,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "STL map / set 对照（红黑树，动态查找直接可用）",
-        "line": 143,
-        "id": 14
+        "title": "标准库的选择",
+        "line": 32,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 169,
-        "id": 15
+        "title": "排名与第 k 小",
+        "line": 34,
+        "id": 15,
+        "depth": 1
        }
       ],
       "summary": "折半、BST、AVL、B树、哈希，含 STL map/set 对照",
@@ -59233,89 +60891,104 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Data Structures/12.排序.md",
       "items": [
        {
-        "title": "排序的基本概念",
-        "line": 0,
-        "id": 0
+        "title": "排序的基本性质",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "一、插入排序",
-        "line": 6,
+        "title": "插入排序",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "直接插入排序（哨兵版）",
-        "line": 8,
-        "id": 2
+        "title": "直接插入",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
         "title": "折半插入",
-        "line": 27,
-        "id": 3
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "希尔排序（缩小增量）",
-        "line": 30,
-        "id": 4
+        "title": "希尔排序",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "二、交换排序",
-        "line": 47,
-        "id": 5
+        "title": "交换排序",
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
         "title": "冒泡排序",
-        "line": 49,
-        "id": 6
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "快速排序（重点）",
-        "line": 66,
-        "id": 7
+        "title": "快速排序",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "三、选择排序",
-        "line": 100,
-        "id": 8
+        "title": "选择排序",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "简单选择排序",
-        "line": 102,
-        "id": 9
+        "title": "简单选择",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        },
        {
         "title": "堆排序",
-        "line": 116,
-        "id": 10
+        "line": 22,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "四、归并排序",
-        "line": 146,
-        "id": 11
+        "title": "归并排序",
+        "line": 24,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "五、基数排序（不比较）",
-        "line": 174,
-        "id": 12
+        "title": "基数排序",
+        "line": 26,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "八大排序总对比（必背）",
-        "line": 181,
+        "title": "常用排序的取舍",
+        "line": 28,
         "id": 13
        },
        {
-        "title": "STL 排序",
-        "line": 198,
-        "id": 14
+        "title": "标准库接口",
+        "line": 42,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "手算题技巧",
-        "line": 217,
-        "id": 15
+        "title": "识别中间状态",
+        "line": 44,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "注意事项",
-        "line": 224,
-        "id": 16
+        "title": "比较下界与使用条件",
+        "line": 46,
+        "id": 16,
+        "depth": 1
        }
       ],
       "summary": "插入/交换/选择/归并/基数、八大排序对比，含 STL sort",
@@ -59333,7 +61006,7 @@ const routes = [
       "items": [
        {
         "title": "位级运算",
-        "line": 29,
+        "line": 9,
         "id": 0
        }
       ],
@@ -59346,38 +61019,42 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/02.整数.md",
       "items": [
        {
-        "title": "整数字面量的书写规则",
-        "line": 1,
-        "id": 0
-       },
-       {
         "title": "整数编码",
-        "line": 26,
+        "line": 2,
         "id": 1
        },
        {
-        "title": "1. 无符号编码（Unsigned Encoding）",
-        "line": 28,
-        "id": 2
+        "title": "无符号编码",
+        "line": 4,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "2. 补码编码（Two's Complement Encoding）",
-        "line": 35,
-        "id": 3
+        "title": "补码编码",
+        "line": 6,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "3. 其他有符号编码（仅作对比）",
-        "line": 48,
-        "id": 4
+        "title": "有符号编码的差别",
+        "line": 8,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "C11 的整数字面量",
+        "line": 10,
+        "id": 0
        },
        {
         "title": "类型转换",
-        "line": 58,
-        "id": 5
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "整数运算",
-        "line": 82,
+        "title": "运算和溢出",
+        "line": 18,
         "id": 6
        }
       ],
@@ -59390,59 +61067,68 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/03.浮点数.md",
       "items": [
        {
-        "title": "二进制小数基础",
-        "line": 1,
-        "id": 0
+        "title": "二进制小数",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "IEEE 754浮点数标准",
-        "line": 7,
+        "title": "IEEE 754 二进制格式",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "通用编码结构",
-        "line": 9,
-        "id": 2
+        "title": "通用编码",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "三类编码值",
-        "line": 21,
-        "id": 3
+        "title": "三类编码",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "浮点数精度和范围",
-        "line": 59,
-        "id": 4
+        "title": "精度和范围",
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "浮点数类型转换",
-        "line": 67,
-        "id": 5
+        "title": "类型转换",
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "浮点数运算",
-        "line": 75,
+        "title": "运算与误差",
+        "line": 16,
         "id": 6
        },
        {
-        "title": "1. 运算核心步骤",
-        "line": 76,
-        "id": 7
+        "title": "运算步骤",
+        "line": 18,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "2. IEEE 754 舍入模式",
-        "line": 83,
-        "id": 8
+        "title": "舍入方向",
+        "line": 20,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "3. 浮点数运算的数学性质",
-        "line": 90,
-        "id": 9
+        "title": "运算顺序",
+        "line": 22,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "BUG根源",
-        "line": 100,
-        "id": 10
+        "title": "数值稳定性",
+        "line": 24,
+        "id": 10,
+        "depth": 1
        }
       ],
       "summary": "二进制小数表示：对二进制数bmb{m−1}...b0.b{−1}b{−2}...b{−n}，其十进制数值为：",
@@ -59454,229 +61140,268 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/04.程序的机器级表示.md",
       "items": [
        {
-        "title": "x86-64架构",
-        "line": 0,
+        "title": "x86-64 与 AT&T 语法",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "程序翻译流程",
-        "line": 1,
-        "id": 1
+        "title": "翻译流程",
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "寄存器",
-        "line": 23,
-        "id": 2
+        "title": "子寄存器",
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "数据格式与指令后缀",
-        "line": 59,
-        "id": 3
+        "title": "数据宽度",
+        "line": 10,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "寻址方式",
-        "line": 68,
-        "id": 4
+        "title": "有效地址",
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "数据传送和运算",
-        "line": 82,
+        "title": "传送与整数运算",
+        "line": 14,
         "id": 5
        },
        {
-        "title": "数据传送指令",
-        "line": 84,
-        "id": 6
+        "title": "传送的源与目的",
+        "line": 16,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "（1）普通传送指令`mov`系列",
-        "line": 85,
-        "id": 7
+        "title": "mov",
+        "line": 18,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "（2）零扩展传送指令`movz`系列",
-        "line": 93,
-        "id": 8
+        "title": "零扩展",
+        "line": 19,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "（3）符号扩展传送指令`movs`系列",
-        "line": 99,
-        "id": 9
+        "title": "符号扩展",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "（4）栈操作指令",
-        "line": 105,
-        "id": 10
+        "title": "压栈和弹栈",
+        "line": 21,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "运算指令",
-        "line": 112,
-        "id": 11
+        "title": "算术与逻辑",
+        "line": 23,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "(1) 一元操作指令",
-        "line": 113,
-        "id": 12
+        "title": "单操作数",
+        "line": 25,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "(2) 二元操作指令",
-        "line": 120,
-        "id": 13
+        "title": "双操作数",
+        "line": 26,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "(3) 移位指令",
-        "line": 130,
-        "id": 14
+        "title": "移位",
+        "line": 27,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "(4) 特殊乘法与除法指令",
-        "line": 148,
-        "id": 15
+        "title": "乘法与除法",
+        "line": 28,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "控制-分支与循环",
-        "line": 161,
+        "title": "控制流",
+        "line": 30,
         "id": 16
        },
        {
-        "title": "条件码的设置",
-        "line": 162,
-        "id": 17
+        "title": "生成条件码",
+        "line": 32,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "条件跳转指令`jcc`",
-        "line": 168,
-        "id": 18
+        "title": "条件后缀",
+        "line": 34,
+        "id": 18,
+        "depth": 1
        },
        {
-        "title": "条件传送指令`cmovcc`",
-        "line": 186,
-        "id": 19
+        "title": "条件传送",
+        "line": 41,
+        "id": 19,
+        "depth": 1
        },
        {
-        "title": "循环结构",
-        "line": 193,
-        "id": 20
+        "title": "循环",
+        "line": 43,
+        "id": 20,
+        "depth": 1
        },
        {
-        "title": "switch语句",
-        "line": 228,
-        "id": 21
+        "title": "switch 与归一化",
+        "line": 45,
+        "id": 21,
+        "depth": 1
        },
        {
-        "title": "函数调用",
-        "line": 238,
+        "title": "调用链",
+        "line": 47,
         "id": 22
        },
        {
-        "title": "函数调用的完整步骤",
-        "line": 241,
-        "id": 23
+        "title": "调用和返回",
+        "line": 49,
+        "id": 23,
+        "depth": 1
        },
        {
         "title": "调用者",
-        "line": 242,
-        "id": 24
+        "line": 51,
+        "id": 24,
+        "depth": 1
        },
        {
         "title": "被调用者",
-        "line": 248,
-        "id": 25
+        "line": 52,
+        "id": 25,
+        "depth": 1
        },
        {
-        "title": "关键规则",
-        "line": 258,
-        "id": 26
+        "title": "System V AMD64 ABI",
+        "line": 54,
+        "id": 26,
+        "depth": 1
        },
        {
-        "title": "（1）参数传递规则",
-        "line": 259,
-        "id": 27
+        "title": "参数与结果",
+        "line": 56,
+        "id": 27,
+        "depth": 1
        },
        {
-        "title": "（2）寄存器保存规则",
-        "line": 263,
-        "id": 28
+        "title": "寄存器保存",
+        "line": 58,
+        "id": 28,
+        "depth": 1
        },
        {
-        "title": "（3）栈对齐要求",
-        "line": 270,
-        "id": 29
+        "title": "栈对齐",
+        "line": 60,
+        "id": 29,
+        "depth": 1
        },
        {
-        "title": "递归调用",
-        "line": 274,
-        "id": 30
+        "title": "递归",
+        "line": 62,
+        "id": 30,
+        "depth": 1
        },
        {
-        "title": "变长参数的实现",
-        "line": 277,
-        "id": 31
+        "title": "变长参数",
+        "line": 64,
+        "id": 31,
+        "depth": 1
        },
        {
-        "title": "数组、结构体与联合体",
-        "line": 286,
+        "title": "复合对象",
+        "line": 66,
         "id": 32
        },
        {
-        "title": "数组",
-        "line": 288,
-        "id": 33
+        "title": "数组与行指针",
+        "line": 68,
+        "id": 33,
+        "depth": 1
        },
        {
         "title": "一维数组",
-        "line": 289,
-        "id": 34
+        "line": 70,
+        "id": 34,
+        "depth": 1
        },
        {
         "title": "多维数组",
-        "line": 301,
-        "id": 35
+        "line": 71,
+        "id": 35,
+        "depth": 1
        },
        {
-        "title": "优化定长矩阵的访问",
-        "line": 315,
-        "id": 36
+        "title": "固定行跨度",
+        "line": 72,
+        "id": 36,
+        "depth": 1
        },
        {
         "title": "结构体",
-        "line": 330,
-        "id": 37
+        "line": 74,
+        "id": 37,
+        "depth": 1
        },
        {
         "title": "联合体",
-        "line": 354,
-        "id": 38
+        "line": 76,
+        "id": 38,
+        "depth": 1
        },
        {
-        "title": "指针",
-        "line": 370,
-        "id": 39
+        "title": "指针的层次",
+        "line": 78,
+        "id": 39,
+        "depth": 1
        },
        {
-        "title": "内存布局",
-        "line": 378,
+        "title": "标量浮点",
+        "line": 80,
+        "id": 43,
+        "depth": 1
+       },
+       {
+        "title": "内存区域与保护",
+        "line": 82,
         "id": 40
        },
        {
-        "title": "缓冲区溢出",
-        "line": 417,
-        "id": 41
+        "title": "缓冲区容量",
+        "line": 84,
+        "id": 41,
+        "depth": 1
        },
        {
-        "title": "ROP(Return-Oriented Programming)",
-        "line": 437,
-        "id": 42
+        "title": "返回地址完整性",
+        "line": 86,
+        "id": 42,
+        "depth": 1
        },
        {
-        "title": "x86-64浮点代码",
-        "line": 449,
-        "id": 43
-       },
-       {
-        "title": "GDB汇编级调试常用命令",
-        "line": 463,
-        "id": 44
+        "title": "GDB 汇编级调试",
+        "line": 88,
+        "id": 44,
+        "depth": 1
        }
       ],
       "summary": "C Preprocessor.在正式编译之前，对代码进行文本替换和文件包含",
@@ -59688,109 +61413,126 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/05.处理器体系结构.md",
       "items": [
        {
-        "title": "x86-64 与 Y86-64 指令集",
-        "line": 5,
-        "id": 0
+        "title": "ISA 与实现",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "Y86-86 指令集(ISA)",
-        "line": 9,
+        "title": "Y86-64 指令集",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "程序状态",
-        "line": 18,
-        "id": 2
+        "title": "可见状态",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "指令编码",
-        "line": 33,
-        "id": 3
+        "title": "指令长度",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "行为规范",
-        "line": 65,
-        "id": 4
+        "title": "指令的关键值",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "顺序处理器",
-        "line": 77,
-        "id": 5
+        "title": "单周期执行",
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "流水线原理",
-        "line": 91,
+        "title": "流水线",
+        "line": 14,
         "id": 6
        },
        {
-        "title": "核心性能指标",
-        "line": 94,
-        "id": 7
+        "title": "延迟与吞吐量",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "局限性",
-        "line": 101,
-        "id": 8
+        "title": "级间不均衡与寄存器开销",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "设计原则",
-        "line": 107,
-        "id": 9
+        "title": "级间状态",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "处理器实现",
-        "line": 112,
-        "id": 10
+        "title": "五级 PIPE",
+        "line": 22,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "流水线冒险与解决方案",
-        "line": 130,
+        "title": "流水线冒险",
+        "line": 24,
         "id": 11
        },
        {
-        "title": "1. 结构冒险（Structural Hazard）",
-        "line": 131,
-        "id": 12
+        "title": "结构冒险",
+        "line": 26,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "2. 数据冒险（Data Hazard）",
-        "line": 138,
-        "id": 13
+        "title": "数据冒险",
+        "line": 27,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "3. 控制冒险（Control Hazard / 分支冒险）",
-        "line": 157,
-        "id": 14
+        "title": "控制冒险",
+        "line": 28,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "流水线中的异常处理",
-        "line": 167,
-        "id": 15
+        "title": "异常状态",
+        "line": 30,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "1. 精确异常的要求",
-        "line": 168,
-        "id": 16
+        "title": "精确性",
+        "line": 32,
+        "id": 16,
+        "depth": 1
        },
        {
-        "title": "2. 流水线中异常的实现",
-        "line": 173,
-        "id": 17
+        "title": "写使能与优先级",
+        "line": 34,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "性能分析与现代处理器进阶",
-        "line": 179,
+        "title": "现代处理器",
+        "line": 36,
         "id": 18
        },
        {
-        "title": "1. 流水线的 CPI 计算",
-        "line": 180,
-        "id": 19
+        "title": "CPI 的估算",
+        "line": 38,
+        "id": 19,
+        "depth": 1
        },
        {
-        "title": "2. 现代处理器的进阶流水线技术",
-        "line": 184,
-        "id": 20
+        "title": "多发射与乱序执行",
+        "line": 40,
+        "id": 20,
+        "depth": 1
        }
       ],
       "summary": "x86-64 属于CISC（复杂指令集）架构，同时也吸收了大量RISC（精简指令集）的特征",
@@ -59802,84 +61544,97 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/06.存储器层次结构.md",
       "items": [
        {
-        "title": "随机访问存储器(RAM)",
-        "line": 0,
+        "title": "SRAM 与 DRAM",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "磁盘存储(HDD)",
-        "line": 20,
+        "title": "机械磁盘",
+        "line": 6,
         "id": 1
        },
        {
-        "title": "（1）磁盘的几何结构",
-        "line": 21,
-        "id": 2
+        "title": "盘面与磁道",
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "（2）磁盘容量计算",
-        "line": 26,
-        "id": 3
+        "title": "容量",
+        "line": 10,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "（3）磁盘访问时间",
-        "line": 30,
-        "id": 4
+        "title": "访问时间",
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "固态硬盘(SSD)",
-        "line": 39,
-        "id": 5
+        "title": "SSD",
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "（1）SSD 的内部结构",
-        "line": 41,
-        "id": 6
+        "title": "页、块与映射",
+        "line": 16,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "（2）SSD 的性能特性",
-        "line": 59,
-        "id": 7
+        "title": "写放大",
+        "line": 18,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "存储技术趋势",
-        "line": 75,
-        "id": 8
+        "title": "性能指标的差别",
+        "line": 20,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "局部性原理",
-        "line": 81,
+        "title": "局部性",
+        "line": 22,
         "id": 9
        },
        {
-        "title": "局部性的两种类型",
-        "line": 83,
-        "id": 10
+        "title": "时间和空间",
+        "line": 24,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "局部性评估",
-        "line": 92,
-        "id": 11
+        "title": "步长与复用",
+        "line": 26,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "存储器层次结构",
-        "line": 99,
-        "id": 12
+        "title": "层次与传输",
+        "line": 28,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "核心性能指标",
-        "line": 129,
-        "id": 13
+        "title": "块、行与页",
+        "line": 30,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "平均内存访问时间（AMAT）",
-        "line": 145,
-        "id": 14
+        "title": "平均访问时间",
+        "line": 32,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "各种类型的缓存未命中",
-        "line": 153,
-        "id": 15
+        "title": "强制、容量、冲突",
+        "line": 34,
+        "id": 15,
+        "depth": 1
        }
       ],
       "summary": "RAM 是计算机系统的主存，分为静态RAM(SRAM) 和 动态RAM(DRAM) 两大类",
@@ -59891,74 +61646,84 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/07.高速缓存.md",
       "items": [
        {
-        "title": "高速缓存的基本结构",
-        "line": 1,
+        "title": "缓存的组织",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "缓存行的结构",
+        "title": "缓存行",
         "line": 6,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "主存地址的划分",
-        "line": 14,
-        "id": 2
+        "title": "地址拆分",
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "缓存映射方式",
-        "line": 22,
+        "title": "映射与替换",
+        "line": 10,
         "id": 3
        },
        {
-        "title": "1.直接映射缓存（Direct-Mapped Cache）",
-        "line": 24,
-        "id": 4
+        "title": "直接映射",
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "2.组相联缓存（Set-Associative Cache）",
-        "line": 43,
-        "id": 5
+        "title": "组相联",
+        "line": 13,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "3.全相联缓存（Fully-Associative Cache）",
-        "line": 68,
-        "id": 6
+        "title": "全相联",
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
         "title": "替换策略",
-        "line": 82,
-        "id": 7
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
         "title": "写策略",
-        "line": 96,
+        "line": 18,
         "id": 8
        },
        {
-        "title": "写命中时的策略",
-        "line": 98,
-        "id": 9
+        "title": "写命中",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "写不命中时的策略",
-        "line": 111,
-        "id": 10
+        "title": "写未命中",
+        "line": 22,
+        "id": 10,
+        "depth": 1
        },
        {
         "title": "性能",
-        "line": 123,
+        "line": 24,
         "id": 11
        },
        {
-        "title": "缓存友好",
-        "line": 148,
-        "id": 12
+        "title": "数据布局与分块",
+        "line": 28,
+        "id": 12,
+        "depth": 1
        },
        {
         "title": "存储器山",
-        "line": 194,
-        "id": 13
+        "line": 30,
+        "id": 13,
+        "depth": 1
        }
       ],
       "summary": "高速缓存是位于 CPU 和主存之间的高速缓冲存储器，是存储器层次结构中最重要的一层",
@@ -59970,89 +61735,101 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/08.链接.md",
       "items": [
        {
-        "title": "概念",
-        "line": 0,
+        "title": "从目标文件到可执行程序",
+        "line": 2,
         "id": 0
        },
        {
         "title": "符号解析",
-        "line": 40,
+        "line": 6,
         "id": 1
        },
        {
-        "title": "符号",
-        "line": 43,
-        "id": 2
+        "title": "符号与绑定",
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "COMMON 符号（易错点，与弱符号紧密相关）",
-        "line": 64,
-        "id": 3
+        "title": "COMMON 与暂定定义",
+        "line": 10,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "用工具查看符号表",
-        "line": 77,
-        "id": 4
+        "title": "查看符号与引用",
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "静态库的符号解析",
-        "line": 97,
-        "id": 5
+        "title": "归档顺序",
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
         "title": "重定位",
-        "line": 120,
+        "line": 16,
         "id": 6
        },
        {
-        "title": "链接库",
-        "line": 163,
+        "title": "库与加载",
+        "line": 20,
         "id": 7
        },
        {
-        "title": "静态库（Static Library）",
-        "line": 164,
-        "id": 8
+        "title": "静态归档",
+        "line": 22,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "共享库（Shared Library / 动态链接库）",
-        "line": 175,
-        "id": 9
+        "title": "共享对象",
+        "line": 23,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "位置无关代码（PIC）",
-        "line": 209,
-        "id": 10
+        "title": "PIC 与 PIE",
+        "line": 24,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "PIC 的两条实现路径",
-        "line": 212,
-        "id": 11
+        "title": "地址槽与相对寻址",
+        "line": 26,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "延迟绑定（PLT）",
-        "line": 225,
-        "id": 12
+        "title": "延迟绑定",
+        "line": 28,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "库打桩技术",
-        "line": 246,
+        "title": "测试中的调用替换",
+        "line": 30,
         "id": 13
        },
        {
-        "title": "1. 编译时打桩",
-        "line": 250,
-        "id": 14
+        "title": "编译期",
+        "line": 32,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "2. 链接时打桩",
-        "line": 261,
-        "id": 15
+        "title": "链接期",
+        "line": 33,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "3. 运行时打桩",
-        "line": 271,
-        "id": 16
+        "title": "运行期",
+        "line": 34,
+        "id": 16,
+        "depth": 1
        }
       ],
       "summary": "链接（Linking）是程序构建流程的最后一步，由静态链接器（Linker，Linux 下为 ld）执行：它将多个编译生成的可重定位目标文件（.o…",
@@ -60064,124 +61841,143 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/09.异常控制流.md",
       "items": [
        {
-        "title": "概念",
-        "line": 0,
-        "id": 0
+        "title": "控制转移的层次",
+        "line": 2,
+        "id": 0,
+        "depth": 1
        },
        {
-        "title": "异常",
-        "line": 15,
+        "title": "异常入口",
+        "line": 4,
         "id": 1
        },
        {
-        "title": "异常的基本机制",
-        "line": 17,
-        "id": 2
+        "title": "保存和恢复上下文",
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "异常的分类",
-        "line": 41,
-        "id": 3
+        "title": "四种返回语义",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "x86-64/Linux 的异常示例",
-        "line": 58,
-        "id": 4
+        "title": "异常与信号的映射",
+        "line": 10,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "进程",
-        "line": 97,
+        "line": 12,
         "id": 5
        },
        {
-        "title": "进程的基本概念",
-        "line": 99,
-        "id": 6
+        "title": "资源与执行流",
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "fork：调用一次，返回两次",
-        "line": 125,
-        "id": 7
+        "title": "fork 与执行次序",
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "wait / waitpid：回收子进程",
-        "line": 167,
-        "id": 8
+        "title": "exec 与退出",
+        "line": 18,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "进程控制 API 一览",
-        "line": 223,
-        "id": 9
+        "title": "waitpid 的三类结果",
+        "line": 20,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "僵尸与孤儿",
+        "line": 22,
+        "id": 22,
+        "depth": 1
+       },
+       {
+        "title": "标准流缓冲",
+        "line": 24,
+        "id": 21,
+        "depth": 1
        },
        {
         "title": "信号",
-        "line": 246,
+        "line": 26,
         "id": 10
        },
        {
-        "title": "信号的概念与内核数据结构",
-        "line": 248,
-        "id": 11
+        "title": "进程处置与线程屏蔽字",
+        "line": 28,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "发送与处理信号的 API",
-        "line": 294,
-        "id": 12
+        "title": "安装、发送和等待",
+        "line": 30,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "信号处理的关键语义",
-        "line": 340,
-        "id": 13
+        "title": "处理期间的行为",
+        "line": 32,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "异步信号安全与 volatile sig_atomic_t",
-        "line": 369,
-        "id": 14
+        "title": "异步信号安全",
+        "line": 34,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "竞态与 sigsuspend",
-        "line": 390,
-        "id": 15
+        "title": "无丢失唤醒的等待",
+        "line": 36,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "非本地跳转",
-        "line": 452,
+        "title": "进程组与终端",
+        "line": 38,
+        "id": 19,
+        "depth": 1
+       },
+       {
+        "title": "非局部跳转",
+        "line": 40,
         "id": 16
        },
        {
-        "title": "volatile 为什么必须",
-        "line": 474,
-        "id": 17
+        "title": "局部变量的有效性",
+        "line": 44,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "处理程序里 longjmp 的特殊问题",
-        "line": 501,
-        "id": 18
+        "title": "信号屏蔽与清理",
+        "line": 46,
+        "id": 18,
+        "depth": 1
        },
        {
-        "title": "作业控制：进程组与终端信号",
-        "line": 536,
-        "id": 19
-       },
-       {
-        "title": "常见陷阱与考点",
-        "line": 579,
+        "title": "进程故障定位",
+        "line": 48,
         "id": 20
        },
        {
-        "title": "fork 与 stdio 缓冲区",
-        "line": 581,
-        "id": 21
-       },
-       {
-        "title": "僵尸进程与孤儿进程",
-        "line": 593,
-        "id": 22
-       },
-       {
-        "title": "易错点清单",
-        "line": 601,
-        "id": 23
+        "title": "状态与通知分离",
+        "line": 50,
+        "id": 23,
+        "depth": 1
        }
       ],
       "summary": "控制流（Control Flow）：程序计数器（PC / %rip）取值的序列 a0, a1, ..., an",
@@ -60193,184 +61989,217 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/10.虚拟存储器.md",
       "items": [
        {
-        "title": "物理寻址与虚拟寻址",
-        "line": 0,
+        "title": "虚拟地址和物理地址",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "页表与按需页面调度",
-        "line": 32,
-        "id": 1
+        "title": "页与驻留",
+        "line": 6,
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "把虚拟存储器当作缓存",
-        "line": 34,
-        "id": 2
+        "title": "页的后备来源",
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "页表项与虚拟页的三种状态",
-        "line": 46,
-        "id": 3
+        "title": "VMA 与页表项",
+        "line": 10,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "页命中与缺页",
-        "line": 68,
-        "id": 4
+        "title": "缺页的处理结果",
+        "line": 12,
+        "id": 4,
+        "depth": 1
        },
        {
         "title": "地址翻译",
-        "line": 85,
-        "id": 5
+        "line": 14,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "基本过程",
-        "line": 87,
-        "id": 6
+        "title": "页号与页内偏移",
+        "line": 16,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "TLB：翻译后备缓冲器",
-        "line": 101,
-        "id": 7
+        "title": "TLB 的作用",
+        "line": 18,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "多级页表",
-        "line": 134,
-        "id": 8
+        "title": "多级页表的索引宽度",
+        "line": 20,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "缓存与虚拟存储器的结合",
-        "line": 170,
-        "id": 9
+        "title": "数据缓存与翻译缓存",
+        "line": 22,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "Intel Core i7 地址翻译实例",
-        "line": 176,
-        "id": 10
+        "title": "x86-64 示例",
+        "line": 24,
+        "id": 10,
+        "depth": 1
        },
        {
         "title": "硬件参数",
-        "line": 178,
-        "id": 11
+        "line": 26,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "端到端翻译流程",
-        "line": 191,
-        "id": 12
+        "title": "逐级翻译",
+        "line": 28,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "四种组合场景（考试高频）",
-        "line": 226,
-        "id": 13
+        "title": "四种命中组合",
+        "line": 30,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "页表项的关键位",
-        "line": 237,
-        "id": 14
+        "title": "权限与状态位",
+        "line": 32,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "内存映射与写时复制",
-        "line": 273,
+        "title": "内存映射",
+        "line": 34,
         "id": 15
        },
        {
-        "title": "mmap 的工作原理",
-        "line": 275,
-        "id": 16
+        "title": "mmap 的参数",
+        "line": 36,
+        "id": 16,
+        "depth": 1
        },
        {
-        "title": "与 malloc、文件、共享库的关系",
-        "line": 309,
-        "id": 17
+        "title": "文件、匿名区与共享库",
+        "line": 38,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "私有对象与写时复制",
-        "line": 319,
-        "id": 18
+        "title": "写时复制",
+        "line": 40,
+        "id": 18,
+        "depth": 1
        },
        {
-        "title": "动态内存分配",
-        "line": 332,
-        "id": 19
+        "title": "动态分配",
+        "line": 42,
+        "id": 19,
+        "depth": 1
        },
        {
-        "title": "为什么需要堆与接口语义",
-        "line": 334,
-        "id": 20
+        "title": "所有权",
+        "line": 44,
+        "id": 20,
+        "depth": 1
        },
        {
-        "title": "分配器的约束与目标",
-        "line": 345,
-        "id": 21
+        "title": "分配器与内核",
+        "line": 46,
+        "id": 29,
+        "depth": 1
        },
        {
-        "title": "碎片",
-        "line": 357,
-        "id": 22
+        "title": "吞吐与空间",
+        "line": 48,
+        "id": 21,
+        "depth": 1
        },
        {
-        "title": "隐式空闲链表",
-        "line": 362,
-        "id": 23
+        "title": "两类碎片",
+        "line": 50,
+        "id": 22,
+        "depth": 1
        },
        {
-        "title": "放置策略、分割与合并",
-        "line": 390,
-        "id": 24
+        "title": "边界标记",
+        "line": 52,
+        "id": 23,
+        "depth": 1
        },
        {
-        "title": "最简分配器实现",
-        "line": 425,
-        "id": 25
+        "title": "切分与合并",
+        "line": 54,
+        "id": 24,
+        "depth": 1
        },
        {
-        "title": "显式空闲链表与分离存储",
-        "line": 529,
-        "id": 26
+        "title": "分配器算例",
+        "line": 56,
+        "id": 25,
+        "depth": 1
        },
        {
-        "title": "垃圾回收",
-        "line": 547,
-        "id": 27
+        "title": "空闲块的索引",
+        "line": 58,
+        "id": 26,
+        "depth": 1
        },
        {
-        "title": "关键安全问题",
-        "line": 559,
-        "id": 28
+        "title": "垃圾收集",
+        "line": 60,
+        "id": 27,
+        "depth": 1
        },
        {
-        "title": "获取堆内存的两种系统调用路径",
-        "line": 561,
-        "id": 29
+        "title": "内存错误",
+        "line": 62,
+        "id": 28,
+        "depth": 1
        },
        {
-        "title": "五类经典错误",
-        "line": 578,
-        "id": 30
+        "title": "常见错误",
+        "line": 64,
+        "id": 30,
+        "depth": 1
        },
        {
-        "title": "虚拟存储器的三大意义",
-        "line": 610,
-        "id": 31
+        "title": "观测虚拟内存",
+        "line": 66,
+        "id": 31,
+        "depth": 1
        },
        {
-        "title": "常见考点与例题",
-        "line": 641,
+        "title": "地址拆分算例",
+        "line": 68,
         "id": 32
        },
        {
-        "title": "位宽计算速查",
-        "line": 643,
-        "id": 33
+        "title": "低位选组",
+        "line": 70,
+        "id": 33,
+        "depth": 1
        },
        {
-        "title": "完整数值例题",
-        "line": 659,
-        "id": 34
+        "title": "从虚拟地址算物理地址",
+        "line": 72,
+        "id": 34,
+        "depth": 1
        },
        {
-        "title": "易错点清单",
-        "line": 730,
-        "id": 35
+        "title": "命中所需的信息",
+        "line": 74,
+        "id": 35,
+        "depth": 1
        }
       ],
       "summary": "物理寻址：CPU 直接把物理地址送上地址总线访问主存（早期 PC、嵌入式/DSP 系统）",
@@ -60382,114 +62211,132 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/11.系统级IO.md",
       "items": [
        {
-        "title": "Unix I/O 的基本抽象",
-        "line": 0,
+        "title": "Unix I/O",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "文件的类型",
-        "line": 2,
-        "id": 1
+        "title": "文件类型",
+        "line": 4,
+        "id": 1,
+        "depth": 1
        },
        {
         "title": "文件描述符",
-        "line": 18,
-        "id": 2
+        "line": 6,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "内核的三层数据结构",
-        "line": 25,
-        "id": 3
+        "title": "三层状态",
+        "line": 8,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "三种共享文件的情形",
-        "line": 60,
-        "id": 4
+        "title": "open、dup 与 fork",
+        "line": 14,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "核心系统调用",
-        "line": 70,
+        "title": "基本调用",
+        "line": 16,
         "id": 5
        },
        {
-        "title": "为什么 read/write 的返回值必须检查",
-        "line": 97,
-        "id": 6
+        "title": "实际字节数",
+        "line": 18,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "dup2 与 I/O 重定向",
-        "line": 145,
-        "id": 7
+        "title": "管道与重定向",
+        "line": 20,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "RIO 包",
-        "line": 173,
-        "id": 8
+        "title": "可靠 I/O",
+        "line": 22,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "rio_t 结构与两套函数",
-        "line": 177,
-        "id": 9
+        "title": "两种状态",
+        "line": 24,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "无缓冲版本",
-        "line": 203,
-        "id": 10
+        "title": "定长读写",
+        "line": 26,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "带缓冲的核心 rio_read",
-        "line": 248,
-        "id": 11
+        "title": "缓冲读",
+        "line": 28,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "文件元数据与目录",
-        "line": 285,
+        "title": "元数据与目录",
+        "line": 30,
         "id": 12
        },
        {
-        "title": "struct stat",
-        "line": 287,
-        "id": 13
+        "title": "stat 系列",
+        "line": 32,
+        "id": 13,
+        "depth": 1
        },
        {
-        "title": "目录读取",
-        "line": 327,
-        "id": 14
+        "title": "目录项",
+        "line": 34,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "标准 I/O 与系统级 I/O 的对比",
-        "line": 346,
+        "title": "标准流与持久化",
+        "line": 36,
         "id": 15
        },
        {
-        "title": "标准 I/O 与系统级 I/O 混用的三大坑",
-        "line": 360,
-        "id": 16
+        "title": "混用接口的后果",
+        "line": 38,
+        "id": 16,
+        "depth": 1
        },
        {
-        "title": "什么时候用哪个",
-        "line": 375,
-        "id": 17
+        "title": "接口选择",
+        "line": 40,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "套接字也是文件",
-        "line": 381,
-        "id": 18
+        "title": "套接字 I/O",
+        "line": 42,
+        "id": 18,
+        "depth": 1
        },
        {
-        "title": "套接字就是文件描述符",
-        "line": 383,
-        "id": 19
+        "title": "流式套接字",
+        "line": 44,
+        "id": 19,
+        "depth": 1
        },
        {
-        "title": "标准 I/O 不适用于套接字的三个原因",
-        "line": 391,
-        "id": 20
+        "title": "双向标准流",
+        "line": 46,
+        "id": 20,
+        "depth": 1
        },
        {
-        "title": "常见考点",
-        "line": 408,
-        "id": 21
+        "title": "关闭与延迟错误",
+        "line": 48,
+        "id": 21,
+        "depth": 1
        }
       ],
       "summary": "Unix 中\"文件\"就是一个 m 字节的序列",
@@ -60501,114 +62348,133 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/12.网络编程.md",
       "items": [
        {
-        "title": "客户端-服务器模型",
-        "line": 0,
+        "title": "客户端与服务端",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "网络层次结构",
+        "title": "协议层次",
         "line": 6,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
         "title": "套接字接口",
-        "line": 24,
-        "id": 2
+        "line": 8,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "函数总览",
-        "line": 26,
-        "id": 3
+        "title": "两条调用路径",
+        "line": 10,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "socket：创建套接字",
-        "line": 56,
-        "id": 4
+        "title": "socket",
+        "line": 15,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "connect：建立连接（客户端）",
-        "line": 66,
-        "id": 5
+        "title": "connect",
+        "line": 17,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "bind / listen：服务器的准备",
-        "line": 76,
-        "id": 6
+        "title": "bind 与 listen",
+        "line": 19,
+        "id": 6,
+        "depth": 1
        },
        {
-        "title": "accept：接受连接（服务器）",
-        "line": 88,
-        "id": 7
+        "title": "accept",
+        "line": 21,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "套接字地址结构与通用性",
-        "line": 99,
-        "id": 8
+        "title": "地址结构",
+        "line": 23,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "字节序转换",
-        "line": 125,
-        "id": 9
+        "title": "网络序",
+        "line": 25,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "inet_pton / inet_ntop",
-        "line": 136,
-        "id": 10
+        "title": "地址文本",
+        "line": 27,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "getaddrinfo / freeaddrinfo",
-        "line": 148,
-        "id": 11
+        "title": "名称解析",
+        "line": 29,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "open_clientfd / open_listenfd",
-        "line": 179,
-        "id": 12
+        "title": "地址选择",
+        "line": 31,
+        "id": 12,
+        "depth": 1
        },
        {
-        "title": "echo 服务器与客户端",
-        "line": 263,
+        "title": "回显协议",
+        "line": 33,
         "id": 13
        },
        {
-        "title": "迭代式 echo 服务器",
-        "line": 265,
-        "id": 14
+        "title": "服务端读帧",
+        "line": 35,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "echo 客户端",
-        "line": 304,
-        "id": 15
+        "title": "客户端半关闭",
+        "line": 37,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "HTTP 与 Tiny Web 服务器",
-        "line": 340,
+        "title": "HTTP",
+        "line": 39,
         "id": 16
        },
        {
-        "title": "HTTP 报文格式",
-        "line": 342,
-        "id": 17
+        "title": "请求响应格式",
+        "line": 41,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "方法与 MIME 类型",
-        "line": 367,
-        "id": 18
+        "title": "方法与媒体类型",
+        "line": 43,
+        "id": 18,
+        "depth": 1
        },
        {
-        "title": "CGI：动态内容",
-        "line": 386,
-        "id": 19
+        "title": "CGI",
+        "line": 45,
+        "id": 19,
+        "depth": 1
        },
        {
-        "title": "Tiny Web 服务器核心设计",
-        "line": 399,
-        "id": 20
+        "title": "请求处理流程",
+        "line": 47,
+        "id": 20,
+        "depth": 1
        },
        {
-        "title": "常见考点与易错点",
-        "line": 518,
-        "id": 21
+        "title": "并发与故障",
+        "line": 49,
+        "id": 21,
+        "depth": 1
        }
       ],
       "summary": "域名与 DNS：域名（如 www.cmu.edu）是人可读的名字，DNS（Domain Name System） 负责把域名映射为 IP 地址",
@@ -60620,169 +62486,199 @@ const routes = [
       "path": "Documents/Incremental Notes/Review/Computer Systems/13.并发编程.md",
       "items": [
        {
-        "title": "并发的三种基本方法",
-        "line": 0,
+        "title": "并发的三种模型",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "基于进程的并发",
+        "title": "进程",
+        "line": 4,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "进程式服务器",
+        "line": 6,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "I/O 多路复用",
         "line": 8,
-        "id": 1
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "并发服务器示例",
+        "title": "select",
         "line": 10,
-        "id": 2
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "基于 I/O 多路复用的并发",
-        "line": 55,
-        "id": 3
+        "title": "每连接状态",
+        "line": 12,
+        "id": 5,
+        "depth": 1
        },
        {
-        "title": "select 函数",
-        "line": 57,
-        "id": 4
-       },
-       {
-        "title": "事件驱动服务器与客户端池",
-        "line": 89,
-        "id": 5
-       },
-       {
-        "title": "教材 check_clients 的一个实践陷阱",
-        "line": 205,
-        "id": 6
+        "title": "预读与就绪缺口",
+        "line": 14,
+        "id": 6,
+        "depth": 1
        },
        {
         "title": "状态机",
-        "line": 232,
-        "id": 7
+        "line": 16,
+        "id": 7,
+        "depth": 1
        },
        {
-        "title": "select / poll / epoll 对比",
-        "line": 253,
-        "id": 8
+        "title": "poll 与 epoll",
+        "line": 18,
+        "id": 8,
+        "depth": 1
        },
        {
-        "title": "基于线程的并发",
-        "line": 266,
-        "id": 9
+        "title": "线程",
+        "line": 20,
+        "id": 9,
+        "depth": 1
        },
        {
-        "title": "线程内存模型",
-        "line": 268,
-        "id": 10
+        "title": "共享与私有",
+        "line": 22,
+        "id": 10,
+        "depth": 1
        },
        {
-        "title": "线程 API",
-        "line": 305,
-        "id": 11
+        "title": "启动线程",
+        "line": 24,
+        "id": 11,
+        "depth": 1
        },
        {
-        "title": "可结合线程与可分离线程",
-        "line": 345,
-        "id": 12
+        "title": "等待与分离",
+        "line": 26,
+        "id": 12,
+        "depth": 1
        },
        {
         "title": "共享变量与同步",
-        "line": 362,
+        "line": 28,
         "id": 13
        },
        {
-        "title": "共享变量与线程参数的陷阱",
-        "line": 364,
-        "id": 14
+        "title": "参数交接",
+        "line": 30,
+        "id": 14,
+        "depth": 1
        },
        {
-        "title": "进度图",
-        "line": 393,
-        "id": 15
+        "title": "临界区",
+        "line": 32,
+        "id": 15,
+        "depth": 1
        },
        {
-        "title": "信号量与 P/V 操作",
-        "line": 425,
-        "id": 16
+        "title": "P 与 V",
+        "line": 34,
+        "id": 16,
+        "depth": 1
        },
        {
-        "title": "为什么 printf 需要加锁",
-        "line": 465,
-        "id": 17
+        "title": "日志的边界",
+        "line": 36,
+        "id": 17,
+        "depth": 1
        },
        {
-        "title": "经典同步问题",
-        "line": 484,
-        "id": 18
+        "title": "同步模式",
+        "line": 38,
+        "id": 18,
+        "depth": 1
        },
        {
-        "title": "生产者-消费者（有界缓冲区）",
-        "line": 486,
-        "id": 19
+        "title": "生产者与消费者",
+        "line": 40,
+        "id": 19,
+        "depth": 1
        },
        {
-        "title": "读者-写者问题",
-        "line": 573,
-        "id": 20
+        "title": "条件变量与许可",
+        "line": 42,
+        "id": 22,
+        "depth": 1
        },
        {
-        "title": "基于预线程化的并发服务器",
-        "line": 623,
-        "id": 21
+        "title": "读写锁",
+        "line": 44,
+        "id": 20,
+        "depth": 1
        },
        {
-        "title": "用信号量协调线程",
-        "line": 716,
-        "id": 22
+        "title": "有界线程池",
+        "line": 46,
+        "id": 21,
+        "depth": 1
        },
        {
-        "title": "屏障（barrier / rendezvous）",
-        "line": 718,
-        "id": 23
+        "title": "屏障",
+        "line": 48,
+        "id": 23,
+        "depth": 1
        },
        {
         "title": "线程安全",
-        "line": 754,
-        "id": 24
+        "line": 50,
+        "id": 24,
+        "depth": 1
        },
        {
         "title": "可重入性",
-        "line": 780,
-        "id": 25
+        "line": 54,
+        "id": 25,
+        "depth": 1
        },
        {
         "title": "竞争与死锁",
-        "line": 821,
+        "line": 56,
         "id": 26
        },
        {
-        "title": "竞争",
-        "line": 823,
-        "id": 27
+        "title": "竞争条件",
+        "line": 58,
+        "id": 27,
+        "depth": 1
        },
        {
         "title": "死锁",
-        "line": 838,
-        "id": 28
+        "line": 60,
+        "id": 28,
+        "depth": 1
        },
        {
-        "title": "性能与常见考点",
-        "line": 866,
-        "id": 29
+        "title": "并发性能",
+        "line": 62,
+        "id": 29,
+        "depth": 1
+       },
+       {
+        "title": "并发与并行",
+        "line": 64,
+        "id": 31,
+        "depth": 1
        },
        {
         "title": "Amdahl 定律",
-        "line": 868,
-        "id": 30
+        "line": 66,
+        "id": 30,
+        "depth": 1
        },
        {
-        "title": "并发 vs 并行",
-        "line": 886,
-        "id": 31
-       },
-       {
-        "title": "易错点清单",
-        "line": 895,
-        "id": 32
+        "title": "热点与伪共享",
+        "line": 68,
+        "id": 32,
+        "depth": 1
        }
       ],
       "summary": "1. 父进程必须 Close(connfd)：否则父进程的 fd 会被逐渐耗尽（每个连接泄漏一个 fd）",
@@ -60799,18 +62695,18 @@ const routes = [
       "path": "Documents/Incremental Notes/Solutions/Binary Search/01.二分查找.md",
       "items": [
        {
-        "title": "迭代法 （无栈溢出风险）",
-        "line": 5,
+        "title": "迭代与标准库",
+        "line": 2,
         "id": 0
        },
        {
-        "title": "递归法",
-        "line": 55,
+        "title": "递归的边界与终止",
+        "line": 19,
         "id": 1
        },
        {
-        "title": "进阶问题",
-        "line": 100,
+        "title": "最近值与重复值",
+        "line": 32,
         "id": 2
        }
       ],
@@ -60823,7 +62719,7 @@ const routes = [
       "path": "Documents/Incremental Notes/Solutions/Binary Search/02.二分答案.md",
       "items": [
        {
-        "title": "二分答案",
+        "title": "二分答案的判定函数",
         "line": 0,
         "id": 0
        }
@@ -60941,29 +62837,31 @@ const routes = [
       "path": "Documents/Incremental Notes/Solutions/Miscellaneous/02.快读快写.md",
       "items": [
        {
-        "title": "快读快写",
+        "title": "批量整数输入输出",
         "line": 0,
         "id": 0
        },
        {
-        "title": "为什么需要",
+        "title": "同步、格式转换与刷新",
         "line": 2,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "快读模板（C++）",
-        "line": 6,
+        "title": "读取一个整数",
+        "line": 4,
         "id": 2
        },
        {
-        "title": "快写模板",
-        "line": 21,
+        "title": "批量写入",
+        "line": 40,
         "id": 3
        },
        {
-        "title": "追问预警",
-        "line": 33,
-        "id": 4
+        "title": "分块与 EOF",
+        "line": 53,
+        "id": 4,
+        "depth": 1
        }
       ],
       "summary": "cin/cout 慢在同步 C 标准流与流缓冲；scanf/printf 一次格式解析一个数也有开销",
@@ -60981,32 +62879,32 @@ const routes = [
        },
        {
         "title": "解决什么问题",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "标准三步（排序-去重-二分）",
-        "line": 10,
+        "line": 8,
         "id": 2
        },
        {
         "title": "要点与陷阱",
-        "line": 26,
+        "line": 24,
         "id": 3
        },
        {
         "title": "模板应用：逆序对（树状数组版）",
-        "line": 33,
+        "line": 31,
         "id": 4
        },
        {
         "title": "游戏关联",
-        "line": 46,
+        "line": 44,
         "id": 5
        },
        {
         "title": "相关",
-        "line": 51,
+        "line": 49,
         "id": 6
        }
       ],
@@ -61044,42 +62942,42 @@ const routes = [
        },
        {
         "title": "问题模型",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "一维优化：正序 vs 逆序的本质",
-        "line": 10,
+        "line": 8,
         "id": 2
        },
        {
         "title": "代码模板",
-        "line": 23,
+        "line": 21,
         "id": 3
        },
        {
         "title": "推导直觉（为什么正序=可重复）",
-        "line": 46,
+        "line": 44,
         "id": 4
        },
        {
-        "title": "常见变形（笔试/面试延伸）",
-        "line": 50,
+        "title": "常见变形",
+        "line": 48,
         "id": 5
        },
        {
         "title": "游戏关联",
-        "line": 61,
+        "line": 59,
         "id": 6
        },
        {
-        "title": "洛谷例题",
-        "line": 66,
+        "title": "容量的可达性",
+        "line": 64,
         "id": 7
        },
        {
         "title": "相关",
-        "line": 73,
+        "line": 68,
         "id": 8
        }
       ],
@@ -61098,47 +62996,47 @@ const routes = [
        },
        {
         "title": "问题模型",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
-        "title": "三种解法阶梯（考点核心）",
-        "line": 10,
+        "title": "三种解法阶梯",
+        "line": 8,
         "id": 2
        },
        {
         "title": "1. 朴素拆分 → 01 背包",
-        "line": 12,
+        "line": 10,
         "id": 3
        },
        {
         "title": "2. 二进制拆分（标准解法）",
-        "line": 16,
+        "line": 14,
         "id": 4
        },
        {
         "title": "3. 单调队列优化（理论最优）",
-        "line": 29,
+        "line": 27,
         "id": 5
        },
        {
         "title": "二进制拆分完整代码",
-        "line": 33,
+        "line": 31,
         "id": 6
        },
        {
         "title": "与相邻背包的谱系（背包装填问题一览）",
-        "line": 53,
+        "line": 51,
         "id": 7
        },
        {
         "title": "游戏关联",
-        "line": 62,
+        "line": 60,
         "id": 8
        },
        {
         "title": "相关",
-        "line": 66,
+        "line": 64,
         "id": 9
        }
       ],
@@ -61157,37 +63055,37 @@ const routes = [
        },
        {
         "title": "问题模型",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
-        "title": "状态与循环顺序（考点核心）",
-        "line": 10,
+        "title": "状态与循环顺序",
+        "line": 8,
         "id": 2
        },
        {
         "title": "谱系记忆法（四背包一张表）",
-        "line": 25,
+        "line": 23,
         "id": 3
        },
        {
         "title": "变体",
-        "line": 36,
+        "line": 34,
         "id": 4
        },
        {
         "title": "游戏关联",
-        "line": 42,
+        "line": 40,
         "id": 5
        },
        {
-        "title": "洛谷例题",
-        "line": 46,
+        "title": "组内的状态隔离",
+        "line": 44,
         "id": 6
        },
        {
         "title": "相关",
-        "line": 51,
+        "line": 48,
         "id": 7
        }
       ],
@@ -61220,37 +63118,37 @@ const routes = [
        },
        {
         "title": "问题模型",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "解法一：O(n²) 动态规划（先掌握）",
-        "line": 10,
+        "line": 8,
         "id": 2
        },
        {
         "title": "解法二：O(n log n) 贪心+二分（必会）",
-        "line": 27,
+        "line": 25,
         "id": 3
        },
        {
-        "title": "关键辨析（考点）",
-        "line": 49,
+        "title": "关键辨析",
+        "line": 47,
         "id": 4
        },
        {
         "title": "游戏关联",
-        "line": 55,
+        "line": 53,
         "id": 5
        },
        {
-        "title": "洛谷例题",
-        "line": 59,
+        "title": "重复值的边界",
+        "line": 57,
         "id": 6
        },
        {
         "title": "相关",
-        "line": 64,
+        "line": 61,
         "id": 7
        }
       ],
@@ -61344,7 +63242,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "适用场景（考点）",
+        "title": "适用场景",
         "line": 33,
         "id": 4
        },
@@ -61430,24 +63328,27 @@ const routes = [
         "id": 0
        },
        {
-        "title": "核心思想",
+        "title": "堆区与有序后缀",
         "line": 2,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "模板（C++，下标从 1 开始）",
-        "line": 6,
+        "title": "从 1 开始的数组模板",
+        "line": 4,
         "id": 2
        },
        {
-        "title": "复杂度",
-        "line": 27,
-        "id": 3
+        "title": "建堆与排序代价",
+        "line": 30,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "要点与追问",
-        "line": 36,
-        "id": 4
+        "title": "部分排序与 Top K",
+        "line": 32,
+        "id": 4,
+        "depth": 1
        }
       ],
       "summary": "利用大顶堆（父节点 ≥ 子节点的完全二叉树）反复取最值：建堆后每次把堆顶（最大值）与末尾元素交换，堆大小减 1，再向下调整（sift-down）",
@@ -61465,32 +63366,32 @@ const routes = [
        },
        {
         "title": "核心思想",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "代码模板（稳定版）",
-        "line": 8,
+        "line": 6,
         "id": 2
        },
        {
         "title": "复杂度与条件",
-        "line": 25,
+        "line": 23,
         "id": 3
        },
        {
-        "title": "与桶/基数的分工（考点）",
-        "line": 34,
+        "title": "与桶/基数的分工",
+        "line": 32,
         "id": 4
        },
        {
         "title": "游戏关联",
-        "line": 44,
+        "line": 42,
         "id": 5
        },
        {
         "title": "相关",
-        "line": 49,
+        "line": 47,
         "id": 6
        }
       ],
@@ -61523,7 +63424,7 @@ const routes = [
         "id": 3
        },
        {
-        "title": "与相邻算法的辨析（高频考点）",
+        "title": "与相邻算法的辨析",
         "line": 33,
         "id": 4
        }
@@ -61581,42 +63482,42 @@ const routes = [
        },
        {
         "title": "解决什么问题",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "核心思想",
-        "line": 8,
+        "line": 6,
         "id": 2
        },
        {
         "title": "代码模板（取模版）",
-        "line": 16,
+        "line": 14,
         "id": 3
        },
        {
         "title": "为什么可以边乘边取模",
-        "line": 34,
+        "line": 32,
         "id": 4
        },
        {
         "title": "陷阱与延伸",
-        "line": 42,
+        "line": 40,
         "id": 5
        },
        {
         "title": "游戏关联",
-        "line": 50,
+        "line": 48,
         "id": 6
        },
        {
-        "title": "洛谷例题",
-        "line": 55,
+        "title": "零次幂的单位元",
+        "line": 53,
         "id": 7
        },
        {
         "title": "相关",
-        "line": 60,
+        "line": 57,
         "id": 8
        }
       ],
@@ -61630,12 +63531,12 @@ const routes = [
       "items": [
        {
         "title": "埃氏筛",
-        "line": 23,
+        "line": 22,
         "id": 0
        },
        {
         "title": "欧拉筛(线性筛)",
-        "line": 43,
+        "line": 41,
         "id": 1
        }
       ],
@@ -61687,7 +63588,7 @@ const routes = [
         "id": 4
        },
        {
-        "title": "2. 扩展欧几里得（a 与 p 不互质以外任意）",
+        "title": "2. 扩展欧几里得与互质条件",
         "line": 21,
         "id": 5
        },
@@ -61697,8 +63598,8 @@ const routes = [
         "id": 6
        },
        {
-        "title": "追问预警",
-        "line": 34,
+        "title": "模除法的适用范围",
+        "line": 35,
         "id": 7
        }
       ],
@@ -61745,17 +63646,17 @@ const routes = [
       "items": [
        {
         "title": "一维前缀和",
-        "line": 4,
+        "line": 3,
         "id": 0
        },
        {
         "title": "二维前缀和",
-        "line": 48,
+        "line": 46,
         "id": 1
        },
        {
         "title": "注意事项",
-        "line": 103,
+        "line": 100,
         "id": 2
        }
       ],
@@ -61774,12 +63675,12 @@ const routes = [
        },
        {
         "title": "二维差分",
-        "line": 54,
+        "line": 53,
         "id": 1
        },
        {
         "title": "注意事项",
-        "line": 120,
+        "line": 118,
         "id": 2
        }
       ],
@@ -61812,52 +63713,52 @@ const routes = [
        },
        {
         "title": "是什么",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "两类模板",
-        "line": 10,
+        "line": 8,
         "id": 2
        },
        {
         "title": "1. 求最长窗口：右扩→左缩到合法",
-        "line": 12,
+        "line": 10,
         "id": 3
        },
        {
         "title": "2. 求最短窗口：右扩到合法→左缩到刚好不合法",
-        "line": 27,
+        "line": 25,
         "id": 4
        },
        {
-        "title": "为什么是 O(n)（考点）",
-        "line": 43,
+        "title": "为什么是 O(n)",
+        "line": 41,
         "id": 5
        },
        {
         "title": "固定窗口变体",
-        "line": 47,
+        "line": 45,
         "id": 6
        },
        {
-        "title": "判定用不用滑窗（做题直觉）",
-        "line": 51,
+        "title": "判定用不用滑窗",
+        "line": 49,
         "id": 7
        },
        {
         "title": "游戏关联",
-        "line": 57,
+        "line": 55,
         "id": 8
        },
        {
-        "title": "洛谷例题",
-        "line": 61,
+        "title": "两端移动的总成本",
+        "line": 59,
         "id": 9
        },
        {
         "title": "相关",
-        "line": 66,
+        "line": 63,
         "id": 10
        }
       ],
@@ -61884,29 +63785,33 @@ const routes = [
       "path": "Documents/Incremental Notes/Solutions/Data Structures/Arrays and Strings/06.KMP算法.md",
       "items": [
        {
-        "title": "KMP 算法",
+        "title": "KMP 首次匹配",
         "line": 0,
         "id": 0
        },
        {
-        "title": "核心思想",
+        "title": "状态和失配回退",
         "line": 2,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "求 next（模式串自匹配）",
-        "line": 6,
-        "id": 2
+        "title": "C++17 模板",
+        "line": 4,
+        "id": 2,
+        "depth": 1
        },
        {
         "title": "复杂度",
-        "line": 31,
-        "id": 3
+        "line": 26,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "追问预警",
-        "line": 39,
-        "id": 4
+        "title": "空模式与重叠匹配",
+        "line": 28,
+        "id": 4,
+        "depth": 1
        }
       ],
       "summary": "模式串自己匹配自己，预计算 next（失配）数组：next[i] = 子串 p[0..i] 的最长相等前后缀长度",
@@ -61989,8 +63894,8 @@ const routes = [
       "path": "Documents/Incremental Notes/Solutions/Data Structures/Stacks/03.单调栈.md",
       "items": [
        {
-        "title": "注意事项",
-        "line": 33,
+        "title": "单调栈的方向与等号",
+        "line": 0,
         "id": 0
        }
       ],
@@ -62008,34 +63913,38 @@ const routes = [
       "path": "Documents/Incremental Notes/Solutions/Data Structures/Trees and Binary Trees/01.线段树.md",
       "items": [
        {
-        "title": "线段树",
+        "title": "区间加与区间和",
         "line": 0,
         "id": 0
        },
        {
-        "title": "解决什么问题",
+        "title": "摘要与更新",
         "line": 2,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "结构与模板（区间和，懒标记版）",
-        "line": 6,
+        "title": "懒标记模板",
+        "line": 4,
         "id": 2
        },
        {
-        "title": "核心概念",
-        "line": 48,
-        "id": 3
+        "title": "标记的传递",
+        "line": 73,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "变体谱系",
-        "line": 57,
-        "id": 4
+        "title": "标记的复合",
+        "line": 75,
+        "id": 4,
+        "depth": 1
        },
        {
-        "title": "追问预警",
-        "line": 65,
-        "id": 5
+        "title": "空间与代价",
+        "line": 77,
+        "id": 5,
+        "depth": 1
        }
       ],
       "summary": "区间信息维护 + 单点/区间修改 的通用结构：区间和/最值/计数查询 O(log n)，朴素数组改一点重算 O(n)、前缀和改一点 O(n)——线…",
@@ -62057,24 +63966,28 @@ const routes = [
         "id": 0
        },
        {
-        "title": "为什么循环",
+        "title": "下标和容量",
         "line": 2,
-        "id": 1
+        "id": 1,
+        "depth": 1
        },
        {
-        "title": "实现",
-        "line": 6,
-        "id": 2
+        "title": "保留空位的实现",
+        "line": 4,
+        "id": 2,
+        "depth": 1
        },
        {
-        "title": "判满的三种方案（考点）",
-        "line": 21,
-        "id": 3
+        "title": "区分空和满",
+        "line": 39,
+        "id": 3,
+        "depth": 1
        },
        {
-        "title": "追问预警",
-        "line": 29,
-        "id": 4
+        "title": "扩容后的逻辑顺序",
+        "line": 41,
+        "id": 4,
+        "depth": 1
        }
       ],
       "summary": "顺序队列出队后前部空间浪费（假溢出）：head/tail 只进不退，数组前段永远闲置",
@@ -62125,13 +64038,13 @@ const routes = [
         "id": 3
        },
        {
-        "title": "追问预警",
+        "title": "七个后继的几何界限",
         "line": 19,
         "id": 4
        },
        {
         "title": "C++17 暴力基线",
-        "line": 25,
+        "line": 23,
         "id": 5
        }
       ],
@@ -62211,42 +64124,42 @@ const routes = [
        },
        {
         "title": "解决什么问题",
-        "line": 4,
+        "line": 2,
         "id": 1
        },
        {
         "title": "三个关键设计",
-        "line": 8,
+        "line": 6,
         "id": 2
        },
        {
         "title": "代码模板",
-        "line": 14,
+        "line": 12,
         "id": 3
        },
        {
-        "title": "要点与陷阱（考点）",
-        "line": 45,
+        "title": "要点与陷阱",
+        "line": 43,
         "id": 4
        },
        {
         "title": "C++ 选型",
-        "line": 54,
+        "line": 52,
         "id": 5
        },
        {
         "title": "游戏关联",
-        "line": 58,
+        "line": 56,
         "id": 6
        },
        {
-        "title": "洛谷例题",
-        "line": 62,
+        "title": "最后一位进位",
+        "line": 60,
         "id": 7
        },
        {
         "title": "相关",
-        "line": 66,
+        "line": 64,
         "id": 8
        }
       ],
@@ -63187,7 +65100,9 @@ const routes = [
         "id": 10
        }
       ],
-      "see": []
+      "see": [
+       "reading/观察与行动"
+      ]
      },
      {
       "id": "note/Documents/Incremental Notes/Popularization/Physiology/Physiology2",
@@ -63198,47 +65113,47 @@ const routes = [
       "items": [
        {
         "title": "先认识带状疱疹",
-        "line": 6,
+        "line": 4,
         "id": 0
        },
        {
         "title": "机制：病毒藏在哪，为什么会复发",
-        "line": 22,
+        "line": 20,
         "id": 1
        },
        {
         "title": "典型病程：从刺痛到结痂",
-        "line": 41,
+        "line": 39,
         "id": 2
        },
        {
         "title": "并发症：带状疱疹后神经痛",
-        "line": 61,
+        "line": 59,
         "id": 3
        },
        {
         "title": "诊断与治疗",
-        "line": 71,
+        "line": 69,
         "id": 4
        },
        {
         "title": "预防：疫苗",
-        "line": 83,
+        "line": 81,
         "id": 5
        },
        {
         "title": "几个常见问题",
-        "line": 96,
+        "line": 94,
         "id": 6
        },
        {
         "title": "天花 (smallpox)",
-        "line": 108,
+        "line": 106,
         "id": 7
        },
        {
         "title": "水痘 (chickenpox)",
-        "line": 131,
+        "line": 129,
         "id": 8
        }
       ]
@@ -63247,9 +65162,2193 @@ const routes = [
    }
   ],
   "intro": "Documents/Incremental Notes/Popularization/_目录.md"
+ },
+ {
+  "id": "cellbio",
+  "title": "细胞科普",
+  "name": "细胞科普",
+  "category": "项目与增量",
+  "icon": "book",
+  "guide": "丁明孝《细胞生物学》十六章科普：把细胞的结构与功能讲清楚。",
+  "branches": [
+   "Documents/Incremental Notes/Popularization/CellBiology/"
+  ],
+  "groups": [
+   {
+    "name": "CellBiology",
+    "chapters": [
+     {
+      "id": "cellbio/1.绪论",
+      "title": "绪论",
+      "summary": "细胞是生命活动的基本单位。从显微镜下的观察到分子生物学时代，细胞生物学在分子水平整合结构与功能。",
+      "goal": "说出细胞学说的要点与原核、真核细胞的核心区别。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/01.CellBiology1.md",
+      "items": [
+       {
+        "title": "细胞生物学是什么",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "定义与研究对象",
+        "line": 2,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "为什么细胞是生命活动的基本单位",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "细胞学说的建立",
+        "line": 18,
+        "id": 3
+       },
+       {
+        "title": "显微镜与细胞的发现",
+        "line": 20,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "从施莱登、施旺到魏尔肖",
+        "line": 28,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "细胞学说的内容与意义",
+        "line": 34,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "细胞生物学的发展脉络",
+        "line": 46,
+        "id": 7
+       },
+       {
+        "title": "描述生物学：显微镜时代",
+        "line": 50,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "实验生物学：从观察到干预",
+        "line": 54,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "分子生物学时代",
+        "line": 60,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "细胞的统一性与多样性",
+        "line": 68,
+        "id": 11
+       },
+       {
+        "title": "细胞的共同特征",
+        "line": 70,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "原核细胞与真核细胞",
+        "line": 82,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 99,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "模式生物",
+        "line": 108,
+        "id": 15
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 121,
+        "id": 16
+       },
+       {
+        "title": "细胞生物学的位置与本系列结构",
+        "line": 129,
+        "id": 17
+       },
+       {
+        "title": "小结",
+        "line": 135,
+        "id": 18
+       }
+      ]
+     },
+     {
+      "id": "cellbio/2.细胞生物学研究方法",
+      "title": "细胞生物学研究方法",
+      "summary": "分辨率与特异性决定观察边界。显微技术看结构，分离培养提组分，荧光与分子标记看动态与定位。",
+      "goal": "按问题类型选择技术：结构、成分、动态、功能分别对应什么方法。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/02.CellBiology2.md",
+      "items": [
+       {
+        "title": "引入：方法决定认知的边界",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "显微技术：从光学到电子",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "光学显微镜：放大倍率、分辨率与衍射极限",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "荧光显微镜与绿色荧光蛋白",
+        "line": 22,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "共聚焦显微镜",
+        "line": 32,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "电子显微镜：TEM 与 SEM",
+        "line": 42,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "细胞组分的分离与分析",
+        "line": 63,
+        "id": 6
+       },
+       {
+        "title": "细胞培养",
+        "line": 77,
+        "id": 7
+       },
+       {
+        "title": "分子与细胞化学方法概览",
+        "line": 91,
+        "id": 8
+       },
+       {
+        "title": "模式生物：选择合适的实验材料",
+        "line": 103,
+        "id": 9
+       },
+       {
+        "title": "技术选择的逻辑与常见误解",
+        "line": 116,
+        "id": 10
+       },
+       {
+        "title": "小结",
+        "line": 133,
+        "id": 11
+       }
+      ]
+     },
+     {
+      "id": "cellbio/3.细胞质膜",
+      "title": "细胞质膜",
+      "summary": "脂双层是骨架，蛋白质镶嵌其中并可侧向移动。流动性与不对称性由脂质组成和膜蛋白分布决定。",
+      "goal": "用细胞融合实验与 FRAP 解释膜蛋白的侧向流动性。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/03.CellBiology3.md",
+      "items": [
+       {
+        "title": "引入与核心定义",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "细胞的边界与交换界面",
+        "line": 2,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "单位膜：电镜下的「暗-亮-暗」三层结构",
+        "line": 8,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "膜的化学组成",
+        "line": 14,
+        "id": 3
+       },
+       {
+        "title": "膜脂：磷脂、胆固醇与糖脂",
+        "line": 18,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "膜蛋白：功能的主要执行者",
+        "line": 32,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "膜糖与糖被",
+        "line": 45,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "流动镶嵌模型与流动性的证据",
+        "line": 49,
+        "id": 7
+       },
+       {
+        "title": "模型的内容",
+        "line": 51,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "流动性的证据",
+        "line": 64,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "膜的不对称性与流动性调节",
+        "line": 74,
+        "id": 10
+       },
+       {
+        "title": "脂与蛋白分布的不对称性",
+        "line": 76,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "影响流动性的因素",
+        "line": 91,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 102,
+        "id": 13
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 110,
+        "id": 14
+       },
+       {
+        "title": "与第 4 章的关系",
+        "line": 117,
+        "id": 15
+       },
+       {
+        "title": "小结",
+        "line": 121,
+        "id": 16
+       }
+      ]
+     },
+     {
+      "id": "cellbio/4.物质的跨膜运输",
+      "title": "物质的跨膜运输",
+      "summary": "顺梯度不耗能（简单扩散、协助扩散），逆梯度耗能（原发性与继发性主动运输）。大分子走膜泡运输。",
+      "goal": "按方向、能量、蛋白三要素区分四种运输方式。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/04.CellBiology4.md",
+      "items": [
+       {
+        "title": "引入与核心定义",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "脂双层是一道选择性屏障",
+        "line": 2,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "细胞为什么需要持续运输",
+        "line": 12,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "被动运输",
+        "line": 23,
+        "id": 3
+       },
+       {
+        "title": "简单扩散",
+        "line": 27,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "通道蛋白与离子通道",
+        "line": 31,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "载体蛋白与协助扩散",
+        "line": 42,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "渗透与溶液张力 (tonicity)",
+        "line": 52,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "主动运输",
+        "line": 61,
+        "id": 8
+       },
+       {
+        "title": "原发性主动运输：钠钾泵",
+        "line": 65,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "质子泵",
+        "line": 75,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "继发性主动运输：共运输",
+        "line": 79,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "主要运输方式对比",
+        "line": 88,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "膜电位",
+        "line": 103,
+        "id": 13
+       },
+       {
+        "title": "膜泡运输",
+        "line": 109,
+        "id": 14
+       },
+       {
+        "title": "胞吞",
+        "line": 113,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "胞吐与膜流",
+        "line": 125,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 131,
+        "id": 17
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 140,
+        "id": 18
+       },
+       {
+        "title": "与第 3、6 章的关系",
+        "line": 148,
+        "id": 19
+       },
+       {
+        "title": "小结",
+        "line": 152,
+        "id": 20
+       }
+      ]
+     },
+     {
+      "id": "cellbio/5.细胞质基质与内膜系统",
+      "title": "细胞质基质与内膜系统",
+      "summary": "内质网、高尔基体、溶酶体由膜泡联系成动态系统，分别承担合成加工、分选发送与消化。",
+      "goal": "画出内膜系统的结构与功能联系图。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/05.CellBiology5.md",
+      "items": [
+       {
+        "title": "引入与核心定义",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "什么是内膜系统",
+        "line": 2,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "真核细胞区别于原核细胞的关键特征之一",
+        "line": 8,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "细胞质基质",
+        "line": 12,
+        "id": 3
+       },
+       {
+        "title": "组成",
+        "line": 14,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "大分子拥挤",
+        "line": 18,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "与膜系统的分工",
+        "line": 22,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "内质网",
+        "line": 26,
+        "id": 7
+       },
+       {
+        "title": "结构：一个连续的膜网络",
+        "line": 28,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "粗面内质网",
+        "line": 32,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "光面内质网",
+        "line": 42,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "两类内质网对比",
+        "line": 51,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "高尔基体",
+        "line": 61,
+        "id": 12
+       },
+       {
+        "title": "结构与极性",
+        "line": 63,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "功能",
+        "line": 69,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "溶酶体",
+        "line": 77,
+        "id": 15
+       },
+       {
+        "title": "结构与酸性环境",
+        "line": 79,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "消化功能",
+        "line": 85,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "溶酶体贮积症：I-细胞病",
+        "line": 93,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "内膜系统的整体联系",
+        "line": 97,
+        "id": 19
+       },
+       {
+        "title": "直接与间接联系",
+        "line": 99,
+        "id": 20,
+        "depth": 1
+       },
+       {
+        "title": "与第 6 章的关系",
+        "line": 108,
+        "id": 21,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 112,
+        "id": 22
+       },
+       {
+        "title": "分泌蛋白的合成路径：胰腺腺细胞",
+        "line": 114,
+        "id": 23,
+        "depth": 1
+       },
+       {
+        "title": "数量级小结",
+        "line": 118,
+        "id": 24,
+        "depth": 1
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 125,
+        "id": 25
+       },
+       {
+        "title": "「光面内质网不合成蛋白质」",
+        "line": 127,
+        "id": 26,
+        "depth": 1
+       },
+       {
+        "title": "「溶酶体消化整个细胞器是病态」",
+        "line": 131,
+        "id": 27,
+        "depth": 1
+       },
+       {
+        "title": "内膜系统的边界",
+        "line": 135,
+        "id": 28,
+        "depth": 1
+       },
+       {
+        "title": "小结",
+        "line": 139,
+        "id": 29
+       }
+      ]
+     },
+     {
+      "id": "cellbio/6.蛋白质分选与膜泡运输",
+      "title": "蛋白质分选与膜泡运输",
+      "summary": "蛋白质靠自身信号序列定位。被膜小泡决定运输方向，SNARE 配对保证膜泡点对点融合。",
+      "goal": "说明信号肽假说与三种被膜小泡的运输方向。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/06.CellBiology6.md",
+      "items": [
+       {
+        "title": "引入与核心定义：分选问题",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "区室化与分选问题",
+        "line": 2,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "分选的基本逻辑：蛋白质自带信号",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "分选信号：信号肽假说",
+        "line": 16,
+        "id": 3
+       },
+       {
+        "title": "从分泌途径到信号假说",
+        "line": 18,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "信号肽介导的共翻译转位",
+        "line": 22,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "其他类型的分选信号",
+        "line": 33,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "蛋白质运输的途径",
+        "line": 47,
+        "id": 7
+       },
+       {
+        "title": "门控运输：核孔复合体",
+        "line": 51,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "跨膜运输：线粒体、叶绿体与过氧化物酶体",
+        "line": 55,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "膜泡运输：被膜小泡介导的区室间运输",
+        "line": 59,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "直接跨膜：少数蛋白质",
+        "line": 63,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "膜泡运输的机制",
+        "line": 67,
+        "id": 12
+       },
+       {
+        "title": "三种被膜小泡",
+        "line": 71,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "出芽、运输与系留",
+        "line": 87,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "Rab 与 SNARE：点对点融合",
+        "line": 91,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "高尔基体的分选与分泌途径",
+        "line": 101,
+        "id": 16
+       },
+       {
+        "title": "高尔基体的极性与 cis→trans 加工",
+        "line": 103,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "反高尔基网络：主要分选站",
+        "line": 107,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "分泌途径全景：胰腺腺细胞的经典例子",
+        "line": 115,
+        "id": 19,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 123,
+        "id": 20
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 131,
+        "id": 21
+       },
+       {
+        "title": "与第 5 章、第 7 章的关系",
+        "line": 138,
+        "id": 22
+       },
+       {
+        "title": "小结",
+        "line": 142,
+        "id": 23
+       }
+      ]
+     },
+     {
+      "id": "cellbio/7.线粒体和叶绿体",
+      "title": "线粒体和叶绿体",
+      "summary": "双层膜、环状 DNA 与 70S 核糖体支持内共生起源。能量转换的核心是跨膜质子梯度驱动 ATP 合成。",
+      "goal": "列出内共生学说的证据并解释化学渗透逻辑。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/07.CellBiology7.md",
+      "items": [
+       {
+        "title": "引入与核心定义",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "结构：线粒体与叶绿体",
+        "line": 6,
+        "id": 1
+       },
+       {
+        "title": "线粒体",
+        "line": 8,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "叶绿体",
+        "line": 16,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "两者对比",
+        "line": 24,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "半自主性与内共生学说",
+        "line": 34,
+        "id": 5
+       },
+       {
+        "title": "「半自主」的准确含义",
+        "line": 36,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "内共生学说",
+        "line": 42,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "能量转换逻辑：从质子梯度到 ATP",
+        "line": 60,
+        "id": 8
+       },
+       {
+        "title": "化学渗透与氧化磷酸化",
+        "line": 62,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "光合作用概览",
+        "line": 81,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "母系遗传与遗传特点",
+        "line": 92,
+        "id": 11
+       },
+       {
+        "title": "数量级、分布与动态",
+        "line": 98,
+        "id": 12
+       },
+       {
+        "title": "数量与分布",
+        "line": 100,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "融合、分裂与动态网络",
+        "line": 104,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 108,
+        "id": 15
+       },
+       {
+        "title": "与蛋白质分选的关系",
+        "line": 116,
+        "id": 16
+       },
+       {
+        "title": "小结",
+        "line": 120,
+        "id": 17
+       }
+      ]
+     },
+     {
+      "id": "cellbio/8.细胞骨架",
+      "title": "细胞骨架",
+      "summary": "微管、微丝、中间纤维构成动态网络。马达蛋白沿纤维运输货物，动态不稳定性与踏车行为驱动重塑。",
+      "goal": "对比三大纤维系统的组成、直径与动态行为。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/08.CellBiology8.md",
+      "items": [
+       {
+        "title": "引入与核心定义",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "三大纤维系统",
+        "line": 6,
+        "id": 1
+       },
+       {
+        "title": "微管",
+        "line": 21,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "微丝（肌动蛋白丝）",
+        "line": 31,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "中间纤维",
+        "line": 39,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "动态行为：动态不稳定与踏车",
+        "line": 45,
+        "id": 5
+       },
+       {
+        "title": "微管的动态不稳定性",
+        "line": 47,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "微丝的踏车行为",
+        "line": 57,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "微管组织中心与中心体",
+        "line": 63,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "马达蛋白与胞内运输",
+        "line": 69,
+        "id": 9
+       },
+       {
+        "title": "肌球蛋白：沿微丝行走",
+        "line": 73,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "驱动蛋白与动力蛋白：沿微管行走",
+        "line": 77,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "纤毛与鞭毛",
+        "line": 83,
+        "id": 12
+       },
+       {
+        "title": "运动纤毛与鞭毛的 9+2 结构",
+        "line": 85,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "基体与初级纤毛",
+        "line": 93,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 99,
+        "id": 15
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 109,
+        "id": 16
+       },
+       {
+        "title": "与相邻章节的关系",
+        "line": 117,
+        "id": 17
+       },
+       {
+        "title": "小结",
+        "line": 121,
+        "id": 18
+       }
+      ]
+     },
+     {
+      "id": "cellbio/9.细胞核与染色质",
+      "title": "细胞核与染色质",
+      "summary": "核孔复合体门控核质交换。DNA 经核小体多级包装成染色质，包装程度调节转录可及性。",
+      "goal": "说明核小体结构以及常染色质、异染色质的功能差异。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/09.CellBiology9.md",
+      "items": [
+       {
+        "title": "细胞核：遗传信息库与基因表达调控中心",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "核为什么必要",
+        "line": 4,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "尺度与遗传负荷",
+        "line": 8,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "核膜、核孔复合体与核纤层",
+        "line": 12,
+        "id": 3
+       },
+       {
+        "title": "双层核膜",
+        "line": 14,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "核孔复合体",
+        "line": 18,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "门控运输：被动扩散与信号介导的主动运输",
+        "line": 26,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "核纤层",
+        "line": 37,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "核仁",
+        "line": 41,
+        "id": 8
+       },
+       {
+        "title": "无膜的致密区域",
+        "line": 43,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "核糖体的合成工厂",
+        "line": 47,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "染色质及其包装层级",
+        "line": 51,
+        "id": 11
+       },
+       {
+        "title": "DNA 与组蛋白",
+        "line": 53,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "核小体",
+        "line": 57,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "从 10 nm 纤维到 30 nm 纤维及更高级结构",
+        "line": 61,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "包装层级与数量级",
+        "line": 69,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "常染色质、异染色质与 X 染色体失活",
+        "line": 85,
+        "id": 16
+       },
+       {
+        "title": "染色质的两种状态",
+        "line": 87,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "结构异染色质与条件异染色质",
+        "line": 100,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "X 染色体失活与 Barr 体",
+        "line": 104,
+        "id": 19,
+        "depth": 1
+       },
+       {
+        "title": "染色质重塑与组蛋白密码",
+        "line": 110,
+        "id": 20,
+        "depth": 1
+       },
+       {
+        "title": "染色体结构",
+        "line": 114,
+        "id": 21
+       },
+       {
+        "title": "着丝粒与动粒",
+        "line": 116,
+        "id": 22,
+        "depth": 1
+       },
+       {
+        "title": "端粒",
+        "line": 120,
+        "id": 23,
+        "depth": 1
+       },
+       {
+        "title": "按着丝粒位置分类",
+        "line": 126,
+        "id": 24,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 130,
+        "id": 25
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 147,
+        "id": 26
+       },
+       {
+        "title": "与其他章节的关系",
+        "line": 154,
+        "id": 27
+       },
+       {
+        "title": "小结",
+        "line": 158,
+        "id": 28
+       }
+      ]
+     },
+     {
+      "id": "cellbio/10.核糖体",
+      "title": "核糖体",
+      "summary": "核糖体以 rRNA 催化肽键形成，是核酶机器。原核 70S 与真核 80S 的差异是抗生素选择毒性的基础。",
+      "goal": "解释 A、P、E 位点与多聚核糖体的意义。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/10.CellBiology10.md",
+      "items": [
+       {
+        "title": "引入：细胞的蛋白质装配机器",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "组成：两个亚基与 Svedberg 单位",
+        "line": 10,
+        "id": 1
+       },
+       {
+        "title": "Svedberg 单位",
+        "line": 12,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "亚基、rRNA 组成与数量",
+        "line": 18,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "亚基的分工",
+        "line": 41,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "rRNA 是核心：核糖体是核酶",
+        "line": 45,
+        "id": 5
+       },
+       {
+        "title": "肽基转移酶活性来自 rRNA",
+        "line": 47,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "发现历程",
+        "line": 55,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "翻译位点与蛋白质合成过程概览",
+        "line": 61,
+        "id": 8
+       },
+       {
+        "title": "解码中心与三个 tRNA 位点",
+        "line": 65,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "起始、延伸与终止",
+        "line": 73,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "多聚核糖体与分布：游离与附着",
+        "line": 83,
+        "id": 11
+       },
+       {
+        "title": "多聚核糖体",
+        "line": 85,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "游离核糖体与附着核糖体",
+        "line": 91,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "核糖体的组装",
+        "line": 102,
+        "id": 14
+       },
+       {
+        "title": "数量级与意义",
+        "line": 110,
+        "id": 15
+       },
+       {
+        "title": "速度与保真度",
+        "line": 112,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "抗生素：选择性靶向细菌核糖体",
+        "line": 116,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "毒素的例子：蓖麻毒素",
+        "line": 120,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 126,
+        "id": 19
+       },
+       {
+        "title": "与其他章节的关系",
+        "line": 135,
+        "id": 20
+       },
+       {
+        "title": "小结",
+        "line": 141,
+        "id": 21
+       }
+      ]
+     },
+     {
+      "id": "cellbio/11.细胞信号转导",
+      "title": "细胞信号转导",
+      "summary": "信号分子经受体识别，由第二信使与蛋白激酶级联放大并整合。特异性来自受体分布与支架蛋白。",
+      "goal": "区分三类膜受体并画出一条 cAMP 通路。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/11.CellBiology11.md",
+      "items": [
+       {
+        "title": "引入：从胞外信号到胞内应答",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "信号转导是什么",
+        "line": 2,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "第一信使与第二信使",
+        "line": 12,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "信号分子与受体类型",
+        "line": 16,
+        "id": 3
+       },
+       {
+        "title": "亲脂性与亲水性信号",
+        "line": 18,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "三类膜受体",
+        "line": 25,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "GPCR 结构解析简史",
+        "line": 46,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "第二信使与激酶级联",
+        "line": 50,
+        "id": 7
+       },
+       {
+        "title": "cAMP 与蛋白激酶 A",
+        "line": 52,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "Ca²⁺ 与钙调蛋白",
+        "line": 58,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "IP₃ 与 DAG",
+        "line": 62,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "磷酸化：通用的分子开关",
+        "line": 66,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "信号通路的特征",
+        "line": 70,
+        "id": 12
+       },
+       {
+        "title": "级联放大",
+        "line": 72,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "特异性",
+        "line": 76,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "整合与 crosstalk",
+        "line": 80,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "终止与毒素反例",
+        "line": 84,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "典型例子与数量级",
+        "line": 90,
+        "id": 17
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 108,
+        "id": 18
+       },
+       {
+        "title": "与其他章节的关系",
+        "line": 116,
+        "id": 19
+       },
+       {
+        "title": "小结",
+        "line": 122,
+        "id": 20
+       }
+      ]
+     },
+     {
+      "id": "cellbio/12.细胞周期与细胞分裂",
+      "title": "细胞周期与细胞分裂",
+      "summary": "周期素-CDK 驱动周期推进，检查点监控完整性。有丝分裂保证遗传物质均分，胞质分裂完成细胞分离。",
+      "goal": "按时期描述有丝分裂事件与检查点作用。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/12.CellBiology12.md",
+      "items": [
+       {
+        "title": "引入：细胞周期是什么",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "间期与周期时相",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "G1、S、G2：间期的三个时相",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "G0：周期之外的出口",
+        "line": 20,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "周期有多长",
+        "line": 24,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "有丝分裂：把复制后的染色体均分",
+        "line": 30,
+        "id": 5
+       },
+       {
+        "title": "前期",
+        "line": 34,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "前中期",
+        "line": 40,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "中期与纺锤体组装检查点",
+        "line": 44,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "后期",
+        "line": 50,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "末期",
+        "line": 59,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "胞质分裂：一个细胞变成两个",
+        "line": 65,
+        "id": 11
+       },
+       {
+        "title": "动物细胞：收缩环缢裂",
+        "line": 69,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "植物细胞：小泡融合成细胞板",
+        "line": 73,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "分裂面由纺锤体决定",
+        "line": 77,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "纺锤体：搬运染色体的微管机器",
+        "line": 90,
+        "id": 15
+       },
+       {
+        "title": "微管从哪里来",
+        "line": 92,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "三种微管",
+        "line": 96,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "动态不稳定性与马达蛋白",
+        "line": 102,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "减数分裂：减半与重组",
+        "line": 106,
+        "id": 19
+       },
+       {
+        "title": "一次复制、两次分裂",
+        "line": 108,
+        "id": 20,
+        "depth": 1
+       },
+       {
+        "title": "遗传变异的来源：交叉互换与自由组合",
+        "line": 112,
+        "id": 21,
+        "depth": 1
+       },
+       {
+        "title": "与有丝分裂的区别",
+        "line": 119,
+        "id": 22,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 130,
+        "id": 23
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 138,
+        "id": 24
+       },
+       {
+        "title": "与相邻章节的关系",
+        "line": 146,
+        "id": 25
+       },
+       {
+        "title": "小结",
+        "line": 150,
+        "id": 26
+       }
+      ]
+     },
+     {
+      "id": "cellbio/13.细胞增殖调控与癌细胞",
+      "title": "细胞增殖调控与癌细胞",
+      "summary": "生长因子、密度依赖与锚着依赖限制增殖。癌基因与抑癌基因突变使细胞获得无限增殖、失去接触抑制等特征。",
+      "goal": "说明 p53 与 Rb 在周期调控中的角色及癌细胞的主要特征。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/13.CellBiology13.md",
+      "items": [
+       {
+        "title": "引入：正常细胞增殖的三重限制",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "生长因子依赖",
+        "line": 6,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "密度依赖抑制与接触抑制",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "锚着依赖",
+        "line": 14,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "细胞周期调控的分子机器",
+        "line": 18,
+        "id": 4
+       },
+       {
+        "title": "检查点：周期推进的质检站",
+        "line": 24,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "周期素与 CDK：周期的驱动力",
+        "line": 28,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "MPF：从卵母细胞实验到 cyclin B–CDK1",
+        "line": 40,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "Rb-E2F 通路：限制点上的开关",
+        "line": 44,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "p53：基因组卫士",
+        "line": 48,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "原癌基因与抑癌基因：癌变的遗传基础",
+        "line": 52,
+        "id": 10
+       },
+       {
+        "title": "两类基因",
+        "line": 54,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "癌变是多步骤积累",
+        "line": 67,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "癌细胞的主要特征",
+        "line": 73,
+        "id": 13
+       },
+       {
+        "title": "无限增殖：突破 Hayflick 极限",
+        "line": 85,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "失去接触抑制与锚着依赖",
+        "line": 89,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "表膜改变与代谢重编程",
+        "line": 93,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "诱导血管生成",
+        "line": 99,
+        "id": 17,
+        "depth": 1
+       },
+       {
+        "title": "致癌因子：化学、辐射与病毒",
+        "line": 107,
+        "id": 18
+       },
+       {
+        "title": "HeLa 细胞：第一个永生化人细胞系",
+        "line": 119,
+        "id": 19
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 127,
+        "id": 20
+       },
+       {
+        "title": "与第 12、15 章的关系",
+        "line": 135,
+        "id": 21
+       },
+       {
+        "title": "小结",
+        "line": 140,
+        "id": 22
+       }
+      ]
+     },
+     {
+      "id": "cellbio/14.细胞分化与干细胞",
+      "title": "细胞分化与干细胞",
+      "summary": "分化是基因差异表达而非基因丢失。表观遗传修饰稳定命运，干细胞保留分化潜能，iPS 技术实现重编程。",
+      "goal": "用核移植与 iPS 实验说明分化细胞基因组的完整性。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/14.CellBiology14.md",
+      "items": [
+       {
+        "title": "引入：细胞分化是什么",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "分化的本质：基因的差异表达",
+        "line": 4,
+        "id": 1,
+        "depth": 1
+       },
+       {
+        "title": "持家基因与组织特异性基因",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "证据：分化细胞保留全套基因组",
+        "line": 18,
+        "id": 3
+       },
+       {
+        "title": "核移植实验：Gurdon 的爪蟾",
+        "line": 22,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "哺乳动物克隆：多莉羊",
+        "line": 26,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "诱导多能干细胞：体细胞的直接重编程",
+        "line": 34,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "分化的分子机制",
+        "line": 38,
+        "id": 7
+       },
+       {
+        "title": "主调控转录因子：MyoD",
+        "line": 40,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "组合调控",
+        "line": 44,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "决定与分化",
+        "line": 48,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "表观遗传机制：DNA 甲基化与组蛋白修饰",
+        "line": 56,
+        "id": 11,
+        "depth": 1
+       },
+       {
+        "title": "染色质重塑与表观遗传标记的遗传性",
+        "line": 66,
+        "id": 12,
+        "depth": 1
+       },
+       {
+        "title": "干细胞与分化潜能",
+        "line": 70,
+        "id": 13
+       },
+       {
+        "title": "潜能分级",
+        "line": 74,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "胚胎干细胞与成体干细胞",
+        "line": 83,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "不对称分裂与干细胞微环境",
+        "line": 87,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "iPS 细胞：重编程分化细胞",
+        "line": 95,
+        "id": 17
+       },
+       {
+        "title": "从小鼠到人类：四因子组合",
+        "line": 97,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "意义与局限",
+        "line": 101,
+        "id": 19,
+        "depth": 1
+       },
+       {
+        "title": "分化可塑性的边界",
+        "line": 107,
+        "id": 20
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 114,
+        "id": 21
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 120,
+        "id": 22
+       },
+       {
+        "title": "与第 9、13 章的关系",
+        "line": 127,
+        "id": 23
+       },
+       {
+        "title": "小结",
+        "line": 132,
+        "id": 24
+       }
+      ]
+     },
+     {
+      "id": "cellbio/15.细胞衰老与细胞程序性死亡",
+      "title": "细胞衰老与细胞程序性死亡",
+      "summary": "端粒缩短限制分裂次数。凋亡由 caspase 级联执行，形态与生化特征区别于坏死，对发育与稳态必要。",
+      "goal": "区分凋亡与坏死并说明内源、外源两条凋亡通路。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/15.CellBiology15.md",
+      "items": [
+       {
+        "title": "引入：细胞的两种命运",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "细胞衰老与端粒机制",
+        "line": 18,
+        "id": 1
+       },
+       {
+        "title": "Hayflick 极限",
+        "line": 20,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "端粒与末端复制问题",
+        "line": 24,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "端粒酶",
+        "line": 34,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "衰老细胞的特征与意义",
+        "line": 40,
+        "id": 5,
+        "depth": 1
+       },
+       {
+        "title": "细胞凋亡：特征与通路",
+        "line": 51,
+        "id": 6
+       },
+       {
+        "title": "概念与形态特征",
+        "line": 53,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "生化特征：DNA ladder 与 caspase",
+        "line": 64,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "内源（线粒体）通路",
+        "line": 70,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "外源（死亡受体）通路",
+        "line": 83,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "坏死与凋亡：两种死亡",
+        "line": 89,
+        "id": 11
+       },
+       {
+        "title": "细胞凋亡的生理与病理意义",
+        "line": 106,
+        "id": 12
+       },
+       {
+        "title": "发育塑造",
+        "line": 108,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "免疫耐受与稳态",
+        "line": 112,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "凋亡失败与过度",
+        "line": 116,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "线虫 ced 基因的证据",
+        "line": 123,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "自噬概览",
+        "line": 127,
+        "id": 17
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 137,
+        "id": 18
+       },
+       {
+        "title": "与其他章节的关系",
+        "line": 145,
+        "id": 19
+       },
+       {
+        "title": "小结",
+        "line": 150,
+        "id": 20
+       }
+      ]
+     },
+     {
+      "id": "cellbio/16.细胞的社会联系",
+      "title": "细胞的社会联系",
+      "summary": "细胞通过连接结构、识别分子与细胞外基质形成组织。紧密连接、桥粒与间隙连接分别承担封闭、黏着与通讯。",
+      "goal": "对比四类细胞连接的结构与功能。",
+      "path": "Documents/Incremental Notes/Popularization/CellBiology/16.CellBiology16.md",
+      "items": [
+       {
+        "title": "多细胞生物的核心问题",
+        "line": 0,
+        "id": 0
+       },
+       {
+        "title": "细胞识别的分子基础",
+        "line": 8,
+        "id": 1
+       },
+       {
+        "title": "糖被：细胞表面的识别标志",
+        "line": 10,
+        "id": 2,
+        "depth": 1
+       },
+       {
+        "title": "ABO 血型抗原：糖链差异的例子",
+        "line": 16,
+        "id": 3,
+        "depth": 1
+       },
+       {
+        "title": "MHC 与免疫识别",
+        "line": 22,
+        "id": 4,
+        "depth": 1
+       },
+       {
+        "title": "细胞连接：动物细胞的四类连接",
+        "line": 28,
+        "id": 5
+       },
+       {
+        "title": "紧密连接",
+        "line": 32,
+        "id": 6,
+        "depth": 1
+       },
+       {
+        "title": "黏着连接",
+        "line": 38,
+        "id": 7,
+        "depth": 1
+       },
+       {
+        "title": "桥粒",
+        "line": 44,
+        "id": 8,
+        "depth": 1
+       },
+       {
+        "title": "间隙连接",
+        "line": 50,
+        "id": 9,
+        "depth": 1
+       },
+       {
+        "title": "四类连接对比",
+        "line": 58,
+        "id": 10,
+        "depth": 1
+       },
+       {
+        "title": "植物细胞：胞间连丝",
+        "line": 69,
+        "id": 11
+       },
+       {
+        "title": "细胞外基质与整合素",
+        "line": 79,
+        "id": 12
+       },
+       {
+        "title": "ECM 的三类主要成分",
+        "line": 81,
+        "id": 13,
+        "depth": 1
+       },
+       {
+        "title": "黏着配体与基底膜：纤连蛋白与层粘连蛋白",
+        "line": 91,
+        "id": 14,
+        "depth": 1
+       },
+       {
+        "title": "整合素：连接 ECM 与细胞骨架的双向信号",
+        "line": 97,
+        "id": 15,
+        "depth": 1
+       },
+       {
+        "title": "ECM 的功能与癌症",
+        "line": 103,
+        "id": 16,
+        "depth": 1
+       },
+       {
+        "title": "细胞黏附分子与细胞通讯",
+        "line": 109,
+        "id": 17
+       },
+       {
+        "title": "黏附分子的三大家族",
+        "line": 111,
+        "id": 18,
+        "depth": 1
+       },
+       {
+        "title": "细胞通讯的四种方式",
+        "line": 123,
+        "id": 19,
+        "depth": 1
+       },
+       {
+        "title": "通讯的三要素",
+        "line": 136,
+        "id": 20,
+        "depth": 1
+       },
+       {
+        "title": "数量级与典型例子",
+        "line": 140,
+        "id": 21
+       },
+       {
+        "title": "边界与常见误解",
+        "line": 147,
+        "id": 22
+       },
+       {
+        "title": "与相邻章节的关系",
+        "line": 154,
+        "id": 23
+       },
+       {
+        "title": "小结",
+        "line": 162,
+        "id": 24
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "intro": "Documents/Incremental Notes/Popularization/CellBiology/_目录.md"
  }
 ];
 const assets = [
+ "Archive Resource/Incremental Notes/CellBiology/ch01-animal-cell-structure.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch01-hooke-cork-micrographia.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch01-prokaryote-vs-eukaryote.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch02-electron-microscope.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch02-gfp-confocal.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch02-light-microscope.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch03-fluid-mosaic-model.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch03-membrane-structure-detail.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch03-phospholipid-bilayer.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch04-endocytosis.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch04-facilitated-diffusion.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch04-sodium-potassium-pump.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch05-endomembrane-system.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch05-golgi-apparatus.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch05-lysosome.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch06-copi-vesicles.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch06-endomembrane-system.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch06-snare-fusion.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch07-chloroplast-structure.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch07-endosymbiotic-theory.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch07-mitochondrion-structure.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch08-cytoskeleton.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch08-flagellum.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch08-microtubule.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch09-chromatin-30nm.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch09-chromatin-packaging.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch09-nuclear-pore-complex.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch10-polysome.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch10-ribosome-rna-composition.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch10-ribosome-structure.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch11-gpcr-signaling.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch11-nicotinic-ach-receptor.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch11-phototransduction.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch12-cell-cycle.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch12-cytokinesis.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch12-mitosis-stages.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch13-cell-cycle-regulation.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch13-hela-cells.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch13-tumor-angiogenesis.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch14-dna-methylation.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch14-dolly-clone.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch14-stem-cell-differentiation.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch15-apoptosis-pathways.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch15-autophagy-process.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch15-telomere-shortening.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch16-cell-junctions.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch16-extracellular-matrix.png",
+ "Archive Resource/Incremental Notes/CellBiology/ch16-plasmodesmata.png",
  "Archive Resource/Incremental Notes/DSH/Agent_turn_step_flow.jpg",
  "Archive Resource/Incremental Notes/DSH/Architecture_map.jpg",
  "Archive Resource/Incremental Notes/DSH/Capability_seam.jpg",
@@ -63270,30 +67369,6 @@ const assets = [
  "Archive Resource/Incremental Notes/Transformer/02-Inference Systems/radix-attention.png",
  "Archive Resource/Incremental Notes/quaternion/3DRotate1.png",
  "Archive Resource/Incremental Notes/quaternion/3DRotate2.png",
- "Archive Resource/Structured Notes/数据结构与算法/BIT.jpeg",
- "Archive Resource/Structured Notes/离散数学/Klein四元群.png",
- "Archive Resource/Structured Notes/离散数学/Kruskal.png",
- "Archive Resource/Structured Notes/离散数学/关系性质.png",
- "Archive Resource/Structured Notes/离散数学/函数.png",
- "Archive Resource/Structured Notes/离散数学/对称差性质.png",
- "Archive Resource/Structured Notes/离散数学/小项真值表.png",
- "Archive Resource/Structured Notes/离散数学/推理规则1.png",
- "Archive Resource/Structured Notes/离散数学/推理规则2.png",
- "Archive Resource/Structured Notes/离散数学/着色法.png",
- "Archive Resource/Structured Notes/离散数学/补的性质.png",
- "Archive Resource/Structured Notes/离散数学/量化命题规则.png",
- "Archive Resource/Structured Notes/离散数学/量化式.png",
- "Archive Resource/Structured Notes/离散数学/集合的交.png",
- "Archive Resource/Structured Notes/离散数学/集合的并.png",
- "Archive Resource/Structured Notes/离散数学/面和次数.png",
- "Archive Resource/Structured Notes/编程语言/LEGB.png",
- "Archive Resource/Structured Notes/计算机图形学/Attenuation.png",
- "Archive Resource/Structured Notes/计算机图形学/Gouraud vs Phong.png",
- "Archive Resource/Structured Notes/计算机图形学/SoftSpotlight.png",
- "Archive Resource/Structured Notes/计算机图形学/Spotlight.png",
- "Archive Resource/Structured Notes/计算机系统/存储器层次结构.png",
- "Archive Resource/Structured Notes/计算机系统/高速缓存结构.png",
- "Archive Resource/Structured Notes/计算机网络/Net Layout.jpg",
  "Archive Resource/Structured Notes/02.计算机基础/操作系统/IO模型对比.png",
  "Archive Resource/Structured Notes/02.计算机基础/操作系统/fork-COW.png",
  "Archive Resource/Structured Notes/02.计算机基础/操作系统/inode与链接.png",
@@ -63356,6 +67431,30 @@ const assets = [
  "Archive Resource/Structured Notes/07.人工智能/大语言模型/约束解码FSM.png",
  "Archive Resource/Structured Notes/07.人工智能/大语言模型/缩放点积注意力.png",
  "Archive Resource/Structured Notes/07.人工智能/大语言模型/连续批处理.png",
- "Archive Resource/Structured Notes/07.人工智能/大语言模型/零开销调度.png"
+ "Archive Resource/Structured Notes/07.人工智能/大语言模型/零开销调度.png",
+ "Archive Resource/Structured Notes/数据结构与算法/BIT.jpeg",
+ "Archive Resource/Structured Notes/离散数学/Klein四元群.png",
+ "Archive Resource/Structured Notes/离散数学/Kruskal.png",
+ "Archive Resource/Structured Notes/离散数学/关系性质.png",
+ "Archive Resource/Structured Notes/离散数学/函数.png",
+ "Archive Resource/Structured Notes/离散数学/对称差性质.png",
+ "Archive Resource/Structured Notes/离散数学/小项真值表.png",
+ "Archive Resource/Structured Notes/离散数学/推理规则1.png",
+ "Archive Resource/Structured Notes/离散数学/推理规则2.png",
+ "Archive Resource/Structured Notes/离散数学/着色法.png",
+ "Archive Resource/Structured Notes/离散数学/补的性质.png",
+ "Archive Resource/Structured Notes/离散数学/量化命题规则.png",
+ "Archive Resource/Structured Notes/离散数学/量化式.png",
+ "Archive Resource/Structured Notes/离散数学/集合的交.png",
+ "Archive Resource/Structured Notes/离散数学/集合的并.png",
+ "Archive Resource/Structured Notes/离散数学/面和次数.png",
+ "Archive Resource/Structured Notes/编程语言/LEGB.png",
+ "Archive Resource/Structured Notes/计算机图形学/Attenuation.png",
+ "Archive Resource/Structured Notes/计算机图形学/Gouraud vs Phong.png",
+ "Archive Resource/Structured Notes/计算机图形学/SoftSpotlight.png",
+ "Archive Resource/Structured Notes/计算机图形学/Spotlight.png",
+ "Archive Resource/Structured Notes/计算机系统/存储器层次结构.png",
+ "Archive Resource/Structured Notes/计算机系统/高速缓存结构.png",
+ "Archive Resource/Structured Notes/计算机网络/Net Layout.jpg"
 ];
 const notebook = Object.create(null);
